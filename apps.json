@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-20",
+  "updated": "2026-11-28",
   "group": "https://groups.google.com/g/snaplab-testers",
   "apps": [
     {
@@ -515,6 +515,73 @@
           "v": {
             "ko": "한국어, 영어",
             "en": "Korean, English"
+          }
+        },
+        {
+          "k": {
+            "ko": "인터넷",
+            "en": "Internet"
+          },
+          "v": {
+            "ko": "권한 없음",
+            "en": "No permission"
+          }
+        },
+        {
+          "k": {
+            "ko": "조작",
+            "en": "Controls"
+          },
+          "v": {
+            "ko": "화면 버튼 · 게임패드 · 키보드",
+            "en": "Touch buttons · gamepad · keyboard"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pico-antarctic",
+      "package": "com.sssnaplab.picoantarctic",
+      "new": true,
+      "icon": "img/picoantarctic.png",
+      "status": "dev",
+      "version": "1.0.0",
+      "internet": false,
+      "name": {
+        "ko": "피코의 남극탐험",
+        "en": "Pico's Antarctic Adventure"
+      },
+      "short": {
+        "ko": "피코의 남극탐험",
+        "en": "Pico's Antarctic"
+      },
+      "pitch": {
+        "ko": "여우 피코와 남극 기지를 향해 질주! 크레바스를 넘고 물고기를 잡는 레트로 러너",
+        "en": "Race Pico the fox to Antarctic stations! A retro runner over crevasses and leaping fish"
+      },
+      "features": {
+        "ko": [
+          "지평선을 향해 달리는 원근감 레트로 러너, 세종기지부터 남극점까지 5개 스테이지",
+          "점프로 크레바스를 넘고, 얼음 구멍의 물개는 옆으로 피하고, 튀어오르는 물고기는 낚아채기",
+          "빨간 깃발은 점수, 황금 깃발은 점수 + 시간 5초, 남은 시간은 도착 보너스",
+          "낮·노을·오로라 밤 하늘, 새로 만든 칩튠 음악, 한 바퀴 돌면 더 어려워지는 반복 모드"
+        ],
+        "en": [
+          "A retro into-the-horizon runner: 5 stages from King Sejong Station to the South Pole",
+          "Jump crevasses, dodge seals popping out of ice holes, snatch leaping fish",
+          "Red flags for points, gold flags for points and +5 seconds, leftover time becomes a bonus",
+          "Day, sunset and aurora skies, original chiptune music, harder laps after the fifth stage"
+        ]
+      },
+      "spec": [
+        {
+          "k": {
+            "ko": "언어",
+            "en": "Languages"
+          },
+          "v": {
+            "ko": "한국어",
+            "en": "Korean"
           }
         },
         {
