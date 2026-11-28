@@ -607,6 +607,73 @@
       ]
     },
     {
+      "id": "pico-beans",
+      "package": "com.sssnaplab.picobeans",
+      "new": true,
+      "icon": "img/picobeans.png",
+      "status": "dev",
+      "version": "1.0.0",
+      "internet": false,
+      "name": {
+        "ko": "피코의 콩콩 대작전",
+        "en": "Pico's Bean Brigade"
+      },
+      "short": {
+        "ko": "콩콩 대작전",
+        "en": "Bean Brigade"
+      },
+      "pitch": {
+        "ko": "콩콩이를 쏘고 × 방울을 터뜨려 구구단을 맞혀요! 군단을 불려 먹구름 성을 맑게",
+        "en": "Shoot beans, pop × bubbles and answer times tables to grow your bean army!"
+      },
+      "features": {
+        "ko": [
+          "누르고 끌면 콩깍지 대포에서 콩콩이 발사, ×2·×3·+7 꽃 아치 문으로 군단이 우르르",
+          "× 문의 방울을 터뜨리면 구구단 문제, 틀리면 묶음 그림·뛰어 세기로 풀이",
+          "9개 월드(2~9단 + 섞기) 27판, 보스 먹구름 대왕, 강화·콩콩이 옷 6종",
+          "보호자 PIN 으로 하루 놀이 시간(기본 30분), 단별 익힘·자주 틀리는 곱셈"
+        ],
+        "en": [
+          "Hold and drag to fire beans through ×2, ×3 and +7 flower gates",
+          "Pop a × bubble for a times-table question; mistakes are explained with dot groups",
+          "9 worlds (×2–×9 plus mixed), 27 stages, Cloud King bosses, upgrades and 6 costumes",
+          "PIN-locked daily play time for parents (30 min default) and progress per table"
+        ]
+      },
+      "spec": [
+        {
+          "k": {
+            "ko": "언어",
+            "en": "Languages"
+          },
+          "v": {
+            "ko": "한국어 · English",
+            "en": "Korean · English"
+          }
+        },
+        {
+          "k": {
+            "ko": "인터넷",
+            "en": "Internet"
+          },
+          "v": {
+            "ko": "권한 없음",
+            "en": "No permission"
+          }
+        },
+        {
+          "k": {
+            "ko": "대상",
+            "en": "Ages"
+          },
+          "v": {
+            "ko": "6~12세",
+            "en": "6–12"
+          }
+        }
+      ]
+    },
+    {
       "id": "pico-survivor",
       "package": "com.sssnaplab.picosurvivor",
       "new": true,
