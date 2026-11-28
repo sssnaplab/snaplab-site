@@ -622,7 +622,7 @@
       "new": true,
       "icon": "img/picobeans.png",
       "status": "review",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "internet": false,
       "name": {
         "ko": "피코의 콩콩 대작전",
@@ -638,15 +638,15 @@
       },
       "features": {
         "ko": [
-          "누르고 끌면 콩깍지 대포에서 콩콩이 발사, ×2·×3·+7 꽃 아치 문으로 군단이 우르르",
+          "대포 뒤에서 성까지 뻗은 입체 3D 길, 파란 ×·+ 문으로 콩콩이 군단이 우르르, 빨간 ÷ 함정은 피하기",
           "× 문의 방울을 터뜨리면 구구단 문제, 틀리면 묶음 그림·뛰어 세기로 풀이",
-          "9개 월드(2~9단 + 섞기) 27판, 보스 먹구름 대왕, 강화·콩콩이 옷 6종",
+          "9개 월드 27판, 보스 먹구름 대왕, 보너스 구구단 ×2·보물상자·매일 선물·옷 6종",
           "보호자 PIN 으로 하루 놀이 시간(기본 30분), 단별 익힘·자주 틀리는 곱셈"
         ],
         "en": [
-          "Hold and drag to fire beans through ×2, ×3 and +7 flower gates",
+          "3D track view: send beans through blue × and + gates, dodge red ÷ traps",
           "Pop a × bubble for a times-table question; mistakes are explained with dot groups",
-          "9 worlds (×2–×9 plus mixed), 27 stages, Cloud King bosses, upgrades and 6 costumes",
+          "27 levels with Cloud King bosses, bonus questions, treasure chests, daily gifts, 6 costumes",
           "PIN-locked daily play time for parents (30 min default) and progress per table"
         ]
       },
