@@ -544,8 +544,8 @@
       "package": "com.sssnaplab.picoantarctic",
       "new": true,
       "icon": "img/picoantarctic.png",
-      "status": "dev",
-      "version": "1.0.0",
+      "status": "review",
+      "version": "1.1.0",
       "internet": false,
       "name": {
         "ko": "피코의 남극탐험",
@@ -556,24 +556,34 @@
         "en": "Pico's Antarctic"
       },
       "pitch": {
-        "ko": "여우 피코와 남극 기지를 향해 질주! 크레바스를 넘고 물고기를 잡는 레트로 러너",
-        "en": "Race Pico the fox to Antarctic stations! A retro runner over crevasses and leaping fish"
+        "ko": "여우 피코와 남극을 달리며 덧셈·뺄셈·곱셈! 정답 숫자 문을 통과하는 산수 러너",
+        "en": "Run across Antarctica with Pico the fox and dash through the gate with the right answer!"
       },
       "features": {
         "ko": [
-          "지평선을 향해 달리는 원근감 레트로 러너, 세종기지부터 남극점까지 5개 스테이지",
-          "점프로 크레바스를 넘고, 얼음 구멍의 물개는 옆으로 피하고, 튀어오르는 물고기는 낚아채기",
-          "빨간 깃발은 점수, 황금 깃발은 점수 + 시간 5초, 남은 시간은 도착 보너스",
-          "낮·노을·오로라 밤 하늘, 새로 만든 칩튠 음악, 한 바퀴 돌면 더 어려워지는 반복 모드"
+          "달리다 나오는 \"3 + 4 = ?\" 문제, 정답이 적힌 숫자 문으로 달려가면 점수·시간 보너스",
+          "스테이지마다 덧셈 → 뺄셈 → 덧셈·뺄셈 → 곱셈(2~5단) → 섞어서(2~9단), 한 바퀴 돌면 더 큰 수",
+          "세종기지부터 남극점까지 5개 스테이지, 크레바스·물개·물고기·깃발이 있는 원근감 레트로 러너",
+          "틀리면 정답을 바로 보여 주고, 도착하면 맞힌 개수를 알려 줌. 광고·결제 없음"
         ],
         "en": [
-          "A retro into-the-horizon runner: 5 stages from King Sejong Station to the South Pole",
-          "Jump crevasses, dodge seals popping out of ice holes, snatch leaping fish",
-          "Red flags for points, gold flags for points and +5 seconds, leftover time becomes a bonus",
-          "Day, sunset and aurora skies, original chiptune music, harder laps after the fifth stage"
+          "Math questions pop up on the run; steer through the number gate with the right answer for points and time",
+          "Addition, subtraction, both, times tables (2–5) and mixed (2–9) by stage, bigger numbers on the next lap",
+          "5 stages from King Sejong Station to the South Pole with crevasses, seals, fish and flags",
+          "Shows the right answer after a miss and your score at each station. No ads or purchases"
         ]
       },
       "spec": [
+        {
+          "k": {
+            "ko": "대상",
+            "en": "Ages"
+          },
+          "v": {
+            "ko": "6~12세, 전체이용가",
+            "en": "6 to 12, rated for everyone"
+          }
+        },
         {
           "k": {
             "ko": "언어",
