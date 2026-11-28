@@ -621,7 +621,7 @@
       "package": "com.sssnaplab.picobeans",
       "new": true,
       "icon": "img/picobeans.png",
-      "status": "dev",
+      "status": "review",
       "version": "1.0.0",
       "internet": false,
       "name": {
