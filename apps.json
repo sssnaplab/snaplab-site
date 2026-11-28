@@ -688,7 +688,7 @@
       "package": "com.sssnaplab.picosurvivor",
       "new": true,
       "icon": "img/picosurvivor.png",
-      "status": "dev",
+      "status": "review",
       "version": "1.0.0",
       "internet": false,
       "name": {
