@@ -689,7 +689,7 @@
       "new": true,
       "icon": "img/picosurvivor.png",
       "status": "review",
-      "version": "1.0.0",
+      "version": "2.0.0",
       "internet": false,
       "name": {
         "ko": "피코 서바이버",
@@ -700,21 +700,21 @@
         "en": "Pico Survivor"
       },
       "pitch": {
-        "ko": "몰려오는 좀비 떼를 여우 피코와 함께! 끌어서 피하고 무기를 진화시키는 서바이버 슈팅",
-        "en": "Hold off the zombie horde with Pico the fox! Drag to dodge, auto-fire and evolve your weapons"
+        "ko": "좀비 떼를 물리치며 구구단 척척! 장비를 모아 키우는 서바이버 슈팅",
+        "en": "Fight zombie hordes and master times tables! A survivor shooter with gear to collect and upgrade"
       },
       "features": {
         "ko": [
-          "손가락 하나로 이동, 공격은 자동. 레벨업마다 능력 3개 중 하나를 고르는 서바이버 슈팅",
-          "단풍 마을부터 좀비 연구소까지 6개 스테이지, 패턴이 다른 보스 6마리",
-          "무기 6종이 짝 장비를 만나 진화: 황금 솔방울 개틀링, 회오리 부메랑, 별똥별 포격 등",
-          "코인으로 캠프 강화, 새로 만든 칩튠 음악, 광고·결제 없음"
+          "손가락 하나로 이동, 공격은 자동. 무기 10종·보조 장비 10종·진화 10종",
+          "아이템을 먹으면 구구단 문제! 맞히면 효과 최대, 틀리면 묶음 그림 풀이, 구구단으로 부활",
+          "장비 6부위·5등급 합성·강화, 재능 60개, 10개 챕터와 보스 10마리",
+          "보호자 설정: 하루 놀이 시간(기본 30분)·PIN·연습할 단, 광고·결제 없음"
         ],
         "en": [
-          "Move with one finger, attacks fire on their own; pick 1 of 3 upgrades every level",
-          "6 stages from Maple Village to the Zombie Lab, each with its own boss",
-          "6 weapons evolve with their paired gear: golden pinecone gatling, cyclone boomerang, meteor strike and more",
-          "Permanent camp upgrades with coins, original chiptune music, no ads or purchases"
+          "Move with one finger, attacks fire on their own: 10 weapons, 10 passives, 10 evolutions",
+          "Pick up an item and a times-table question appears; answer right for the full effect, revive with times tables",
+          "6 gear slots x 5 rarities to merge and upgrade, 60 talents, 10 chapters and 10 bosses",
+          "Parental controls: daily play time (30 min default), PIN, choose tables; no ads or purchases"
         ]
       },
       "spec": [
