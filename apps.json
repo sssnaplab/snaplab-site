@@ -605,6 +605,73 @@
           }
         }
       ]
+    },
+    {
+      "id": "pico-survivor",
+      "package": "com.sssnaplab.picosurvivor",
+      "new": true,
+      "icon": "img/picosurvivor.png",
+      "status": "dev",
+      "version": "1.0.0",
+      "internet": false,
+      "name": {
+        "ko": "피코 서바이버",
+        "en": "Pico Survivor"
+      },
+      "short": {
+        "ko": "피코 서바이버",
+        "en": "Pico Survivor"
+      },
+      "pitch": {
+        "ko": "몰려오는 좀비 떼를 여우 피코와 함께! 끌어서 피하고 무기를 진화시키는 서바이버 슈팅",
+        "en": "Hold off the zombie horde with Pico the fox! Drag to dodge, auto-fire and evolve your weapons"
+      },
+      "features": {
+        "ko": [
+          "손가락 하나로 이동, 공격은 자동. 레벨업마다 능력 3개 중 하나를 고르는 서바이버 슈팅",
+          "단풍 마을부터 좀비 연구소까지 6개 스테이지, 패턴이 다른 보스 6마리",
+          "무기 6종이 짝 장비를 만나 진화: 황금 솔방울 개틀링, 회오리 부메랑, 별똥별 포격 등",
+          "코인으로 캠프 강화, 새로 만든 칩튠 음악, 광고·결제 없음"
+        ],
+        "en": [
+          "Move with one finger, attacks fire on their own; pick 1 of 3 upgrades every level",
+          "6 stages from Maple Village to the Zombie Lab, each with its own boss",
+          "6 weapons evolve with their paired gear: golden pinecone gatling, cyclone boomerang, meteor strike and more",
+          "Permanent camp upgrades with coins, original chiptune music, no ads or purchases"
+        ]
+      },
+      "spec": [
+        {
+          "k": {
+            "ko": "언어",
+            "en": "Languages"
+          },
+          "v": {
+            "ko": "한국어",
+            "en": "Korean"
+          }
+        },
+        {
+          "k": {
+            "ko": "인터넷",
+            "en": "Internet"
+          },
+          "v": {
+            "ko": "권한 없음",
+            "en": "No permission"
+          }
+        },
+        {
+          "k": {
+            "ko": "조작",
+            "en": "Controls"
+          },
+          "v": {
+            "ko": "끌어서 이동 · 게임패드 · 키보드",
+            "en": "Drag to move · gamepad · keyboard"
+          }
+        }
+      ]
     }
   ]
 }
