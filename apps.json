@@ -58,13 +58,14 @@
             "en": "No permission"
           }
         }
-      ]
+      ],
+      "video": "UP5Haek5fV8"
     },
     {
       "id": "voice-clock",
       "package": "com.minq.voiceclock",
       "icon": "img/voiceclock.png",
-      "status": "full",
+      "status": "request",
       "version": "1.4.0",
       "internet": false,
       "name": {
@@ -126,13 +127,14 @@
             "en": "No third-party libraries"
           }
         }
-      ]
+      ],
+      "video": "NymlBKK9HX8"
     },
     {
       "id": "snapqr",
       "package": "com.sssnaplab.snapqr",
       "icon": "img/snapqr.png",
-      "status": "full",
+      "status": "request",
       "version": "1.2.0",
       "internet": true,
       "name": {
@@ -194,13 +196,14 @@
             "en": "On-device, under 1 ms"
           }
         }
-      ]
+      ],
+      "video": "7Bv_lSboQmo"
     },
     {
       "id": "shush-meter",
       "package": "com.minq.shush",
       "icon": "svg:shush",
-      "status": "full",
+      "status": "request",
       "version": "1.3.0",
       "internet": false,
       "name": {
@@ -266,7 +269,7 @@
       "id": "cosmic-zoom",
       "package": "com.sssnaplab.cosmiczoom",
       "icon": "img/cosmiczoom.png",
-      "status": "full",
+      "status": "request",
       "version": "1.11.0",
       "internet": false,
       "name": {
@@ -326,7 +329,8 @@
             "en": "No permission"
           }
         }
-      ]
+      ],
+      "video": "rwQRhpqlCWg"
     },
     {
       "id": "blackhole-odyssey",
@@ -393,7 +397,8 @@
             "en": "No permission"
           }
         }
-      ]
+      ],
+      "video": "pbKLScVrH9o"
     },
     {
       "id": "number-quest",
@@ -537,7 +542,8 @@
             "en": "Touch buttons · gamepad · keyboard"
           }
         }
-      ]
+      ],
+      "video": "CPQBm86ne50"
     },
     {
       "id": "pico-antarctic",

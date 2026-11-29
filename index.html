@@ -121,6 +121,9 @@ h2 { font-family: var(--font-display); font-weight: 800; font-size: clamp(26px, 
 .filters button b { font: 500 12px var(--font-mono); color: var(--muted); margin-left: 6px; }
 .filters button[aria-pressed="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
 .filters button[aria-pressed="true"] b { color: var(--bg); opacity: .7; }
+.video { display: inline-flex; align-items: center; gap: 12px; margin-top: 16px; padding: 6px 14px 6px 6px; border: 1px solid var(--line); border-radius: 12px; background: var(--panel); font-weight: 700; font-size: 14px; text-decoration: none; color: var(--ink); }
+.video img { width: 96px; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 8px; display: block; background: var(--line); }
+.video:hover { border-color: var(--blue); color: var(--blue); }
 .spec .note { margin: 14px 0 0; font-size: 13px; color: var(--muted); }
 .app.new .id h3::after { content: "NEW"; font: 600 11px var(--font-mono); letter-spacing: .08em; color: #111; background: var(--snap); border-radius: 4px; padding: 2px 6px; margin-left: 8px; vertical-align: 4px; }
 section.join { padding-block: 64px 40px; }
@@ -269,6 +272,7 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
 (function () {
   var S = {
     open:   {c: 'ok',   n: 3, ko: '비공개 테스트 · 참여 가능', en: 'Closed test · open to join'},
+    request:{c: 'ok',   n: 3, ko: '비공개 테스트 · 신청 후 참여', en: 'Closed test · join on request'},
     full:   {c: 'ok',   n: 3, ko: '비공개 테스트 · 모집 완료', en: 'Closed test · testers full'},
     review: {c: 'wait', n: 2, ko: '비공개 테스트 검토 중', en: 'Closed test in review'},
     live:   {c: 'ok',   n: 4, ko: '정식 출시', en: 'Released'},
@@ -276,9 +280,10 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
   };
   var LINK = {
     open:   {ko: '참여 가능', en: 'Open'},
+    request:{ko: '신청 후 참여', en: 'On request'},
     review: {ko: 'Google 검토 후 열림', en: 'Opens after Google review'}
   };
-  var FILTERS = [['all', '전체', 'All'], ['open', '참여 가능', 'Open'], ['review', '검토 중', 'In review'], ['full', '모집 완료', 'Full'], ['live', '출시', 'Released']];
+  var FILTERS = [['all', '전체', 'All'], ['open', '참여 가능', 'Open'], ['request', '신청 후 참여', 'On request'], ['review', '검토 중', 'In review'], ['full', '모집 완료', 'Full'], ['live', '출시', 'Released']];
   function esc(t) { return String(t).replace(/[&<>"]/g, function (c) { return {'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]; }); }
   function bi(o, tag, cls) { tag = tag || 'span'; cls = cls ? ' class="' + cls + '"' : '';
     if (o.ko === o.en) return '<' + tag + cls + '>' + esc(o.ko) + '</' + tag + '>';
@@ -286,6 +291,9 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
   function icon(a, alt) { return a.icon.indexOf('svg:') === 0
     ? '<svg role="img" aria-label="' + esc(alt) + '"><use href="#' + a.icon.slice(4) + '"/></svg>'
     : '<img src="' + esc(a.icon) + '" alt="' + esc(alt) + '">'; }
+  function reqMail(a) { return 'mailto:snaplabpresent@gmail.com?subject=' + encodeURIComponent('[테스터 신청] ' + a.short.ko) + '&body=' + encodeURIComponent('참여할 Gmail 주소: \n'); }
+  function video(a) { if (!a.video) return '';
+    return '<a class="video" href="https://youtube.com/shorts/' + a.video + '" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/' + a.video + '/mqdefault.jpg" alt="" loading="lazy"><span lang="ko">▶ 홍보 영상 보기</span><span lang="en">▶ Watch the short</span></a>'; }
   function testUrl(a) { return 'https://play.google.com/apps/testing/' + a.package; }
   function card(a, fresh) {
     var st = S[a.status] || S.dev, bars = '';
@@ -295,11 +303,13 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
     if (a.status === 'open') go = '<a class="go" href="' + testUrl(a) + '"><span lang="ko">테스트 참여하기 →</span><span lang="en">Join the test →</span></a>';
     else if (a.status === 'review') go = '<a class="go" href="' + testUrl(a) + '"><span lang="ko">테스트 참여하기 (검토 후 열림) →</span><span lang="en">Join the test (opens after review) →</span></a>';
     else if (a.status === 'live') go = '<a class="go" href="https://play.google.com/store/apps/details?id=' + a.package + '"><span lang="ko">Google Play에서 받기 →</span><span lang="en">Get it on Google Play →</span></a>';
+    else if (a.status === 'request') go = '<a class="go" href="' + reqMail(a) + '"><span lang="ko">참여 신청하기 (메일) →</span><span lang="en">Request to join (email) →</span></a>' +
+      '<p class="note"><span lang="ko">이 앱은 등록된 계정만 참여할 수 있어요. 폰의 Gmail 주소를 보내 주시면 하루 안에 등록해 드리고, 그다음 <a href="' + testUrl(a) + '">참여 링크</a>에서 "테스터 되기"를 누르면 돼요.</span><span lang="en">This app is limited to registered accounts. Send the Gmail address on your phone and we add it within a day; then tap "Become a tester" on the <a href="' + testUrl(a) + '">test link</a>.</span></p>';
     else if (a.status === 'full') go = '<p class="note"><span lang="ko">테스터 모집이 끝났어요. 정식 출시 때 다시 알려 드릴게요.</span><span lang="en">Tester spots are full. Watch for the public release.</span></p>';
     return '<article class="app' + (fresh ? ' new' : '') + '" id="' + a.id + '" data-status="' + a.status + '">' +
       '<div class="id"><div class="icon">' + icon(a, '') + '</div><div>' + bi(a.name, 'h3') + bi(a.pitch, 'p', 'pitch') +
       '<ul lang="ko">' + a.features.ko.map(function (f) { return '<li>' + esc(f) + '</li>'; }).join('') + '</ul>' +
-      '<ul lang="en">' + a.features.en.map(function (f) { return '<li>' + esc(f) + '</li>'; }).join('') + '</ul></div></div>' +
+      '<ul lang="en">' + a.features.en.map(function (f) { return '<li>' + esc(f) + '</li>'; }).join('') + '</ul>' + video(a) + '</div></div>' +
       '<aside class="spec"><dl><dt lang="ko">상태</dt><dt lang="en">Status</dt><dd>' +
       '<span class="pill ' + st.c + '" lang="ko">' + st.ko + '</span><span class="pill ' + st.c + '" lang="en">' + st.en + '</span>' +
       '<div class="stage" style="color: var(--' + st.c + ')" aria-hidden="true">' + bars + '</div></dd>' +
