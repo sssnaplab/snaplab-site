@@ -1,13 +1,13 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-30",
   "group": "https://groups.google.com/g/snaplab-testers",
   "apps": [
     {
       "id": "snap-keyboard",
       "package": "com.minq.snapkeyboard",
       "icon": "img/keyboard.png",
-      "status": "open",
-      "version": "1.0.5",
+      "status": "live",
+      "version": "1.0.7",
       "internet": false,
       "name": {
         "ko": "Snap Keyboard",
@@ -65,7 +65,7 @@
       "package": "com.minq.voiceclock",
       "icon": "img/voiceclock.png",
       "status": "full",
-      "version": "1.3.1",
+      "version": "1.4.0",
       "internet": false,
       "name": {
         "ko": "음성 시계 – 말하는 타이머",
@@ -267,7 +267,7 @@
       "package": "com.sssnaplab.cosmiczoom",
       "icon": "img/cosmiczoom.png",
       "status": "full",
-      "version": "1.2.0",
+      "version": "1.11.0",
       "internet": false,
       "name": {
         "ko": "코스믹 줌 – 우주에서 쿼크까지",
@@ -401,7 +401,7 @@
       "new": true,
       "icon": "img/numberquest.png",
       "status": "open",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "internet": false,
       "name": {
         "ko": "숫자 탐험대 – 5~9세 수학 게임",
@@ -468,7 +468,7 @@
       "new": true,
       "icon": "img/timesjump.png",
       "status": "open",
-      "version": "1.0.0",
+      "version": "1.3.0",
       "internet": false,
       "name": {
         "ko": "구구단 점프 – 곱셈 대모험 게임",
@@ -544,7 +544,7 @@
       "package": "com.sssnaplab.picoantarctic",
       "new": true,
       "icon": "img/picoantarctic.png",
-      "status": "review",
+      "status": "open",
       "version": "1.1.1",
       "internet": false,
       "name": {
@@ -621,7 +621,7 @@
       "package": "com.sssnaplab.picobeans",
       "new": true,
       "icon": "img/picobeans.png",
-      "status": "review",
+      "status": "open",
       "version": "1.1.0",
       "internet": false,
       "name": {
@@ -688,7 +688,7 @@
       "package": "com.sssnaplab.picosurvivor",
       "new": true,
       "icon": "img/picosurvivor.png",
-      "status": "review",
+      "status": "open",
       "version": "2.0.0",
       "internet": false,
       "name": {
