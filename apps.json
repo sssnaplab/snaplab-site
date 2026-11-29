@@ -263,7 +263,8 @@
             "en": "A-weighted dB estimate, per-device calibration"
           }
         }
-      ]
+      ],
+      "video": "kuttPXML8k4"
     },
     {
       "id": "cosmic-zoom",
@@ -465,7 +466,8 @@
             "en": "No permission"
           }
         }
-      ]
+      ],
+      "video": "lQz89EBxBmQ"
     },
     {
       "id": "times-jump",
@@ -620,7 +622,8 @@
             "en": "Touch buttons · gamepad · keyboard"
           }
         }
-      ]
+      ],
+      "video": "1S5o-NRRP1s"
     },
     {
       "id": "pico-beans",
@@ -687,7 +690,8 @@
             "en": "6–12"
           }
         }
-      ]
+      ],
+      "video": "n05jMKi9vmw"
     },
     {
       "id": "pico-survivor",
@@ -754,7 +758,8 @@
             "en": "Drag to move · gamepad · keyboard"
           }
         }
-      ]
+      ],
+      "video": "HrknB5BI1ew"
     }
   ]
 }
