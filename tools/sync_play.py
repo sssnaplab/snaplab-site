@@ -32,7 +32,8 @@ for app in data['apps']:
     ver = (prod or tracks.get('alpha') or next(iter(tracks.values())))[1]
     if ver != app['version']:
         print(f'{app["id"]}: version {app["version"]} -> {ver}'); app['version'] = ver; changed = True
-    if prod and prod[0] == 'completed' and app['status'] != 'live':
+    # 'releasing' = production sent but Google review pending; flip to live by hand.
+    if prod and prod[0] == 'completed' and app['status'] not in ('live', 'releasing'):
         print(f'{app["id"]}: status {app["status"]} -> live'); app['status'] = 'live'; changed = True
 
 if changed and not dry:

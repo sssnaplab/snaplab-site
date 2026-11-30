@@ -1,12 +1,12 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "group": "https://groups.google.com/g/snaplab-testers",
   "apps": [
     {
       "id": "snap-keyboard",
       "package": "com.minq.snapkeyboard",
       "icon": "img/keyboard.png",
-      "status": "live",
+      "status": "releasing",
       "version": "1.0.7",
       "internet": false,
       "name": {

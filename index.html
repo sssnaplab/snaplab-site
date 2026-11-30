@@ -274,6 +274,7 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
     open:   {c: 'ok',   n: 3, ko: '비공개 테스트 · 참여 가능', en: 'Closed test · open to join'},
     request:{c: 'ok',   n: 3, ko: '비공개 테스트 · 신청 후 참여', en: 'Closed test · join on request'},
     full:   {c: 'ok',   n: 3, ko: '비공개 테스트 · 모집 완료', en: 'Closed test · testers full'},
+    releasing:{c: 'wait', n: 3, ko: '정식 출시 검토 중', en: 'Public release in review'},
     review: {c: 'wait', n: 2, ko: '비공개 테스트 검토 중', en: 'Closed test in review'},
     live:   {c: 'ok',   n: 4, ko: '정식 출시', en: 'Released'},
     dev:    {c: 'dev',  n: 1, ko: '개발 중', en: 'In development'}
@@ -281,9 +282,10 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
   var LINK = {
     open:   {ko: '참여 가능', en: 'Open'},
     request:{ko: '신청 후 참여', en: 'On request'},
+    releasing:{ko: '참여 가능 (출시 검토 중)', en: 'Open (release in review)'},
     review: {ko: 'Google 검토 후 열림', en: 'Opens after Google review'}
   };
-  var FILTERS = [['all', '전체', 'All'], ['open', '참여 가능', 'Open'], ['request', '신청 후 참여', 'On request'], ['review', '검토 중', 'In review'], ['full', '모집 완료', 'Full'], ['live', '출시', 'Released']];
+  var FILTERS = [['all', '전체', 'All'], ['open', '참여 가능', 'Open'], ['request', '신청 후 참여', 'On request'], ['review', '검토 중', 'In review'], ['full', '모집 완료', 'Full'], ['releasing', '출시 검토 중', 'Releasing'], ['live', '출시', 'Released']];
   function esc(t) { return String(t).replace(/[&<>"]/g, function (c) { return {'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]; }); }
   function bi(o, tag, cls) { tag = tag || 'span'; cls = cls ? ' class="' + cls + '"' : '';
     if (o.ko === o.en) return '<' + tag + cls + '>' + esc(o.ko) + '</' + tag + '>';
@@ -300,7 +302,7 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
     for (var i = 0; i < 4; i++) bars += '<i' + (i < st.n ? ' class="on"' : '') + '></i>';
     var spec = a.spec.map(function (r) { return bi(r.k, 'dt') + bi(r.v, 'dd'); }).join('');
     var go = '';
-    if (a.status === 'open') go = '<a class="go" href="' + testUrl(a) + '"><span lang="ko">테스트 참여하기 →</span><span lang="en">Join the test →</span></a>';
+    if (a.status === 'open' || a.status === 'releasing') go = '<a class="go" href="' + testUrl(a) + '"><span lang="ko">테스트 참여하기 →</span><span lang="en">Join the test →</span></a>';
     else if (a.status === 'review') go = '<a class="go" href="' + testUrl(a) + '"><span lang="ko">테스트 참여하기 (검토 후 열림) →</span><span lang="en">Join the test (opens after review) →</span></a>';
     else if (a.status === 'live') go = '<a class="go" href="https://play.google.com/store/apps/details?id=' + a.package + '"><span lang="ko">Google Play에서 받기 →</span><span lang="en">Get it on Google Play →</span></a>';
     else if (a.status === 'request') go = '<a class="go" href="' + reqMail(a) + '"><span lang="ko">참여 신청하기 (메일) →</span><span lang="en">Request to join (email) →</span></a>' +
