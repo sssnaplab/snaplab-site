@@ -1,7 +1,54 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-04",
   "group": "https://groups.google.com/g/snaplab-testers",
   "apps": [
+    {
+      "id": "snapblur",
+      "package": "com.sssnaplab.snapblur",
+      "icon": "img/snapblur.png",
+      "status": "review",
+      "new": true,
+      "version": "1.0.0",
+      "internet": false,
+      "name": {
+        "ko": "스냅블러 - 모자이크 & 위치정보 삭제",
+        "en": "SnapBlur - Blur & Remove GPS"
+      },
+      "short": {
+        "ko": "스냅블러",
+        "en": "SnapBlur"
+      },
+      "pitch": {
+        "ko": "올리기 전에 개인정보를 가리는 사진 모자이크",
+        "en": "Hide private details before you post a photo"
+      },
+      "features": {
+        "ko": [
+          "얼굴·번호판·전화번호·송장·주소 자동 모자이크",
+          "눌러서 해제, 끌어서 직접 추가",
+          "사진 위치정보·촬영정보 삭제",
+          "여러 장 일괄 처리, 이모지 스티커"
+        ],
+        "en": [
+          "Auto-blur faces, plates, phone and tracking numbers, addresses",
+          "Tap to turn off, drag to add",
+          "Remove GPS and camera metadata",
+          "Batch processing and emoji stickers"
+        ]
+      },
+      "spec": [
+        {
+          "k": {
+            "ko": "인터넷",
+            "en": "Internet"
+          },
+          "v": {
+            "ko": "권한 없음",
+            "en": "No permission"
+          }
+        }
+      ]
+    },
     {
       "id": "snap-keyboard",
       "package": "com.minq.snapkeyboard",
