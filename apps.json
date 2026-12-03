@@ -6,8 +6,7 @@
       "id": "snapblur",
       "package": "com.sssnaplab.snapblur",
       "icon": "img/snapblur.png",
-      "status": "review",
-      "new": true,
+      "status": "open",
       "version": "1.0.0",
       "internet": false,
       "name": {
@@ -47,7 +46,8 @@
             "en": "No permission"
           }
         }
-      ]
+      ],
+      "new": true
     },
     {
       "id": "snap-keyboard",
@@ -113,7 +113,7 @@
       "package": "com.minq.voiceclock",
       "icon": "img/voiceclock.png",
       "status": "request",
-      "version": "1.4.0",
+      "version": "1.4.1",
       "internet": false,
       "name": {
         "ko": "음성 시계 – 말하는 타이머",
@@ -329,21 +329,21 @@
         "en": "Cosmic Zoom"
       },
       "pitch": {
-        "ko": "손가락으로 벌리고 오므려서 은하단부터 쿼크까지 오가는 어린이 크기 탐험 놀이",
-        "en": "A pinch-to-zoom journey for kids, from galaxy clusters down to quarks"
+        "ko": "손가락으로 벌리고 오므려서 다중우주(가설)부터 끈(가설)까지 오가는 어린이 크기 탐험 놀이",
+        "en": "A pinch-to-zoom journey for kids, from the multiverse (a hypothesis) down to strings (a hypothesis)"
       },
       "features": {
         "ko": [
-          "한강공원에 누운 \"나\"에서 출발해 끊김 없는 22단계 크기 여행",
-          "우주 거대 구조·우리은하·지구·한반도부터 세포·DNA·원자·쿼크까지",
-          "\"세포를 찾아라!\" 미션과 별점, 22단계를 모으는 크기 도감",
-          "화면 가로 길이를 km, 광년, 나노미터, 10의 거듭제곱으로 실시간 표시"
+          "한강공원에 누운 \"나\"에서 출발해 우주 거대 구조부터 쿼크까지, 양끝은 가설 상상도",
+          "손·눈·심장·뇌·폐·뼈·치아 등 11개 몸속 갈래, 55단계 크기 도감",
+          "미션과 별점, 퀴즈, 어린이부터 전문 수준까지 단계별 설명",
+          "지구·우주 NASA 실제 사진, 화면 가로 길이를 실시간 표시"
         ],
         "en": [
-          "Starts from \"me\" lying in a park and zooms through 22 seamless levels",
-          "From the cosmic web, the Milky Way and Earth to cells, DNA, atoms and quarks",
-          "Find-it missions with star ratings and a size collection to complete",
-          "Live screen width in km, light-years, nanometres and powers of ten"
+          "Start from \"me\" in a park, zoom to the cosmic web or down to quarks; both ends are hypotheses",
+          "11 body paths (hand, eye, heart, brain, lungs, bones, teeth and more) and a 55-level size book",
+          "Missions, quizzes and explanations from kid level to expert",
+          "Real NASA imagery and a live screen-width readout"
         ]
       },
       "spec": [
@@ -363,8 +363,8 @@
             "en": "Languages"
           },
           "v": {
-            "ko": "한국어",
-            "en": "Korean"
+            "ko": "한국어 · 영어 · 일본어 · 중국어",
+            "en": "Korean · English · Japanese · Chinese"
           }
         },
         {
@@ -383,7 +383,6 @@
     {
       "id": "blackhole-odyssey",
       "package": "com.sssnaplab.blackholeodyssey",
-      "new": true,
       "icon": "img/blackhole.png",
       "status": "open",
       "version": "1.0.0",
@@ -451,7 +450,6 @@
     {
       "id": "number-quest",
       "package": "com.sssnaplab.numberquest",
-      "new": true,
       "icon": "img/numberquest.png",
       "status": "open",
       "version": "1.0.1",
@@ -472,13 +470,13 @@
         "ko": [
           "6개 나라 48단계: 수 세기·덧셈·뺄셈·두 자리 셈·곱셈구구",
           "나라마다 하트 3개 보스전, 60초 번개 도전과 연속 기록",
-          "틀리면 10칸 상자·수직선·십 모형 그림 힌트, 비슷한 문제로 한 번 더",
+          "막히면 💡힌트 버튼으로 10칸 상자·수직선·십 모형 그림, 틀린 문제는 비슷하게 한 번 더",
           "문제를 소리 내어 읽어 주고, 보호자 화면에서 기술별 정답률 확인"
         ],
         "en": [
           "6 lands, 48 levels: counting, adding, subtracting, two-digit sums and times tables",
           "A 3-heart boss in every land, a 60-second Daily Dash and streaks",
-          "Picture hints with ten frames, number lines and tens blocks, then a similar retry",
+          "A hint button shows ten frames, number lines and tens blocks; missed questions return",
           "Questions read aloud, and a parent screen with accuracy by skill"
         ]
       },
@@ -519,7 +517,6 @@
     {
       "id": "times-jump",
       "package": "com.sssnaplab.timesjump",
-      "new": true,
       "icon": "img/timesjump.png",
       "status": "open",
       "version": "1.3.0",
@@ -538,16 +535,16 @@
       },
       "features": {
         "ko": [
-          "여우 피코와 9개 월드 35스테이지를 달리고 점프하는 횡스크롤 액션",
+          "여우 피코와 9개 월드 35스테이지 + EX 스테이지 9개를 달리고 점프하는 횡스크롤 액션",
           "× 블록을 머리로 치면 곱셈 문제, 자물쇠 문은 답을 입력해야 열림",
           "성 끝 구구단 감옥과 보스전, 틀리면 점 묶음·뛰어 세기 그림 풀이",
-          "틀린 곱셈은 더 자주 출제, 72개 곱셈을 한눈에 보는 구구 나무집"
+          "틀린 곱셈은 더 자주 출제, 구구 나무집, 보호자 PIN·놀이 시간 제한"
         ],
         "en": [
-          "Run and jump through 9 worlds and 35 stages with Pico the fox",
+          "Run and jump through 9 worlds, 35 stages and 9 EX stages with Pico the fox",
           "Bonk a × block for a times question; lock gates open only with the answer",
           "Times jail and a boss in every fort; wrong answers explained with dot groups and skip counting",
-          "Missed facts come back more often; a treehouse chart of all 72 facts"
+          "Missed facts come back more often; a times-table treehouse and parental play-time limits"
         ]
       },
       "spec": [
@@ -597,7 +594,6 @@
     {
       "id": "pico-antarctic",
       "package": "com.sssnaplab.picoantarctic",
-      "new": true,
       "icon": "img/picoantarctic.png",
       "status": "open",
       "version": "1.1.1",
@@ -675,7 +671,6 @@
     {
       "id": "pico-beans",
       "package": "com.sssnaplab.picobeans",
-      "new": true,
       "icon": "img/picobeans.png",
       "status": "open",
       "version": "1.1.0",
@@ -743,10 +738,9 @@
     {
       "id": "pico-survivor",
       "package": "com.sssnaplab.picosurvivor",
-      "new": true,
       "icon": "img/picosurvivor.png",
       "status": "open",
-      "version": "2.0.0",
+      "version": "2.1.0",
       "internet": false,
       "name": {
         "ko": "피코 서바이버",
@@ -765,13 +759,15 @@
           "손가락 하나로 이동, 공격은 자동. 무기 10종·보조 장비 10종·진화 10종",
           "아이템을 먹으면 구구단 문제! 맞히면 효과 최대, 틀리면 묶음 그림 풀이, 구구단으로 부활",
           "장비 6부위·5등급 합성·강화, 재능 60개, 10개 챕터와 보스 10마리",
-          "보호자 설정: 하루 놀이 시간(기본 30분)·PIN·연습할 단, 광고·결제 없음"
+          "보호자 설정: 하루 놀이 시간(기본 30분)·PIN·연습할 단, 광고·결제 없음",
+          "구글 계정(Play 게임즈)에 진행 상황 저장·불러오기"
         ],
         "en": [
           "Move with one finger, attacks fire on their own: 10 weapons, 10 passives, 10 evolutions",
           "Pick up an item and a times-table question appears; answer right for the full effect, revive with times tables",
           "6 gear slots x 5 rarities to merge and upgrade, 60 talents, 10 chapters and 10 bosses",
-          "Parental controls: daily play time (30 min default), PIN, choose tables; no ads or purchases"
+          "Parental controls: daily play time (30 min default), PIN, choose tables; no ads or purchases",
+          "Save and restore progress with your Google account (Play Games)"
         ]
       },
       "spec": [
@@ -807,6 +803,63 @@
         }
       ],
       "video": "HrknB5BI1ew"
+    },
+    {
+      "id": "snapreceipt",
+      "package": "com.sssnaplab.snapreceipt",
+      "icon": "img/snapreceipt.png",
+      "status": "dev",
+      "version": "1.0.2",
+      "internet": true,
+      "new": true,
+      "name": {
+        "ko": "영수증 싹 – 온디바이스 영수증 정리",
+        "en": "SnapReceipt: On-device Receipt Organizer"
+      },
+      "short": {
+        "ko": "영수증 싹",
+        "en": "SnapReceipt"
+      },
+      "pitch": {
+        "ko": "찍으면 끝. 영수증을 기기 안에서 읽어 금액·날짜·공제 태그를 정리",
+        "en": "Snap a receipt; it reads amount and date on your phone and tags it for tax time"
+      },
+      "features": {
+        "ko": [
+          "상호명·금액·날짜·사업자번호·결제수단을 기기 안에서 인식",
+          "식비·의료비·교육비·사업경비 자동 분류, 연말정산 태그",
+          "CSV 내보내기",
+          "광고·로그인 없음"
+        ],
+        "en": [
+          "Reads merchant, amount, date, business number and payment method on-device",
+          "Auto-categorises food, medical, education and business expenses with tax tags",
+          "CSV export",
+          "No ads or sign-in"
+        ]
+      },
+      "spec": [
+        {
+          "k": {
+            "ko": "언어",
+            "en": "Languages"
+          },
+          "v": {
+            "ko": "한국어 영수증",
+            "en": "Korean receipts"
+          }
+        },
+        {
+          "k": {
+            "ko": "권한",
+            "en": "Permission"
+          },
+          "v": {
+            "ko": "카메라",
+            "en": "Camera"
+          }
+        }
+      ]
     }
   ]
 }

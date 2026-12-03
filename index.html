@@ -285,7 +285,7 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
     releasing:{ko: '참여 가능 (출시 검토 중)', en: 'Open (release in review)'},
     review: {ko: 'Google 검토 후 열림', en: 'Opens after Google review'}
   };
-  var FILTERS = [['all', '전체', 'All'], ['open', '참여 가능', 'Open'], ['request', '신청 후 참여', 'On request'], ['review', '검토 중', 'In review'], ['full', '모집 완료', 'Full'], ['releasing', '출시 검토 중', 'Releasing'], ['live', '출시', 'Released']];
+  var FILTERS = [['all', '전체', 'All'], ['open', '참여 가능', 'Open'], ['request', '신청 후 참여', 'On request'], ['review', '검토 중', 'In review'], ['full', '모집 완료', 'Full'], ['releasing', '출시 검토 중', 'Releasing'], ['live', '출시', 'Released'], ['dev', '개발 중', 'In development']];
   function esc(t) { return String(t).replace(/[&<>"]/g, function (c) { return {'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]; }); }
   function bi(o, tag, cls) { tag = tag || 'span'; cls = cls ? ' class="' + cls + '"' : '';
     if (o.ko === o.en) return '<' + tag + cls + '>' + esc(o.ko) + '</' + tag + '>';
