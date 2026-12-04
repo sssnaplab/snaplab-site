@@ -134,6 +134,12 @@ section.join { padding-block: 64px 40px; }
 .join ol p { margin: 4px 0 0; color: var(--muted); font-size: 15px; }
 .join .links { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 18px 20px; display: grid; gap: 10px; font-size: 15px; }
 .join .links div { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.fix { margin-top: 26px; border: 2px solid var(--wait); border-radius: 14px; padding: 18px 20px; background: var(--panel); word-break: keep-all; }
+.fix h3 { margin: 0 0 10px; font-size: 18px; }
+.fix ol { counter-reset: none; gap: 10px; }
+.fix ol li { display: block; }
+.fix ol li::before { display: none; }
+.fix p { margin: 4px 0 0; color: var(--muted); font-size: 15px; }
 .join .links small { color: var(--muted); font-size: 13px; }
 
 footer { padding-block: 40px 56px; color: var(--muted); font-size: 14px; border-top: 1px solid var(--line); margin-top: 32px; }
@@ -185,6 +191,10 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
           <li><span>2</span><div>
             <b lang="ko">앱마다 "테스터 되기" → 설치</b><b lang="en">"Become a tester" per app → install</b>
             <p><a href="#join"><span lang="ko">앱별 링크 ↓</span><span lang="en">App links ↓</span></a></p></div></li>
+          <li><span>!</span><div>
+            <b lang="ko">"항목을 찾을 수 없음"이면</b><b lang="en">"Item not found"?</b>
+            <p lang="ko">Play 스토어 계정을 그룹 가입한 Gmail 로 바꾸세요. <a href="#not-found">해결법 ↓</a></p>
+            <p lang="en">Switch the Play Store to the Gmail you joined with. <a href="#not-found">Fixes ↓</a></p></div></li>
         </ol>
       </div>
     </div>
@@ -226,6 +236,7 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
       <p class="eyebrow">Testers wanted</p>
       <h2 id="join-h"><span lang="ko">테스터가 되어 주세요</span><span lang="en">Become a tester</span></h2>
       <div class="join-box">
+        <div>
         <ol>
           <li><div><b lang="ko">테스터 그룹 가입</b><b lang="en">Join the tester group</b>
             <p lang="ko">Chrome에서, 폰의 Google 계정으로 <a href="https://groups.google.com/g/snaplab-testers">snaplab-testers</a> 그룹에 먼저 가입합니다. 한 번 가입하면 "참여 가능" 앱 모두에 쓰여요.</p>
@@ -237,6 +248,24 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
             <p lang="ko">Google Play 정책상 정식 출시 전에 테스터 12명이 14일 동안 설치해 둬야 합니다. 가끔 열어서 써 주시면 큰 도움이 돼요.</p>
             <p lang="en">Google Play needs 12 testers to keep the app installed for 14 days before public release. Opening it now and then helps a lot.</p></div></li>
         </ol>
+        <div class="fix" id="not-found">
+          <h3 lang="ko">⚠️ Play 스토어에서 "항목을 찾을 수 없습니다"가 나오면</h3>
+          <h3 lang="en">⚠️ Play Store says "Item not found"?</h3>
+          <ol>
+            <li><b lang="ko">① Play 스토어 계정부터 확인</b><b lang="en">① Check the Play Store account</b>
+              <p lang="ko">Play 스토어 앱 오른쪽 위 프로필 사진을 눌러, 그룹에 가입하고 "테스터 되기"를 누른 그 Gmail 로 바꿔 주세요. 폰에 계정이 여러 개면 대부분 이 문제예요.</p>
+              <p lang="en">Tap your profile photo in the Play Store and switch to the Gmail you used to join the group and become a tester.</p></li>
+            <li><b lang="ko">② 10분~몇 시간 기다리기</b><b lang="en">② Wait a little</b>
+              <p lang="ko">"테스터 되기" 직후엔 반영이 늦을 수 있어요. Play 스토어 앱을 완전히 닫았다가 다시 열어 보세요.</p>
+              <p lang="en">Right after becoming a tester it can take from minutes to a few hours. Fully close and reopen the Play Store.</p></li>
+            <li><b lang="ko">③ 그래도 안 되면 Chrome 에서 설치</b><b lang="en">③ Install from Chrome instead</b>
+              <p lang="ko">Chrome 에서 같은 계정으로 앱별 참여 링크를 열고, 아래 "Google Play에서 다운로드" → "설치"를 누르면 폰으로 바로 설치돼요.</p>
+              <p lang="en">Open the app's test link in Chrome with the same account, tap "Download it on Google Play", then "Install".</p></li>
+          </ol>
+          <p lang="ko">그래도 안 되면 snaplabpresent@gmail.com 으로 Gmail 주소와 앱 이름을 보내 주세요.</p>
+          <p lang="en">Still stuck? Email snaplabpresent@gmail.com with your Gmail address and the app name.</p>
+        </div>
+        </div>
         <div class="links" id="join-links">
           <small lang="ko">안드로이드 폰만 참여할 수 있어요.</small>
           <small lang="en">Android phones only.</small>
