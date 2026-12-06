@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "group": "https://groups.google.com/g/snaplab-testers",
   "apps": [
     {
@@ -53,7 +53,7 @@
       "id": "snap-keyboard",
       "package": "com.minq.snapkeyboard",
       "icon": "img/keyboard.png",
-      "status": "releasing",
+      "status": "live",
       "version": "1.0.7",
       "internet": false,
       "name": {
@@ -112,7 +112,7 @@
       "id": "voice-clock",
       "package": "com.minq.voiceclock",
       "icon": "img/voiceclock.png",
-      "status": "releasing",
+      "status": "live",
       "version": "1.4.2",
       "internet": false,
       "name": {
