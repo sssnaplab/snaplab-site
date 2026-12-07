@@ -860,6 +860,63 @@
           }
         }
       ]
+    },
+    {
+      "id": "nova-legion",
+      "package": "com.sssnaplab.novalegion",
+      "icon": "img/novalegion.png",
+      "status": "review",
+      "version": "1.0.0",
+      "internet": true,
+      "new": true,
+      "name": {
+        "ko": "노바 레기온: 은하 방어전",
+        "en": "Nova Legion: Galactic Defense"
+      },
+      "short": {
+        "ko": "노바 레기온",
+        "en": "Nova Legion"
+      },
+      "pitch": {
+        "ko": "게이트로 부대를 불려 몰려오는 외계 군단을 막는 우주 디펜스 러너",
+        "en": "Multiply your squad through gates and hold back the alien swarm"
+      },
+      "features": {
+        "ko": [
+          "지구에서 안드로메다까지 10개 전선·100 스테이지",
+          "7명의 지휘관과 필살기, 일반/PRO 모드",
+          "NASA 실제 우주 사진 배경",
+          "13개 언어"
+        ],
+        "en": [
+          "10 fronts from Earth to Andromeda, 100 stages",
+          "7 commanders with ultimates, Normal/PRO modes",
+          "Real NASA space photos as backdrops",
+          "13 languages"
+        ]
+      },
+      "spec": [
+        {
+          "k": {
+            "ko": "등급",
+            "en": "Rating"
+          },
+          "v": {
+            "ko": "12세 이상(판타지 폭력)",
+            "en": "12+ (fantasy violence)"
+          }
+        },
+        {
+          "k": {
+            "ko": "광고",
+            "en": "Ads"
+          },
+          "v": {
+            "ko": "보상형 광고(선택)",
+            "en": "Optional rewarded ads"
+          }
+        }
+      ]
     }
   ]
 }
