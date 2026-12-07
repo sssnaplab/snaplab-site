@@ -4,6 +4,7 @@
   "apps": [
     {
       "id": "snapblur",
+      "cat": "tools",
       "package": "com.sssnaplab.snapblur",
       "icon": "img/snapblur.png",
       "status": "open",
@@ -51,6 +52,7 @@
     },
     {
       "id": "snap-keyboard",
+      "cat": "tools",
       "package": "com.minq.snapkeyboard",
       "icon": "img/keyboard.png",
       "status": "live",
@@ -110,6 +112,7 @@
     },
     {
       "id": "voice-clock",
+      "cat": "tools",
       "package": "com.minq.voiceclock",
       "icon": "img/voiceclock.png",
       "status": "live",
@@ -179,6 +182,7 @@
     },
     {
       "id": "snapqr",
+      "cat": "tools",
       "package": "com.sssnaplab.snapqr",
       "icon": "img/snapqr.png",
       "status": "live",
@@ -248,6 +252,7 @@
     },
     {
       "id": "shush-meter",
+      "cat": "tools",
       "package": "com.minq.shush",
       "icon": "svg:shush",
       "status": "live",
@@ -315,6 +320,7 @@
     },
     {
       "id": "cosmic-zoom",
+      "cat": "kids",
       "package": "com.sssnaplab.cosmiczoom",
       "icon": "img/cosmiczoom.png",
       "status": "releasing",
@@ -382,6 +388,7 @@
     },
     {
       "id": "blackhole-odyssey",
+      "cat": "kids",
       "package": "com.sssnaplab.blackholeodyssey",
       "icon": "img/blackhole.png",
       "status": "open",
@@ -449,6 +456,7 @@
     },
     {
       "id": "number-quest",
+      "cat": "kids",
       "package": "com.sssnaplab.numberquest",
       "icon": "img/numberquest.png",
       "status": "open",
@@ -516,6 +524,7 @@
     },
     {
       "id": "times-jump",
+      "cat": "kids",
       "package": "com.sssnaplab.timesjump",
       "icon": "img/timesjump.png",
       "status": "open",
@@ -593,6 +602,7 @@
     },
     {
       "id": "pico-antarctic",
+      "cat": "kids",
       "package": "com.sssnaplab.picoantarctic",
       "icon": "img/picoantarctic.png",
       "status": "open",
@@ -670,6 +680,7 @@
     },
     {
       "id": "pico-beans",
+      "cat": "kids",
       "package": "com.sssnaplab.picobeans",
       "icon": "img/picobeans.png",
       "status": "open",
@@ -737,6 +748,7 @@
     },
     {
       "id": "pico-survivor",
+      "cat": "kids",
       "package": "com.sssnaplab.picosurvivor",
       "icon": "img/picosurvivor.png",
       "status": "open",
@@ -806,6 +818,7 @@
     },
     {
       "id": "snapreceipt",
+      "cat": "tools",
       "package": "com.sssnaplab.snapreceipt",
       "icon": "img/snapreceipt.png",
       "status": "dev",
@@ -863,6 +876,7 @@
     },
     {
       "id": "nova-legion",
+      "cat": "games",
       "package": "com.sssnaplab.novalegion",
       "icon": "img/novalegion.png",
       "status": "review",
@@ -916,7 +930,8 @@
             "en": "Optional rewarded ads"
           }
         }
-      ]
+      ],
+      "age": "12+"
     }
   ]
 }

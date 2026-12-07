@@ -116,6 +116,12 @@ h2 { font-family: var(--font-display); font-weight: 800; font-size: clamp(26px, 
 .stage i { height: 5px; border-radius: 3px; background: var(--line); }
 .stage i.on { background: currentColor; }
 
+.tabs { display: flex; gap: 6px; flex-wrap: wrap; margin: 0 0 18px; border-bottom: 1px solid var(--line); }
+.tabs button { font: 700 16px var(--font-body); border: 0; border-bottom: 3px solid transparent; background: none; color: var(--muted); padding: 10px 14px 9px; cursor: pointer; margin-bottom: -1px; }
+.tabs button b { font: 500 12px var(--font-mono); margin-left: 6px; }
+.tabs button[aria-selected="true"] { color: var(--ink); border-bottom-color: var(--ink); }
+.tab-note { margin: -8px 0 16px; font-size: 13px; color: var(--muted); }
+.age { font: 700 12px var(--font-mono); color: #fff; background: #d33; border-radius: 4px; padding: 2px 6px; margin-left: 8px; vertical-align: 4px; }
 .filters { display: flex; gap: 8px; flex-wrap: wrap; margin: -8px 0 8px; }
 .filters button { font: 600 14px var(--font-body); border: 1px solid var(--line); background: var(--panel); color: var(--ink); padding: 7px 14px; border-radius: 999px; cursor: pointer; }
 .filters button b { font: 500 12px var(--font-mono); color: var(--muted); margin-left: 6px; }
@@ -204,15 +210,15 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
     <div class="wrap">
       <h1 lang="ko">손에 딱 맞는 <em>작은 도구</em>를 만듭니다</h1>
       <h1 lang="en">Small tools that <em>just work</em></h1>
-      <p lang="ko">SnapLab은 매일 쓰는 안드로이드 앱을 만드는 1인 개발실입니다. 광고도, 회원가입도 없이 할 일 하나를 빠르고 확실하게 해내는 앱을 만듭니다.</p>
-      <p lang="en">SnapLab is a one-person studio making everyday Android apps. No ads, no sign-ups. Each app does one job, quickly and reliably.</p>
+      <p lang="ko">SnapLab은 매일 쓰는 안드로이드 앱을 만드는 1인 개발실입니다. 어린이 교육 앱과 생활 도구는 광고도, 회원가입도 없이 할 일 하나를 빠르고 확실하게 해냅니다.</p>
+      <p lang="en">SnapLab is a one-person studio making everyday Android apps. Our kids’ learning apps and tools have no ads and no sign-ups. Each does one job, quickly and reliably.</p>
       <nav class="shelf" id="shelf" aria-label="Apps"></nav>
     </div>
   </section>
 
   <div class="wrap">
     <div class="facts">
-      <div><b>0</b><span lang="ko">광고·회원가입·추적</span><span lang="en">ads, accounts or trackers</span></div>
+      <div><b>0</b><span lang="ko">어린이·도구 앱의 광고·회원가입·추적</span><span lang="en">ads, accounts or trackers in kids’ apps and tools</span></div>
       <div><b id="no-net">–</b><span lang="ko">인터넷 권한 자체가 없는 앱</span><span lang="en">apps with no internet permission at all</span></div>
       <div><b lang="ko">기기 안</b><b lang="en">On-device</b><span lang="ko">녹음·입력·스캔은 폰 밖으로 나가지 않음</span><span lang="en">recordings, typing and scans stay on your phone</span></div>
     </div>
@@ -222,6 +228,8 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
     <div class="wrap">
       <p class="eyebrow">Lineup · <span id="updated">2026.11</span></p>
       <h2 id="apps-h"><span lang="ko">앱 라인업</span><span lang="en">The lineup</span></h2>
+      <div class="tabs" id="tabs" role="tablist" aria-label="Category"></div>
+      <p class="tab-note" id="tab-note"></p>
       <div class="filters" id="filters" role="group" aria-label="Filter"></div>
       <div id="app-list"><noscript><p>JavaScript가 필요해요. / Please enable JavaScript.</p></noscript></div>
       <p style="color: var(--muted); font-size: 13px; margin-top: 14px;">
@@ -314,6 +322,9 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
     releasing:{ko: '참여 가능 (출시 검토 중)', en: 'Open (release in review)'},
     review: {ko: 'Google 검토 후 열림', en: 'Opens after Google review'}
   };
+  var CATS = [['kids', '어린이·교육', 'Kids & learning', '아이와 함께 쓰는 교육 게임·과학 탐험. 광고·결제 없음.', 'Learning games and science explorers for kids. No ads or purchases.'],
+    ['tools', '생활 도구', 'Everyday tools', '광고·회원가입 없는 생활 앱.', 'Everyday apps with no ads or sign-ups.'],
+    ['games', '게임 12+', 'Games 12+', '12세 이상용 게임입니다. 판타지 폭력이 있고, 선택형 보상 광고가 있을 수 있어요.', 'Games for ages 12 and up. Fantasy violence; may include optional rewarded ads.']];
   var FILTERS = [['all', '전체', 'All'], ['open', '참여 가능', 'Open'], ['request', '신청 후 참여', 'On request'], ['review', '검토 중', 'In review'], ['full', '모집 완료', 'Full'], ['releasing', '출시 검토 중', 'Releasing'], ['live', '출시', 'Released'], ['dev', '개발 중', 'In development']];
   function esc(t) { return String(t).replace(/[&<>"]/g, function (c) { return {'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]; }); }
   function bi(o, tag, cls) { tag = tag || 'span'; cls = cls ? ' class="' + cls + '"' : '';
@@ -337,8 +348,8 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
     else if (a.status === 'request') go = '<a class="go" href="' + reqMail(a) + '"><span lang="ko">참여 신청하기 (메일) →</span><span lang="en">Request to join (email) →</span></a>' +
       '<p class="note"><span lang="ko">이 앱은 등록된 계정만 참여할 수 있어요. 폰의 Gmail 주소를 보내 주시면 하루 안에 등록해 드리고, 그다음 <a href="' + testUrl(a) + '">참여 링크</a>에서 "테스터 되기"를 누르면 돼요.</span><span lang="en">This app is limited to registered accounts. Send the Gmail address on your phone and we add it within a day; then tap "Become a tester" on the <a href="' + testUrl(a) + '">test link</a>.</span></p>';
     else if (a.status === 'full') go = '<p class="note"><span lang="ko">테스터 모집이 끝났어요. 정식 출시 때 다시 알려 드릴게요.</span><span lang="en">Tester spots are full. Watch for the public release.</span></p>';
-    return '<article class="app' + (fresh ? ' new' : '') + '" id="' + a.id + '" data-status="' + a.status + '">' +
-      '<div class="id"><div class="icon">' + icon(a, '') + '</div><div>' + bi(a.name, 'h3') + bi(a.pitch, 'p', 'pitch') +
+    return '<article class="app' + (fresh ? ' new' : '') + '" id="' + a.id + '" data-status="' + a.status + '" data-cat="' + (a.cat || 'tools') + '">' +
+      '<div class="id"><div class="icon">' + icon(a, '') + '</div><div>' + (a.age ? bi(a.name, 'h3').replace(/<\/h3>/g, '<span class="age">' + esc(a.age) + '</span></h3>') : bi(a.name, 'h3')) + bi(a.pitch, 'p', 'pitch') +
       '<ul lang="ko">' + a.features.ko.map(function (f) { return '<li>' + esc(f) + '</li>'; }).join('') + '</ul>' +
       '<ul lang="en">' + a.features.en.map(function (f) { return '<li>' + esc(f) + '</li>'; }).join('') + '</ul>' + video(a) + '</div></div>' +
       '<aside class="spec"><dl><dt lang="ko">상태</dt><dt lang="en">Status</dt><dd>' +
@@ -349,26 +360,44 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
   function render(d) {
     var apps = d.apps;
     document.getElementById('updated').textContent = d.updated.replace(/-/g, '.');
-    document.getElementById('shelf').innerHTML = apps.map(function (a) {
+    var kidsTools = apps.filter(function (a) { return a.cat !== 'games'; });
+    document.getElementById('shelf').innerHTML = kidsTools.map(function (a) {
       return '<a href="#' + a.id + '" title="' + esc(a.short.en) + '">' + icon(a, a.short.en) + '</a>'; }).join('');
-    var nn = apps.filter(function (a) { return !a.internet; }).length;
-    document.getElementById('no-net').textContent = nn + ' / ' + apps.length;
+    var nn = kidsTools.filter(function (a) { return !a.internet; }).length;
+    document.getElementById('no-net').textContent = nn + ' / ' + kidsTools.length;
     var list = document.getElementById('app-list');
     list.innerHTML = apps.map(function (a, i) { return card(a, a.new); }).join('');
-    var counts = {all: apps.length};
-    apps.forEach(function (a) { counts[a.status] = (counts[a.status] || 0) + 1; });
-    var fb = document.getElementById('filters');
-    fb.innerHTML = FILTERS.filter(function (f) { return counts[f[0]]; }).map(function (f) {
-      return '<button type="button" data-f="' + f[0] + '" aria-pressed="' + (f[0] === 'all') + '"><span lang="ko">' + f[1] + '</span><span lang="en">' + f[2] + '</span><b>' + counts[f[0]] + '</b></button>'; }).join('');
-    fb.addEventListener('click', function (e) {
-      var b = e.target.closest('button'); if (!b) return;
-      fb.querySelectorAll('button').forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); });
-      list.querySelectorAll('.app').forEach(function (el) { el.hidden = b.dataset.f !== 'all' && el.dataset.status !== b.dataset.f; });
-    });
+    var cat = 'kids', st = 'all';
+    var tabs = document.getElementById('tabs'), fb = document.getElementById('filters'), note = document.getElementById('tab-note');
+    tabs.innerHTML = CATS.filter(function (c) { return apps.some(function (a) { return (a.cat || 'tools') === c[0]; }); }).map(function (c) {
+      var n = apps.filter(function (a) { return (a.cat || 'tools') === c[0]; }).length;
+      return '<button type="button" role="tab" data-c="' + c[0] + '"><span lang="ko">' + c[1] + '</span><span lang="en">' + c[2] + '</span><b>' + n + '</b></button>'; }).join('');
+    function apply() {
+      tabs.querySelectorAll('button').forEach(function (x) { x.setAttribute('aria-selected', String(x.dataset.c === cat)); });
+      var c = CATS.filter(function (x) { return x[0] === cat; })[0];
+      note.innerHTML = '<span lang="ko">' + c[3] + '</span><span lang="en">' + c[4] + '</span>';
+      var inCat = apps.filter(function (a) { return (a.cat || 'tools') === cat; });
+      var counts = {all: inCat.length};
+      inCat.forEach(function (a) { counts[a.status] = (counts[a.status] || 0) + 1; });
+      if (!counts[st]) st = 'all';
+      fb.innerHTML = FILTERS.filter(function (f) { return counts[f[0]]; }).map(function (f) {
+        return '<button type="button" data-f="' + f[0] + '" aria-pressed="' + (f[0] === st) + '"><span lang="ko">' + f[1] + '</span><span lang="en">' + f[2] + '</span><b>' + counts[f[0]] + '</b></button>'; }).join('');
+      list.querySelectorAll('.app').forEach(function (el) { el.hidden = el.dataset.cat !== cat || (st !== 'all' && el.dataset.status !== st); });
+    }
+    function show(id) {
+      var a = apps.filter(function (x) { return x.id === id; })[0]; if (!a) return false;
+      cat = a.cat || 'tools'; st = 'all'; apply();
+      var t = document.getElementById(id); if (t) t.scrollIntoView(); return true;
+    }
+    tabs.addEventListener('click', function (e) { var b = e.target.closest('button'); if (!b) return; cat = b.dataset.c; st = 'all'; apply(); });
+    fb.addEventListener('click', function (e) { var b = e.target.closest('button'); if (!b) return; st = b.dataset.f; apply(); });
+    document.getElementById('shelf').addEventListener('click', function (e) {
+      var l = e.target.closest('a'); if (!l) return; e.preventDefault(); history.replaceState(null, '', l.getAttribute('href')); show(l.getAttribute('href').slice(1)); });
+    apply();
     var jl = document.getElementById('join-links');
     jl.insertAdjacentHTML('afterbegin', apps.filter(function (a) { return LINK[a.status]; }).map(function (a) {
-      return '<div><a href="' + testUrl(a) + '">' + bi(a.short) + '</a>' + bi(LINK[a.status], 'small') + '</div>'; }).join(''));
-    if (location.hash) { var t = document.getElementById(location.hash.slice(1)); if (t) t.scrollIntoView(); }
+      return '<div><a href="' + testUrl(a) + '">' + bi(a.short) + '</a>' + (a.age ? ' <span class="age">' + esc(a.age) + '</span>' : '') + bi(LINK[a.status], 'small') + '</div>'; }).join(''));
+    if (location.hash) show(location.hash.slice(1));
   }
   fetch('apps.json', {cache: 'no-cache'}).then(function (r) { return r.json(); }).then(render).catch(function () {
     document.getElementById('app-list').innerHTML = '<p>앱 목록을 불러오지 못했어요. 새로고침해 주세요. / Could not load the app list.</p>';
