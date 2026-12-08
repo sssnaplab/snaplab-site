@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-08",
   "group": "https://groups.google.com/g/snaplab-testers",
   "apps": [
     {
@@ -879,7 +879,7 @@
       "cat": "games",
       "package": "com.sssnaplab.novalegion",
       "icon": "img/novalegion.png",
-      "status": "review",
+      "status": "open",
       "version": "1.1.0",
       "internet": true,
       "new": true,
