@@ -939,8 +939,8 @@
       "package": "com.sssnaplab.polygonpunch",
       "icon": "img/polygonpunch.png",
       "status": "review",
-      "version": "1.0.0",
-      "internet": false,
+      "version": "1.1.0",
+      "internet": true,
       "new": true,
       "name": {
         "ko": "폴리곤 펀치: 3D 복싱",
@@ -956,16 +956,16 @@
       },
       "features": {
         "ko": [
-          "잽·스트레이트·훅·어퍼·바디, 가드와 회피 카운터",
-          "중계·링사이드·어깨너머 등 5가지 카메라",
-          "다운 카운트와 KO 슬로 리플레이",
-          "12명 랭커 커리어·훈련·타이틀 방어전"
+          "필살기·콤보·퍼펙트 회피, 5가지 카메라",
+          "커리어·서바이벌·라이벌 재대결",
+          "체육관 미니게임·꾸미기 상점·업적 30개",
+          "다운 카운트와 KO 슬로 리플레이"
         ],
         "en": [
-          "Jab, cross, hook, uppercut and body shots with guard and slip counters",
-          "5 camera angles including TV, ringside and over-the-shoulder",
-          "Knockdown counts and slow-motion KO replays",
-          "Career against 12 ranked fighters, training and title defenses"
+          "Special moves, combos and perfect slips with 5 camera angles",
+          "Career, Survival and rival rematches",
+          "Gym minigames, cosmetic shop and 30 achievements",
+          "Knockdown counts and slow-motion KO replays"
         ]
       },
       "spec": [
@@ -985,8 +985,8 @@
             "en": "Ads"
           },
           "v": {
-            "ko": "없음",
-            "en": "None"
+            "ko": "보상형 광고(선택)",
+            "en": "Optional rewarded ads"
           }
         }
       ],
