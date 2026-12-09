@@ -932,6 +932,65 @@
         }
       ],
       "age": "12+"
+    },
+    {
+      "id": "polygon-punch",
+      "cat": "games",
+      "package": "com.sssnaplab.polygonpunch",
+      "icon": "img/polygonpunch.png",
+      "status": "review",
+      "version": "1.0.0",
+      "internet": false,
+      "new": true,
+      "name": {
+        "ko": "폴리곤 펀치: 3D 복싱",
+        "en": "Polygon Punch: 3D Boxing"
+      },
+      "short": {
+        "ko": "폴리곤 펀치",
+        "en": "Polygon Punch"
+      },
+      "pitch": {
+        "ko": "폴리곤 3D 복서로 랭킹 밖 신인에서 세계 챔피언까지 올라가는 복싱 게임",
+        "en": "Box your way from unranked rookie to world champion in polygon 3D"
+      },
+      "features": {
+        "ko": [
+          "잽·스트레이트·훅·어퍼·바디, 가드와 회피 카운터",
+          "중계·링사이드·어깨너머 등 5가지 카메라",
+          "다운 카운트와 KO 슬로 리플레이",
+          "12명 랭커 커리어·훈련·타이틀 방어전"
+        ],
+        "en": [
+          "Jab, cross, hook, uppercut and body shots with guard and slip counters",
+          "5 camera angles including TV, ringside and over-the-shoulder",
+          "Knockdown counts and slow-motion KO replays",
+          "Career against 12 ranked fighters, training and title defenses"
+        ]
+      },
+      "spec": [
+        {
+          "k": {
+            "ko": "등급",
+            "en": "Rating"
+          },
+          "v": {
+            "ko": "12세 이상(폭력, 피 없음)",
+            "en": "12+ (violence, no blood)"
+          }
+        },
+        {
+          "k": {
+            "ko": "광고",
+            "en": "Ads"
+          },
+          "v": {
+            "ko": "없음",
+            "en": "None"
+          }
+        }
+      ],
+      "age": "12+"
     }
   ]
 }
