@@ -129,6 +129,7 @@ h2 { font-family: var(--font-display); font-weight: 800; font-size: clamp(26px, 
 .filters button[aria-pressed="true"] b { color: var(--bg); opacity: .7; }
 .video { display: inline-flex; align-items: center; gap: 12px; margin-top: 16px; padding: 6px 14px 6px 6px; border: 1px solid var(--line); border-radius: 12px; background: var(--panel); font-weight: 700; font-size: 14px; text-decoration: none; color: var(--ink); }
 .video img { width: 96px; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 8px; display: block; background: var(--line); }
+.video.page { padding: 10px 14px; margin-left: 8px; }
 .video:hover { border-color: var(--blue); color: var(--blue); }
 .spec .note { margin: 14px 0 0; font-size: 13px; color: var(--muted); }
 .app.new .id h3::after { content: "NEW"; font: 600 11px var(--font-mono); letter-spacing: .08em; color: #111; background: var(--snap); border-radius: 4px; padding: 2px 6px; margin-left: 8px; vertical-align: 4px; }
@@ -351,7 +352,7 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
     return '<article class="app' + (fresh ? ' new' : '') + '" id="' + a.id + '" data-status="' + a.status + '" data-cat="' + (a.cat || 'tools') + '">' +
       '<div class="id"><div class="icon">' + icon(a, '') + '</div><div>' + (a.age ? bi(a.name, 'h3').replace(/<\/h3>/g, '<span class="age">' + esc(a.age) + '</span></h3>') : bi(a.name, 'h3')) + bi(a.pitch, 'p', 'pitch') +
       '<ul lang="ko">' + a.features.ko.map(function (f) { return '<li>' + esc(f) + '</li>'; }).join('') + '</ul>' +
-      '<ul lang="en">' + a.features.en.map(function (f) { return '<li>' + esc(f) + '</li>'; }).join('') + '</ul>' + video(a) + '</div></div>' +
+      '<ul lang="en">' + a.features.en.map(function (f) { return '<li>' + esc(f) + '</li>'; }).join('') + '</ul>' + video(a) + (a.page ? '<a class="video page" href="' + a.id + '/"><span lang="ko">📖 소개 페이지</span><span lang="en">📖 App page</span></a>' : '') + '</div></div>' +
       '<aside class="spec"><dl><dt lang="ko">상태</dt><dt lang="en">Status</dt><dd>' +
       '<span class="pill ' + st.c + '" lang="ko">' + st.ko + '</span><span class="pill ' + st.c + '" lang="en">' + st.en + '</span>' +
       '<div class="stage" style="color: var(--' + st.c + ')" aria-hidden="true">' + bars + '</div></dd>' +

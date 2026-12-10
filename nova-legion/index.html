@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nova Legion · SnapLab</title>
+<meta name="description" content="게이트로 부대를 불려 몰려오는 외계 군단을 막는 우주 디펜스 러너">
+<meta property="og:title" content="노바 레기온: 은하 방어전">
+<meta property="og:description" content="게이트로 부대를 불려 몰려오는 외계 군단을 막는 우주 디펜스 러너">
+<meta property="og:image" content="https://sssnaplab.github.io/snaplab-site/img/novalegion.png">
+<link rel="icon" href="../img/novalegion.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gothic+A1:wght@400;600;800;900&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+:root { --bg:#f2f4f8; --panel:#fff; --ink:#10141d; --muted:#5a6273; --line:#d9dee8; --blue:#2a5bf0; --snap:#f2c200;
+  --font:"Gothic A1","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif; --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg:#0c0f15; --panel:#141923; --ink:#e9edf5; --muted:#98a1b3; --line:#262d3b; --blue:#6f93ff; color-scheme:dark; } }
+:root[data-theme="dark"] { --bg:#0c0f15; --panel:#141923; --ink:#e9edf5; --muted:#98a1b3; --line:#262d3b; --blue:#6f93ff; color-scheme:dark; }
+* { box-sizing:border-box }
+body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.65 var(--font); }
+html:not([data-lang="en"]) [lang="en"] { display:none!important } html[data-lang="en"] [lang="ko"] { display:none!important }
+.wrap { max-width:1080px; margin:0 auto; padding:0 max(16px,env(safe-area-inset-left,0px)) 0 max(16px,env(safe-area-inset-right,0px)); }
+a { color:var(--blue); text-underline-offset:3px }
+header { display:flex; justify-content:space-between; align-items:center; padding:20px 0; gap:12px }
+.back { font-weight:800; text-decoration:none; color:var(--ink) }
+.lang { display:flex; border:1px solid var(--line); border-radius:999px; padding:3px; background:var(--panel) }
+.lang button { font:500 13px var(--mono); border:0; background:transparent; color:var(--muted); padding:5px 12px; border-radius:999px; cursor:pointer }
+.lang button[aria-pressed="true"] { background:var(--ink); color:var(--bg) }
+.hero { display:grid; grid-template-columns:1fr auto; gap:32px; align-items:start; padding:16px 0 40px }
+.hero > *, .cols > * { min-width:0 }
+.id { display:flex; gap:20px; align-items:center } h1 { overflow-wrap:anywhere }
+.id img { width:96px; height:96px; border-radius:22px; box-shadow:0 8px 24px rgba(0,0,0,.18) }
+h1 { font-size:clamp(28px,5vw,44px); line-height:1.15; margin:0; letter-spacing:-.02em; font-weight:900 }
+.age { font:500 13px var(--mono); border:1px solid var(--line); border-radius:6px; padding:2px 6px; margin-left:10px; vertical-align:middle; color:var(--muted) }
+.pitch { font-size:19px; color:var(--muted); margin:16px 0 0; max-width:36em }
+.go { display:inline-block; margin-top:24px; background:var(--blue); color:#fff; font-weight:800; padding:12px 22px; border-radius:12px; text-decoration:none }
+.note { font-size:14px; color:var(--muted); max-width:34em }
+.short { width:300px; aspect-ratio:9/16; border-radius:18px; overflow:hidden; background:#000; box-shadow:0 12px 32px rgba(0,0,0,.25) }
+.short iframe { width:100%; height:100%; border:0; display:block }
+h2 { font-size:22px; margin:40px 0 16px; font-weight:900 }
+.shots { display:flex; gap:14px; overflow-x:auto; padding-bottom:12px; scroll-snap-type:x mandatory }
+.shots img { height:520px; max-width:none; border-radius:14px; border:1px solid var(--line); scroll-snap-align:start; flex:none }
+.cols { display:grid; grid-template-columns:1.4fr 1fr; gap:32px; padding-bottom:56px }
+ul { margin:0; padding-left:20px } li { margin:6px 0 }
+dl { display:grid; grid-template-columns:auto 1fr; gap:8px 16px; margin:0; background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:18px }
+dt { font:500 13px var(--mono); color:var(--muted) } dd { margin:0; font-weight:600 }
+footer { border-top:1px solid var(--line); padding:20px 0 40px; color:var(--muted); font-size:14px }
+@media (max-width:760px) { .hero,.cols { grid-template-columns:1fr } .short { width:100%; max-width:340px; margin:0 auto }
+  .shots img { height:400px } .id img { width:72px; height:72px } }
+</style>
+<body>
+<div class="wrap">
+<header><a class="back" href="../#nova-legion"><span lang="ko">← SnapLab 전체 앱</span><span lang="en">← All SnapLab apps</span></a>
+<div class="lang"><button data-l="ko">한국어</button><button data-l="en">EN</button></div></header>
+<section class="hero"><div>
+<div class="id"><img src="../img/novalegion.png" alt=""><h1><span lang="ko">노바 레기온: 은하 방어전</span><span lang="en">Nova Legion: Galactic Defense</span><span class="age">12+</span></h1></div>
+<p class="pitch" lang="ko">게이트로 부대를 불려 몰려오는 외계 군단을 막는 우주 디펜스 러너</p><p class="pitch" lang="en">Multiply your squad through gates and hold back the alien swarm</p>
+<a class="go" href="https://play.google.com/apps/testing/com.sssnaplab.novalegion"><span lang="ko">테스트 참여하기 →</span><span lang="en">Join the test →</span></a><p class="note"><span lang="ko">먼저 <a href="https://groups.google.com/g/snaplab-testers">snaplab-testers 그룹</a>에 가입하고, 이 버튼에서 "테스터 되기"를 누른 뒤 1~2시간 뒤에 설치해 주세요.</span><span lang="en">Join the <a href="https://groups.google.com/g/snaplab-testers">snaplab-testers group</a> first, tap "Become a tester", then install 1–2 hours later.</span></p>
+</div><div class="short"><iframe src="https://www.youtube-nocookie.com/embed/u4hgjv8Rkyw" title="Nova Legion: Galactic Defense short" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div></section>
+<h2><span lang="ko">스크린샷</span><span lang="en">Screenshots</span></h2>
+<div class="shots"><img src="../img/nova-legion/1.jpg" alt="" loading="lazy"><img src="../img/nova-legion/2.jpg" alt="" loading="lazy"><img src="../img/nova-legion/3.jpg" alt="" loading="lazy"><img src="../img/nova-legion/4.jpg" alt="" loading="lazy"><img src="../img/nova-legion/5.jpg" alt="" loading="lazy"></div>
+<div class="cols"><div><h2><span lang="ko">이런 게임이에요</span><span lang="en">What's inside</span></h2><ul lang="ko"><li>지구에서 안드로메다까지 10개 전선·100 스테이지</li><li>7명의 지휘관과 필살기, 일반/PRO 모드</li><li>NASA 실제 우주 사진 배경</li><li>13개 언어</li></ul><ul lang="en"><li>10 fronts from Earth to Andromeda, 100 stages</li><li>7 commanders with ultimates, Normal/PRO modes</li><li>Real NASA space photos as backdrops</li><li>13 languages</li></ul></div>
+<div><h2><span lang="ko">정보</span><span lang="en">Details</span></h2><dl>
+<dt lang="ko">버전</dt><dt lang="en">Version</dt><dd>1.3.0</dd><dt lang="ko">등급</dt><dt lang="en">Rating</dt><dd lang="ko">12세 이상(판타지 폭력)</dd><dd lang="en">12+ (fantasy violence)</dd><dt lang="ko">광고</dt><dt lang="en">Ads</dt><dd lang="ko">보상형 광고(선택)</dd><dd lang="en">Optional rewarded ads</dd>
+<dt lang="ko">개인정보</dt><dt lang="en">Privacy</dt><dd><a href="../privacy.html">privacy.html</a></dd></dl></div></div>
+</div>
+<footer><div class="wrap">SnapLab · <a href="mailto:snaplabpresent@gmail.com">snaplabpresent@gmail.com</a></div></footer>
+<script>
+(function () {
+  var k = 'snaplab-lang', l;
+  try { l = localStorage.getItem(k); } catch (e) {}
+  if (!l) l = (navigator.language || 'ko').toLowerCase().indexOf('ko') === 0 ? 'ko' : 'en';
+  function set(v) { document.documentElement.dataset.lang = v; document.documentElement.lang = v;
+    document.querySelectorAll('.lang button').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.l === v)); });
+    try { localStorage.setItem(k, v); } catch (e) {} }
+  set(l);
+  document.querySelectorAll('.lang button').forEach(function (b) { b.addEventListener('click', function () { set(b.dataset.l); }); });
+})();
+</script>
