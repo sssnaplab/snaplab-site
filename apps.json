@@ -1,1069 +1,1117 @@
 {
-  "updated": "2026-12-12",
-  "group": "https://groups.google.com/g/snaplab-testers",
-  "apps": [
+ "updated": "2026-12-12",
+ "group": "https://groups.google.com/g/snaplab-testers",
+ "apps": [
+  {
+   "id": "snapblur",
+   "cat": "tools",
+   "package": "com.sssnaplab.snapblur",
+   "icon": "img/snapblur.png",
+   "status": "open",
+   "version": "1.1.0",
+   "internet": false,
+   "name": {
+    "ko": "스냅블러 - 모자이크 & 위치정보 삭제",
+    "en": "SnapBlur - Blur & Remove GPS"
+   },
+   "short": {
+    "ko": "스냅블러",
+    "en": "SnapBlur"
+   },
+   "pitch": {
+    "ko": "올리기 전에 개인정보를 가리는 사진 모자이크",
+    "en": "Hide private details before you post a photo"
+   },
+   "features": {
+    "ko": [
+     "얼굴·번호판·전화번호·송장·주소 자동 모자이크",
+     "눌러서 해제, 끌어서 직접 추가",
+     "사진 위치정보·촬영정보 삭제",
+     "여러 장 일괄 처리, 이모지 스티커"
+    ],
+    "en": [
+     "Auto-blur faces, plates, phone and tracking numbers, addresses",
+     "Tap to turn off, drag to add",
+     "Remove GPS and camera metadata",
+     "Batch processing and emoji stickers"
+    ]
+   },
+   "spec": [
     {
-      "id": "snapblur",
-      "cat": "tools",
-      "package": "com.sssnaplab.snapblur",
-      "icon": "img/snapblur.png",
-      "status": "open",
-      "version": "1.1.0",
-      "internet": false,
-      "name": {
-        "ko": "스냅블러 - 모자이크 & 위치정보 삭제",
-        "en": "SnapBlur - Blur & Remove GPS"
-      },
-      "short": {
-        "ko": "스냅블러",
-        "en": "SnapBlur"
-      },
-      "pitch": {
-        "ko": "올리기 전에 개인정보를 가리는 사진 모자이크",
-        "en": "Hide private details before you post a photo"
-      },
-      "features": {
-        "ko": [
-          "얼굴·번호판·전화번호·송장·주소 자동 모자이크",
-          "눌러서 해제, 끌어서 직접 추가",
-          "사진 위치정보·촬영정보 삭제",
-          "여러 장 일괄 처리, 이모지 스티커"
-        ],
-        "en": [
-          "Auto-blur faces, plates, phone and tracking numbers, addresses",
-          "Tap to turn off, drag to add",
-          "Remove GPS and camera metadata",
-          "Batch processing and emoji stickers"
-        ]
-      },
-      "spec": [
-        {
-          "k": {
-            "ko": "인터넷",
-            "en": "Internet"
-          },
-          "v": {
-            "ko": "권한 없음",
-            "en": "No permission"
-          }
-        }
-      ],
-      "new": true
-    },
-    {
-      "id": "snapstitch",
-      "cat": "tools",
-      "package": "com.sssnaplab.snapstitch",
-      "icon": "img/snapstitch.png",
-      "internet": false,
-      "new": true,
-      "status": "review",
-      "version": "1.0.0",
-      "name": {
-        "ko": "캡처 이어붙이기 - 긴 캡처 한 장으로",
-        "en": "SnapStitch: Screenshot Joiner"
-      },
-      "short": {
-        "ko": "캡처 이어붙이기",
-        "en": "SnapStitch"
-      },
-      "pitch": {
-        "ko": "대화·웹 캡처 여러 장을 긴 사진 한 장으로",
-        "en": "Join chat and web screenshots into one long image"
-      },
-      "features": {
-        "ko": [
-          "겹치는 대화 줄 자동으로 찾아 이어 붙이기",
-          "상단바·하단바·고정 배너 자동 제거",
-          "찍은 시간순 정렬, 순서 바꾸기·빼기",
-          "이음매 슬라이더로 직접 맞추기"
-        ],
-        "en": [
-          "Finds overlapping lines and stitches seamlessly",
-          "Drops status bars, nav bars and pinned banners",
-          "Sorted by capture time; reorder or remove",
-          "Fine-tune any seam with a slider"
-        ]
-      },
-      "spec": [
-        {
-          "k": {
-            "ko": "인터넷",
-            "en": "Internet"
-          },
-          "v": {
-            "ko": "권한 없음",
-            "en": "No permission"
-          }
-        }
-      ]
-    },
-    {
-      "id": "snap-keyboard",
-      "cat": "tools",
-      "package": "com.minq.snapkeyboard",
-      "icon": "img/keyboard.png",
-      "status": "live",
-      "version": "1.0.7",
-      "internet": false,
-      "name": {
-        "ko": "Snap Keyboard",
-        "en": "Snap Keyboard"
-      },
-      "short": {
-        "ko": "Snap Keyboard",
-        "en": "Snap Keyboard"
-      },
-      "pitch": {
-        "ko": "큰 키로 밀어서 치는 단모음 한글 키보드",
-        "en": "A Korean keyboard with big keys you swipe"
-      },
-      "features": {
-        "ko": [
-          "자음 14개 + 단모음 8개, 아래로 밀면 ㄲㄸㅃㅆㅉ · ㅑㅕㅛㅠ",
-          "이어질 단어 추천, 오타 교정 제안, 기기 안 단어 학습",
-          "스페이스 길게 눌러 한자 변환, 클립보드 기록, 음성 입력",
-          "이모지·문자 이모티콘 패널, 키 소리, 되돌리기",
-          "한 손 모드, 폴더블 분할 자판, 고대비 테마, TalkBack 지원"
-        ],
-        "en": [
-          "14 consonants + 8 vowels; swipe down for double consonants and diphthongs",
-          "Next-word suggestions, typo hints, on-device learning",
-          "Hanja conversion, clipboard history, voice typing",
-          "Emoji and emoticon panel, key sounds, undo",
-          "One-handed mode, split layout for foldables, high-contrast theme, TalkBack support"
-        ]
-      },
-      "spec": [
-        {
-          "k": {
-            "ko": "언어",
-            "en": "Languages"
-          },
-          "v": {
-            "ko": "한국어 · 영어 자판",
-            "en": "Korean · English layouts"
-          }
-        },
-        {
-          "k": {
-            "ko": "인터넷",
-            "en": "Internet"
-          },
-          "v": {
-            "ko": "권한 없음",
-            "en": "No permission"
-          }
-        }
-      ],
-      "video": "UP5Haek5fV8"
-    },
-    {
-      "id": "voice-clock",
-      "cat": "tools",
-      "package": "com.minq.voiceclock",
-      "icon": "img/voiceclock.png",
-      "status": "live",
-      "version": "1.4.2",
-      "internet": false,
-      "name": {
-        "ko": "음성 시계 – 말하는 타이머",
-        "en": "Voice Clock: Talking Timer"
-      },
-      "short": {
-        "ko": "음성 시계",
-        "en": "Voice Clock"
-      },
-      "pitch": {
-        "ko": "남은 시간을 소리 내어 세어 주는 타이머",
-        "en": "A timer that counts down out loud"
-      },
-      "features": {
-        "ko": [
-          "마지막 1분부터 \"30초… 10, 9, 8…\" 음성 카운트다운",
-          "아빠·엄마·아이 목소리로 녹음해 타이머 음성으로 사용",
-          "화면이 꺼져도 정확하고 잠금 화면 위에서 울림",
-          "약·루틴 알리미: 정한 시각에 \"약 드실 시간이에요\" 하고 말해 줌",
-          "시각을 말해 주는 알람, 세계 시계, 스톱워치"
-        ],
-        "en": [
-          "Spoken countdown in the last minute: \"30 seconds… 10, 9, 8…\"",
-          "Record family voices and use them as the timer voice",
-          "Accurate with the screen off, rings over the lock screen",
-          "Medicine and routine reminders that speak up at the set time",
-          "Talking alarms, world clock and stopwatch"
-        ]
-      },
-      "spec": [
-        {
-          "k": {
-            "ko": "언어",
-            "en": "Languages"
-          },
-          "v": {
-            "ko": "6개 언어 (영·한·일·중·프·스)",
-            "en": "6 (EN, KO, JA, ZH, FR, ES)"
-          }
-        },
-        {
-          "k": {
-            "ko": "인터넷",
-            "en": "Internet"
-          },
-          "v": {
-            "ko": "권한 없음",
-            "en": "No permission"
-          }
-        },
-        {
-          "k": {
-            "ko": "크기",
-            "en": "Size"
-          },
-          "v": {
-            "ko": "외부 라이브러리 없음",
-            "en": "No third-party libraries"
-          }
-        }
-      ],
-      "video": "NymlBKK9HX8"
-    },
-    {
-      "id": "snapqr",
-      "cat": "tools",
-      "package": "com.sssnaplab.snapqr",
-      "icon": "img/snapqr.png",
-      "status": "live",
-      "version": "1.2.0",
-      "internet": true,
-      "name": {
-        "ko": "SnapQR – 안전한 QR 스캐너",
-        "en": "SnapQR – Safe QR Scanner"
-      },
-      "short": {
-        "ko": "SnapQR",
-        "en": "SnapQR"
-      },
-      "pitch": {
-        "ko": "비추는 순간 잡고, 열기 전에 어디로 가는지 보여 주는 QR 스캐너",
-        "en": "Locks on instantly and shows where a link goes before you open it"
-      },
-      "features": {
-        "ko": [
-          "작거나 먼 코드도 줌 없이 바로 인식, 첫 실행부터 모델 내장",
-          "제목·이미지 미리보기, 단축 URL은 최종 주소까지 추적",
-          "가짜 QR(큐싱) 경고: 유사 도메인, 동형 문자, APK, IP 주소",
-          "공유받은 글 속 링크도 검사, 홈 화면 위젯, 바코드 모드",
-          "Wi-Fi 연결, 전화·문자·지도·일정 코드를 맞는 앱으로"
-        ],
-        "en": [
-          "Catches small or distant codes with no zooming; model built in",
-          "Link preview, and short links followed to the final address",
-          "Quishing warnings: look-alike domains, homoglyphs, APKs, raw IPs",
-          "Checks links inside shared text; home screen widget and barcode mode",
-          "Joins Wi-Fi, opens phone, SMS, map and calendar codes in the right app"
-        ]
-      },
-      "spec": [
-        {
-          "k": {
-            "ko": "언어",
-            "en": "Languages"
-          },
-          "v": {
-            "ko": "6개 언어 (영·한·일·중·프·스)",
-            "en": "6 (EN, KO, JA, ZH, FR, ES)"
-          }
-        },
-        {
-          "k": {
-            "ko": "인터넷",
-            "en": "Internet"
-          },
-          "v": {
-            "ko": "링크 미리보기에만 사용, 스캔 기록은 켤 때만",
-            "en": "Only for link previews; scan history is opt-in"
-          }
-        },
-        {
-          "k": {
-            "ko": "검사",
-            "en": "Checks"
-          },
-          "v": {
-            "ko": "기기 안에서 1ms 미만",
-            "en": "On-device, under 1 ms"
-          }
-        }
-      ],
-      "video": "7Bv_lSboQmo"
-    },
-    {
-      "id": "shush-meter",
-      "cat": "tools",
-      "package": "com.minq.shush",
-      "icon": "svg:shush",
-      "status": "live",
-      "version": "1.3.0",
-      "internet": false,
-      "name": {
-        "ko": "쉿! 소음 지킴이",
-        "en": "Shush Meter"
-      },
-      "short": {
-        "ko": "쉿! 소음 지킴이",
-        "en": "Shush Meter"
-      },
-      "pitch": {
-        "ko": "아이들이 시끄러우면 \"얘들아, 조용히 좀 해 줘!\" 하고 대신 말해 주는 소음계",
-        "en": "A noise meter that asks the kids to keep it down, so you don't have to"
-      },
-      "features": {
-        "ko": [
-          "정한 dB를 몇 초 넘으면 음성·내 목소리·차임벨로 경고",
-          "코골이 감시: 저음이 숨 쉬는 박자로 이어지면 기록·진동",
-          "층간소음 대비 소음 일지: 1분마다 Leq·Lmax, 하루 1쪽 PDF 보고서",
-          "앱을 꺼도 동작, 소음 순간만 골라 녹음"
-        ],
-        "en": [
-          "Warns with speech, your own voice or a chime when noise stays over your limit",
-          "Snore watch: counts low sounds that repeat at a breathing rhythm",
-          "Noise log every minute (Leq, Lmax) with a one-page daily PDF report",
-          "Keeps running in the background; can record just the loud moments"
-        ]
-      },
-      "spec": [
-        {
-          "k": {
-            "ko": "언어",
-            "en": "Languages"
-          },
-          "v": {
-            "ko": "영어 · 한국어 · 일본어 · 중국어",
-            "en": "English · Korean · Japanese · Chinese"
-          }
-        },
-        {
-          "k": {
-            "ko": "인터넷",
-            "en": "Internet"
-          },
-          "v": {
-            "ko": "권한 없음",
-            "en": "No permission"
-          }
-        },
-        {
-          "k": {
-            "ko": "측정",
-            "en": "Metering"
-          },
-          "v": {
-            "ko": "A특성 dB 추정치, 기기별 보정",
-            "en": "A-weighted dB estimate, per-device calibration"
-          }
-        }
-      ],
-      "video": "kuttPXML8k4"
-    },
-    {
-      "id": "cosmic-zoom",
-      "cat": "kids",
-      "package": "com.sssnaplab.cosmiczoom",
-      "icon": "img/cosmiczoom.png",
-      "status": "live",
-      "version": "1.11.0",
-      "internet": false,
-      "name": {
-        "ko": "코스믹 줌 – 우주에서 쿼크까지",
-        "en": "Cosmic Zoom: From the Cosmos to Quarks"
-      },
-      "short": {
-        "ko": "코스믹 줌",
-        "en": "Cosmic Zoom"
-      },
-      "pitch": {
-        "ko": "손가락으로 벌리고 오므려서 다중우주(가설)부터 끈(가설)까지 오가는 어린이 크기 탐험 놀이",
-        "en": "A pinch-to-zoom journey for kids, from the multiverse (a hypothesis) down to strings (a hypothesis)"
-      },
-      "features": {
-        "ko": [
-          "한강공원에 누운 \"나\"에서 출발해 우주 거대 구조부터 쿼크까지, 양끝은 가설 상상도",
-          "손·눈·심장·뇌·폐·뼈·치아 등 11개 몸속 갈래, 55단계 크기 도감",
-          "미션과 별점, 퀴즈, 어린이부터 전문 수준까지 단계별 설명",
-          "지구·우주 NASA 실제 사진, 화면 가로 길이를 실시간 표시"
-        ],
-        "en": [
-          "Start from \"me\" in a park, zoom to the cosmic web or down to quarks; both ends are hypotheses",
-          "11 body paths (hand, eye, heart, brain, lungs, bones, teeth and more) and a 55-level size book",
-          "Missions, quizzes and explanations from kid level to expert",
-          "Real NASA imagery and a live screen-width readout"
-        ]
-      },
-      "spec": [
-        {
-          "k": {
-            "ko": "대상",
-            "en": "Ages"
-          },
-          "v": {
-            "ko": "6~15세, 전체이용가",
-            "en": "6 to 15, rated for everyone"
-          }
-        },
-        {
-          "k": {
-            "ko": "언어",
-            "en": "Languages"
-          },
-          "v": {
-            "ko": "한국어 · 영어 · 일본어 · 중국어",
-            "en": "Korean · English · Japanese · Chinese"
-          }
-        },
-        {
-          "k": {
-            "ko": "인터넷",
-            "en": "Internet"
-          },
-          "v": {
-            "ko": "권한 없음",
-            "en": "No permission"
-          }
-        }
-      ],
-      "video": "rwQRhpqlCWg"
-    },
-    {
-      "id": "blackhole-odyssey",
-      "cat": "kids",
-      "package": "com.sssnaplab.blackholeodyssey",
-      "icon": "img/blackhole.png",
-      "status": "open",
-      "version": "1.0.0",
-      "internet": false,
-      "name": {
-        "ko": "블랙홀 오디세이 – 별에서 블랙홀까지",
-        "en": "Black Hole Odyssey"
-      },
-      "short": {
-        "ko": "블랙홀 오디세이",
-        "en": "Black Hole Odyssey"
-      },
-      "pitch": {
-        "ko": "가스 구름에서 초신성, 블랙홀, 중력파, 호킹 증발까지 손가락으로 넘겨 보는 블랙홀의 일생",
-        "en": "Swipe through a black hole's life, from gas cloud to supernova, gravitational waves and Hawking glow"
-      },
-      "features": {
-        "ko": [
-          "태양보다 30배 무거운 별 하나의 일생을 13단계 움직이는 그림으로",
-          "\"더 깊이\"에서 E = mc², 사건의 지평선, 시간 지연, 호킹 온도를 고등학생 눈높이로",
-          "질량을 고르면 지평선 크기·밀도·증발 시간을 계산하는 블랙홀 계산기",
-          "풀이 설명이 있는 퀴즈와 별 질량별 운명 비교"
-        ],
-        "en": [
-          "The life of a star 30 times the Sun's mass, in 13 animated stages",
-          "\"Go deeper\" notes on E = mc², event horizons, time dilation and Hawking temperature",
-          "A black hole calculator for horizon size, density and evaporation time",
-          "A quiz with explanations and a comparison of stellar fates by mass"
-        ]
-      },
-      "spec": [
-        {
-          "k": {
-            "ko": "대상",
-            "en": "Ages"
-          },
-          "v": {
-            "ko": "13세 이상, 전체이용가",
-            "en": "13 and up, rated for everyone"
-          }
-        },
-        {
-          "k": {
-            "ko": "언어",
-            "en": "Languages"
-          },
-          "v": {
-            "ko": "한국어, 영어",
-            "en": "Korean, English"
-          }
-        },
-        {
-          "k": {
-            "ko": "인터넷",
-            "en": "Internet"
-          },
-          "v": {
-            "ko": "권한 없음",
-            "en": "No permission"
-          }
-        }
-      ],
-      "video": "pbKLScVrH9o"
-    },
-    {
-      "id": "number-quest",
-      "cat": "kids",
-      "package": "com.sssnaplab.numberquest",
-      "icon": "img/numberquest.png",
-      "status": "open",
-      "version": "1.0.1",
-      "internet": false,
-      "name": {
-        "ko": "숫자 탐험대 – 5~9세 수학 게임",
-        "en": "Number Quest: Kids Math Game"
-      },
-      "short": {
-        "ko": "숫자 탐험대",
-        "en": "Number Quest"
-      },
-      "pitch": {
-        "ko": "수 세기부터 곱셈까지, 보스를 이기고 별을 모아 동물 친구를 만나는 어린이 수학 모험",
-        "en": "Count, add, subtract and multiply: beat bosses and collect animal friends"
-      },
-      "features": {
-        "ko": [
-          "6개 나라 48단계: 수 세기·덧셈·뺄셈·두 자리 셈·곱셈구구",
-          "나라마다 하트 3개 보스전, 60초 번개 도전과 연속 기록",
-          "막히면 💡힌트 버튼으로 10칸 상자·수직선·십 모형 그림, 틀린 문제는 비슷하게 한 번 더",
-          "문제를 소리 내어 읽어 주고, 보호자 화면에서 기술별 정답률 확인"
-        ],
-        "en": [
-          "6 lands, 48 levels: counting, adding, subtracting, two-digit sums and times tables",
-          "A 3-heart boss in every land, a 60-second Daily Dash and streaks",
-          "A hint button shows ten frames, number lines and tens blocks; missed questions return",
-          "Questions read aloud, and a parent screen with accuracy by skill"
-        ]
-      },
-      "spec": [
-        {
-          "k": {
-            "ko": "대상",
-            "en": "Ages"
-          },
-          "v": {
-            "ko": "5~9세, 전체이용가",
-            "en": "5 to 9, rated for everyone"
-          }
-        },
-        {
-          "k": {
-            "ko": "언어",
-            "en": "Languages"
-          },
-          "v": {
-            "ko": "한국어, 영어",
-            "en": "Korean, English"
-          }
-        },
-        {
-          "k": {
-            "ko": "인터넷",
-            "en": "Internet"
-          },
-          "v": {
-            "ko": "권한 없음",
-            "en": "No permission"
-          }
-        }
-      ],
-      "video": "lQz89EBxBmQ"
-    },
-    {
-      "id": "times-jump",
-      "cat": "kids",
-      "package": "com.sssnaplab.timesjump",
-      "icon": "img/timesjump.png",
-      "status": "open",
-      "version": "1.5.0",
-      "internet": false,
-      "name": {
-        "ko": "구구단 점프 – 곱셈 대모험 게임",
-        "en": "Times Jump: Times Table Game"
-      },
-      "short": {
-        "ko": "구구단 점프",
-        "en": "Times Jump"
-      },
-      "pitch": {
-        "ko": "블록을 깨면 곱셈 문제! 달리고 뛰며 2단부터 9단까지 외우는 점프 액션 모험",
-        "en": "Bonk blocks, answer times questions! A run-and-jump adventure from the 2s to the 9s"
-      },
-      "features": {
-        "ko": [
-          "여우 피코와 9개 월드 35스테이지 + EX 스테이지 9개를 달리고 점프하는 횡스크롤 액션",
-          "× 블록을 머리로 치면 곱셈 문제, 자물쇠 문은 답을 입력해야 열림",
-          "성 끝 구구단 감옥과 보스전, 틀리면 점 묶음·뛰어 세기 그림 풀이",
-          "틀린 곱셈은 더 자주 출제, 구구 나무집, 보호자 PIN·놀이 시간 제한"
-        ],
-        "en": [
-          "Run and jump through 9 worlds, 35 stages and 9 EX stages with Pico the fox",
-          "Bonk a × block for a times question; lock gates open only with the answer",
-          "Times jail and a boss in every fort; wrong answers explained with dot groups and skip counting",
-          "Missed facts come back more often; a times-table treehouse and parental play-time limits"
-        ]
-      },
-      "spec": [
-        {
-          "k": {
-            "ko": "대상",
-            "en": "Ages"
-          },
-          "v": {
-            "ko": "6~12세, 전체이용가",
-            "en": "6 to 12, rated for everyone"
-          }
-        },
-        {
-          "k": {
-            "ko": "언어",
-            "en": "Languages"
-          },
-          "v": {
-            "ko": "한국어, 영어",
-            "en": "Korean, English"
-          }
-        },
-        {
-          "k": {
-            "ko": "인터넷",
-            "en": "Internet"
-          },
-          "v": {
-            "ko": "권한 없음",
-            "en": "No permission"
-          }
-        },
-        {
-          "k": {
-            "ko": "조작",
-            "en": "Controls"
-          },
-          "v": {
-            "ko": "화면 버튼 · 게임패드 · 키보드",
-            "en": "Touch buttons · gamepad · keyboard"
-          }
-        }
-      ],
-      "video": "CPQBm86ne50"
-    },
-    {
-      "id": "pico-antarctic",
-      "cat": "kids",
-      "package": "com.sssnaplab.picoantarctic",
-      "icon": "img/picoantarctic.png",
-      "status": "open",
-      "version": "1.1.1",
-      "internet": false,
-      "name": {
-        "ko": "피코의 남극탐험",
-        "en": "Pico's Antarctic Adventure"
-      },
-      "short": {
-        "ko": "피코의 남극탐험",
-        "en": "Pico's Antarctic"
-      },
-      "pitch": {
-        "ko": "여우 피코와 남극을 달리며 덧셈·뺄셈·곱셈! 정답 숫자 문을 통과하는 산수 러너",
-        "en": "Run across Antarctica with Pico the fox and dash through the gate with the right answer!"
-      },
-      "features": {
-        "ko": [
-          "달리다 나오는 \"3 + 4 = ?\" 문제, 정답이 적힌 숫자 문으로 달려가면 점수·시간 보너스",
-          "스테이지마다 덧셈 → 뺄셈 → 덧셈·뺄셈 → 곱셈(2~5단) → 섞어서(2~9단), 한 바퀴 돌면 더 큰 수",
-          "세종기지부터 남극점까지 5개 스테이지, 크레바스·물개·물고기·깃발이 있는 원근감 레트로 러너",
-          "틀리면 정답을 바로 보여 주고, 도착하면 맞힌 개수를 알려 줌. 광고·결제 없음"
-        ],
-        "en": [
-          "Math questions pop up on the run; steer through the number gate with the right answer for points and time",
-          "Addition, subtraction, both, times tables (2–5) and mixed (2–9) by stage, bigger numbers on the next lap",
-          "5 stages from King Sejong Station to the South Pole with crevasses, seals, fish and flags",
-          "Shows the right answer after a miss and your score at each station. No ads or purchases"
-        ]
-      },
-      "spec": [
-        {
-          "k": {
-            "ko": "대상",
-            "en": "Ages"
-          },
-          "v": {
-            "ko": "6~12세, 전체이용가",
-            "en": "6 to 12, rated for everyone"
-          }
-        },
-        {
-          "k": {
-            "ko": "언어",
-            "en": "Languages"
-          },
-          "v": {
-            "ko": "한국어",
-            "en": "Korean"
-          }
-        },
-        {
-          "k": {
-            "ko": "인터넷",
-            "en": "Internet"
-          },
-          "v": {
-            "ko": "권한 없음",
-            "en": "No permission"
-          }
-        },
-        {
-          "k": {
-            "ko": "조작",
-            "en": "Controls"
-          },
-          "v": {
-            "ko": "화면 버튼 · 게임패드 · 키보드",
-            "en": "Touch buttons · gamepad · keyboard"
-          }
-        }
-      ],
-      "video": "1S5o-NRRP1s"
-    },
-    {
-      "id": "pico-beans",
-      "cat": "kids",
-      "package": "com.sssnaplab.picobeans",
-      "icon": "img/picobeans.png",
-      "status": "open",
-      "version": "1.1.1",
-      "internet": false,
-      "name": {
-        "ko": "피코의 콩콩 대작전",
-        "en": "Pico's Bean Brigade"
-      },
-      "short": {
-        "ko": "콩콩 대작전",
-        "en": "Bean Brigade"
-      },
-      "pitch": {
-        "ko": "콩콩이를 쏘고 × 방울을 터뜨려 구구단을 맞혀요! 군단을 불려 먹구름 성을 맑게",
-        "en": "Shoot beans, pop × bubbles and answer times tables to grow your bean army!"
-      },
-      "features": {
-        "ko": [
-          "대포 뒤에서 성까지 뻗은 입체 3D 길, 파란 ×·+ 문으로 콩콩이 군단이 우르르, 빨간 ÷ 함정은 피하기",
-          "× 문의 방울을 터뜨리면 구구단 문제, 틀리면 묶음 그림·뛰어 세기로 풀이",
-          "9개 월드 27판, 보스 먹구름 대왕, 보너스 구구단 ×2·보물상자·매일 선물·옷 6종",
-          "보호자 PIN 으로 하루 놀이 시간(기본 30분), 단별 익힘·자주 틀리는 곱셈"
-        ],
-        "en": [
-          "3D track view: send beans through blue × and + gates, dodge red ÷ traps",
-          "Pop a × bubble for a times-table question; mistakes are explained with dot groups",
-          "27 levels with Cloud King bosses, bonus questions, treasure chests, daily gifts, 6 costumes",
-          "PIN-locked daily play time for parents (30 min default) and progress per table"
-        ]
-      },
-      "spec": [
-        {
-          "k": {
-            "ko": "언어",
-            "en": "Languages"
-          },
-          "v": {
-            "ko": "한국어 · English",
-            "en": "Korean · English"
-          }
-        },
-        {
-          "k": {
-            "ko": "인터넷",
-            "en": "Internet"
-          },
-          "v": {
-            "ko": "권한 없음",
-            "en": "No permission"
-          }
-        },
-        {
-          "k": {
-            "ko": "대상",
-            "en": "Ages"
-          },
-          "v": {
-            "ko": "6~12세",
-            "en": "6–12"
-          }
-        }
-      ],
-      "video": "n05jMKi9vmw"
-    },
-    {
-      "id": "pico-survivor",
-      "cat": "kids",
-      "package": "com.sssnaplab.picosurvivor",
-      "icon": "img/picosurvivor.png",
-      "status": "open",
-      "version": "2.1.0",
-      "internet": false,
-      "name": {
-        "ko": "피코 서바이버",
-        "en": "Pico Survivor"
-      },
-      "short": {
-        "ko": "피코 서바이버",
-        "en": "Pico Survivor"
-      },
-      "pitch": {
-        "ko": "좀비 떼를 물리치며 구구단 척척! 장비를 모아 키우는 서바이버 슈팅",
-        "en": "Fight zombie hordes and master times tables! A survivor shooter with gear to collect and upgrade"
-      },
-      "features": {
-        "ko": [
-          "손가락 하나로 이동, 공격은 자동. 무기 10종·보조 장비 10종·진화 10종",
-          "아이템을 먹으면 구구단 문제! 맞히면 효과 최대, 틀리면 묶음 그림 풀이, 구구단으로 부활",
-          "장비 6부위·5등급 합성·강화, 재능 60개, 10개 챕터와 보스 10마리",
-          "보호자 설정: 하루 놀이 시간(기본 30분)·PIN·연습할 단, 광고·결제 없음",
-          "구글 계정(Play 게임즈)에 진행 상황 저장·불러오기"
-        ],
-        "en": [
-          "Move with one finger, attacks fire on their own: 10 weapons, 10 passives, 10 evolutions",
-          "Pick up an item and a times-table question appears; answer right for the full effect, revive with times tables",
-          "6 gear slots x 5 rarities to merge and upgrade, 60 talents, 10 chapters and 10 bosses",
-          "Parental controls: daily play time (30 min default), PIN, choose tables; no ads or purchases",
-          "Save and restore progress with your Google account (Play Games)"
-        ]
-      },
-      "spec": [
-        {
-          "k": {
-            "ko": "언어",
-            "en": "Languages"
-          },
-          "v": {
-            "ko": "한국어",
-            "en": "Korean"
-          }
-        },
-        {
-          "k": {
-            "ko": "인터넷",
-            "en": "Internet"
-          },
-          "v": {
-            "ko": "권한 없음",
-            "en": "No permission"
-          }
-        },
-        {
-          "k": {
-            "ko": "조작",
-            "en": "Controls"
-          },
-          "v": {
-            "ko": "끌어서 이동 · 게임패드 · 키보드",
-            "en": "Drag to move · gamepad · keyboard"
-          }
-        }
-      ],
-      "video": "HrknB5BI1ew"
-    },
-    {
-      "id": "snapreceipt",
-      "cat": "tools",
-      "package": "com.sssnaplab.snapreceipt",
-      "icon": "img/snapreceipt.png",
-      "status": "dev",
-      "version": "1.0.2",
-      "internet": true,
-      "new": true,
-      "name": {
-        "ko": "영수증 싹 – 온디바이스 영수증 정리",
-        "en": "SnapReceipt: On-device Receipt Organizer"
-      },
-      "short": {
-        "ko": "영수증 싹",
-        "en": "SnapReceipt"
-      },
-      "pitch": {
-        "ko": "찍으면 끝. 영수증을 기기 안에서 읽어 금액·날짜·공제 태그를 정리",
-        "en": "Snap a receipt; it reads amount and date on your phone and tags it for tax time"
-      },
-      "features": {
-        "ko": [
-          "상호명·금액·날짜·사업자번호·결제수단을 기기 안에서 인식",
-          "식비·의료비·교육비·사업경비 자동 분류, 연말정산 태그",
-          "CSV 내보내기",
-          "광고·로그인 없음"
-        ],
-        "en": [
-          "Reads merchant, amount, date, business number and payment method on-device",
-          "Auto-categorises food, medical, education and business expenses with tax tags",
-          "CSV export",
-          "No ads or sign-in"
-        ]
-      },
-      "spec": [
-        {
-          "k": {
-            "ko": "언어",
-            "en": "Languages"
-          },
-          "v": {
-            "ko": "한국어 영수증",
-            "en": "Korean receipts"
-          }
-        },
-        {
-          "k": {
-            "ko": "권한",
-            "en": "Permission"
-          },
-          "v": {
-            "ko": "카메라",
-            "en": "Camera"
-          }
-        }
-      ]
-    },
-    {
-      "id": "nova-legion",
-      "cat": "games",
-      "package": "com.sssnaplab.novalegion",
-      "icon": "img/novalegion.png",
-      "status": "full",
-      "version": "1.4.1",
-      "internet": true,
-      "new": true,
-      "name": {
-        "ko": "노바 레기온: 은하 방어전",
-        "en": "Nova Legion: Galactic Defense"
-      },
-      "short": {
-        "ko": "노바 레기온",
-        "en": "Nova Legion"
-      },
-      "pitch": {
-        "ko": "게이트로 부대를 불려 몰려오는 외계 군단을 막는 우주 디펜스 러너",
-        "en": "Multiply your squad through gates and hold back the alien swarm"
-      },
-      "features": {
-        "ko": [
-          "지구에서 안드로메다까지 10개 전선·100 스테이지",
-          "7명의 지휘관과 필살기, 일반/PRO 모드",
-          "NASA 실제 우주 사진 배경",
-          "13개 언어"
-        ],
-        "en": [
-          "10 fronts from Earth to Andromeda, 100 stages",
-          "7 commanders with ultimates, Normal/PRO modes",
-          "Real NASA space photos as backdrops",
-          "13 languages"
-        ]
-      },
-      "spec": [
-        {
-          "k": {
-            "ko": "등급",
-            "en": "Rating"
-          },
-          "v": {
-            "ko": "12세 이상(판타지 폭력)",
-            "en": "12+ (fantasy violence)"
-          }
-        },
-        {
-          "k": {
-            "ko": "광고",
-            "en": "Ads"
-          },
-          "v": {
-            "ko": "보상형 광고(선택)",
-            "en": "Optional rewarded ads"
-          }
-        }
-      ],
-      "age": "12+",
-      "video": "yEKC0NgBaCU",
-      "page": {
-        "shots": [
-          "img/nova-legion/1.jpg",
-          "img/nova-legion/2.jpg",
-          "img/nova-legion/3.jpg",
-          "img/nova-legion/4.jpg",
-          "img/nova-legion/5.jpg"
-        ],
-        "orient": "portrait"
-      }
-    },
-    {
-      "id": "polygon-punch",
-      "cat": "games",
-      "package": "com.sssnaplab.polygonpunch",
-      "icon": "img/polygonpunch.png",
-      "status": "full",
-      "version": "1.4.0",
-      "internet": true,
-      "new": true,
-      "name": {
-        "ko": "폴리곤 펀치: 3D 복싱",
-        "en": "Polygon Punch: 3D Boxing"
-      },
-      "short": {
-        "ko": "폴리곤 펀치",
-        "en": "Polygon Punch"
-      },
-      "pitch": {
-        "ko": "폴리곤 3D 복서로 랭킹 밖 신인에서 세계 챔피언까지 올라가는 복싱 게임",
-        "en": "Box your way from unranked rookie to world champion in polygon 3D"
-      },
-      "features": {
-        "ko": [
-          "필살기·콤보·퍼펙트 회피, 5가지 카메라",
-          "커리어·서바이벌·라이벌 재대결",
-          "체육관 미니게임·꾸미기 상점·업적 30개",
-          "다운 카운트와 KO 슬로 리플레이"
-        ],
-        "en": [
-          "Special moves, combos and perfect slips with 5 camera angles",
-          "Career, Survival and rival rematches",
-          "Gym minigames, cosmetic shop and 30 achievements",
-          "Knockdown counts and slow-motion KO replays"
-        ]
-      },
-      "spec": [
-        {
-          "k": {
-            "ko": "등급",
-            "en": "Rating"
-          },
-          "v": {
-            "ko": "12세 이상(폭력, 피 없음)",
-            "en": "12+ (violence, no blood)"
-          }
-        },
-        {
-          "k": {
-            "ko": "광고",
-            "en": "Ads"
-          },
-          "v": {
-            "ko": "보상형 광고(선택)",
-            "en": "Optional rewarded ads"
-          }
-        }
-      ],
-      "age": "12+",
-      "video": "YZS2cdpiNE0",
-      "page": {
-        "shots": [
-          "img/polygon-punch/1.jpg",
-          "img/polygon-punch/2.jpg",
-          "img/polygon-punch/3.jpg",
-          "img/polygon-punch/4.jpg",
-          "img/polygon-punch/5.jpg",
-          "img/polygon-punch/6.jpg",
-          "img/polygon-punch/7.jpg",
-          "img/polygon-punch/8.jpg"
-        ],
-        "orient": "landscape"
-      }
+     "k": {
+      "ko": "인터넷",
+      "en": "Internet"
+     },
+     "v": {
+      "ko": "권한 없음",
+      "en": "No permission"
+     }
     }
-  ]
+   ],
+   "new": true
+  },
+  {
+   "id": "snapstitch",
+   "cat": "tools",
+   "package": "com.sssnaplab.snapstitch",
+   "icon": "img/snapstitch.png",
+   "internet": false,
+   "new": true,
+   "status": "review",
+   "version": "1.0.0",
+   "name": {
+    "ko": "캡처 이어붙이기 - 긴 캡처 한 장으로",
+    "en": "SnapStitch: Screenshot Joiner"
+   },
+   "short": {
+    "ko": "캡처 이어붙이기",
+    "en": "SnapStitch"
+   },
+   "pitch": {
+    "ko": "대화·웹 캡처 여러 장을 긴 사진 한 장으로",
+    "en": "Join chat and web screenshots into one long image"
+   },
+   "features": {
+    "ko": [
+     "겹치는 대화 줄 자동으로 찾아 이어 붙이기",
+     "상단바·하단바·고정 배너 자동 제거",
+     "찍은 시간순 정렬, 순서 바꾸기·빼기",
+     "이음매 슬라이더로 직접 맞추기"
+    ],
+    "en": [
+     "Finds overlapping lines and stitches seamlessly",
+     "Drops status bars, nav bars and pinned banners",
+     "Sorted by capture time; reorder or remove",
+     "Fine-tune any seam with a slider"
+    ]
+   },
+   "spec": [
+    {
+     "k": {
+      "ko": "인터넷",
+      "en": "Internet"
+     },
+     "v": {
+      "ko": "권한 없음",
+      "en": "No permission"
+     }
+    }
+   ]
+  },
+  {
+   "id": "snap-keyboard",
+   "cat": "tools",
+   "package": "com.minq.snapkeyboard",
+   "icon": "img/keyboard.png",
+   "status": "live",
+   "version": "1.0.7",
+   "internet": false,
+   "name": {
+    "ko": "Snap Keyboard",
+    "en": "Snap Keyboard"
+   },
+   "short": {
+    "ko": "Snap Keyboard",
+    "en": "Snap Keyboard"
+   },
+   "pitch": {
+    "ko": "큰 키로 밀어서 치는 단모음 한글 키보드",
+    "en": "A Korean keyboard with big keys you swipe"
+   },
+   "features": {
+    "ko": [
+     "자음 14개 + 단모음 8개, 아래로 밀면 ㄲㄸㅃㅆㅉ · ㅑㅕㅛㅠ",
+     "이어질 단어 추천, 오타 교정 제안, 기기 안 단어 학습",
+     "스페이스 길게 눌러 한자 변환, 클립보드 기록, 음성 입력",
+     "이모지·문자 이모티콘 패널, 키 소리, 되돌리기",
+     "한 손 모드, 폴더블 분할 자판, 고대비 테마, TalkBack 지원"
+    ],
+    "en": [
+     "14 consonants + 8 vowels; swipe down for double consonants and diphthongs",
+     "Next-word suggestions, typo hints, on-device learning",
+     "Hanja conversion, clipboard history, voice typing",
+     "Emoji and emoticon panel, key sounds, undo",
+     "One-handed mode, split layout for foldables, high-contrast theme, TalkBack support"
+    ]
+   },
+   "spec": [
+    {
+     "k": {
+      "ko": "언어",
+      "en": "Languages"
+     },
+     "v": {
+      "ko": "한국어 · 영어 자판",
+      "en": "Korean · English layouts"
+     }
+    },
+    {
+     "k": {
+      "ko": "인터넷",
+      "en": "Internet"
+     },
+     "v": {
+      "ko": "권한 없음",
+      "en": "No permission"
+     }
+    }
+   ],
+   "video": "UP5Haek5fV8"
+  },
+  {
+   "id": "voice-clock",
+   "cat": "tools",
+   "package": "com.minq.voiceclock",
+   "icon": "img/voiceclock.png",
+   "status": "live",
+   "version": "1.4.2",
+   "internet": false,
+   "name": {
+    "ko": "음성 시계 – 말하는 타이머",
+    "en": "Voice Clock: Talking Timer"
+   },
+   "short": {
+    "ko": "음성 시계",
+    "en": "Voice Clock"
+   },
+   "pitch": {
+    "ko": "남은 시간을 소리 내어 세어 주는 타이머",
+    "en": "A timer that counts down out loud"
+   },
+   "features": {
+    "ko": [
+     "마지막 1분부터 \"30초… 10, 9, 8…\" 음성 카운트다운",
+     "아빠·엄마·아이 목소리로 녹음해 타이머 음성으로 사용",
+     "화면이 꺼져도 정확하고 잠금 화면 위에서 울림",
+     "약·루틴 알리미: 정한 시각에 \"약 드실 시간이에요\" 하고 말해 줌",
+     "시각을 말해 주는 알람, 세계 시계, 스톱워치"
+    ],
+    "en": [
+     "Spoken countdown in the last minute: \"30 seconds… 10, 9, 8…\"",
+     "Record family voices and use them as the timer voice",
+     "Accurate with the screen off, rings over the lock screen",
+     "Medicine and routine reminders that speak up at the set time",
+     "Talking alarms, world clock and stopwatch"
+    ]
+   },
+   "spec": [
+    {
+     "k": {
+      "ko": "언어",
+      "en": "Languages"
+     },
+     "v": {
+      "ko": "6개 언어 (영·한·일·중·프·스)",
+      "en": "6 (EN, KO, JA, ZH, FR, ES)"
+     }
+    },
+    {
+     "k": {
+      "ko": "인터넷",
+      "en": "Internet"
+     },
+     "v": {
+      "ko": "권한 없음",
+      "en": "No permission"
+     }
+    },
+    {
+     "k": {
+      "ko": "크기",
+      "en": "Size"
+     },
+     "v": {
+      "ko": "외부 라이브러리 없음",
+      "en": "No third-party libraries"
+     }
+    }
+   ],
+   "video": "NymlBKK9HX8"
+  },
+  {
+   "id": "snapqr",
+   "cat": "tools",
+   "package": "com.sssnaplab.snapqr",
+   "icon": "img/snapqr.png",
+   "status": "live",
+   "version": "1.2.0",
+   "internet": true,
+   "name": {
+    "ko": "SnapQR – 안전한 QR 스캐너",
+    "en": "SnapQR – Safe QR Scanner"
+   },
+   "short": {
+    "ko": "SnapQR",
+    "en": "SnapQR"
+   },
+   "pitch": {
+    "ko": "비추는 순간 잡고, 열기 전에 어디로 가는지 보여 주는 QR 스캐너",
+    "en": "Locks on instantly and shows where a link goes before you open it"
+   },
+   "features": {
+    "ko": [
+     "작거나 먼 코드도 줌 없이 바로 인식, 첫 실행부터 모델 내장",
+     "제목·이미지 미리보기, 단축 URL은 최종 주소까지 추적",
+     "가짜 QR(큐싱) 경고: 유사 도메인, 동형 문자, APK, IP 주소",
+     "공유받은 글 속 링크도 검사, 홈 화면 위젯, 바코드 모드",
+     "Wi-Fi 연결, 전화·문자·지도·일정 코드를 맞는 앱으로"
+    ],
+    "en": [
+     "Catches small or distant codes with no zooming; model built in",
+     "Link preview, and short links followed to the final address",
+     "Quishing warnings: look-alike domains, homoglyphs, APKs, raw IPs",
+     "Checks links inside shared text; home screen widget and barcode mode",
+     "Joins Wi-Fi, opens phone, SMS, map and calendar codes in the right app"
+    ]
+   },
+   "spec": [
+    {
+     "k": {
+      "ko": "언어",
+      "en": "Languages"
+     },
+     "v": {
+      "ko": "6개 언어 (영·한·일·중·프·스)",
+      "en": "6 (EN, KO, JA, ZH, FR, ES)"
+     }
+    },
+    {
+     "k": {
+      "ko": "인터넷",
+      "en": "Internet"
+     },
+     "v": {
+      "ko": "링크 미리보기에만 사용, 스캔 기록은 켤 때만",
+      "en": "Only for link previews; scan history is opt-in"
+     }
+    },
+    {
+     "k": {
+      "ko": "검사",
+      "en": "Checks"
+     },
+     "v": {
+      "ko": "기기 안에서 1ms 미만",
+      "en": "On-device, under 1 ms"
+     }
+    }
+   ],
+   "video": "7Bv_lSboQmo"
+  },
+  {
+   "id": "shush-meter",
+   "cat": "tools",
+   "package": "com.minq.shush",
+   "icon": "svg:shush",
+   "status": "live",
+   "version": "1.3.0",
+   "internet": false,
+   "name": {
+    "ko": "쉿! 소음 지킴이",
+    "en": "Shush Meter"
+   },
+   "short": {
+    "ko": "쉿! 소음 지킴이",
+    "en": "Shush Meter"
+   },
+   "pitch": {
+    "ko": "아이들이 시끄러우면 \"얘들아, 조용히 좀 해 줘!\" 하고 대신 말해 주는 소음계",
+    "en": "A noise meter that asks the kids to keep it down, so you don't have to"
+   },
+   "features": {
+    "ko": [
+     "정한 dB를 몇 초 넘으면 음성·내 목소리·차임벨로 경고",
+     "코골이 감시: 저음이 숨 쉬는 박자로 이어지면 기록·진동",
+     "층간소음 대비 소음 일지: 1분마다 Leq·Lmax, 하루 1쪽 PDF 보고서",
+     "앱을 꺼도 동작, 소음 순간만 골라 녹음"
+    ],
+    "en": [
+     "Warns with speech, your own voice or a chime when noise stays over your limit",
+     "Snore watch: counts low sounds that repeat at a breathing rhythm",
+     "Noise log every minute (Leq, Lmax) with a one-page daily PDF report",
+     "Keeps running in the background; can record just the loud moments"
+    ]
+   },
+   "spec": [
+    {
+     "k": {
+      "ko": "언어",
+      "en": "Languages"
+     },
+     "v": {
+      "ko": "영어 · 한국어 · 일본어 · 중국어",
+      "en": "English · Korean · Japanese · Chinese"
+     }
+    },
+    {
+     "k": {
+      "ko": "인터넷",
+      "en": "Internet"
+     },
+     "v": {
+      "ko": "권한 없음",
+      "en": "No permission"
+     }
+    },
+    {
+     "k": {
+      "ko": "측정",
+      "en": "Metering"
+     },
+     "v": {
+      "ko": "A특성 dB 추정치, 기기별 보정",
+      "en": "A-weighted dB estimate, per-device calibration"
+     }
+    }
+   ],
+   "video": "kuttPXML8k4"
+  },
+  {
+   "id": "cosmic-zoom",
+   "cat": "kids",
+   "package": "com.sssnaplab.cosmiczoom",
+   "icon": "img/cosmiczoom.png",
+   "status": "live",
+   "version": "1.11.0",
+   "internet": false,
+   "name": {
+    "ko": "코스믹 줌 – 우주에서 쿼크까지",
+    "en": "Cosmic Zoom: From the Cosmos to Quarks"
+   },
+   "short": {
+    "ko": "코스믹 줌",
+    "en": "Cosmic Zoom"
+   },
+   "pitch": {
+    "ko": "손가락으로 벌리고 오므려서 다중우주(가설)부터 끈(가설)까지 오가는 어린이 크기 탐험 놀이",
+    "en": "A pinch-to-zoom journey for kids, from the multiverse (a hypothesis) down to strings (a hypothesis)"
+   },
+   "features": {
+    "ko": [
+     "한강공원에 누운 \"나\"에서 출발해 우주 거대 구조부터 쿼크까지, 양끝은 가설 상상도",
+     "손·눈·심장·뇌·폐·뼈·치아 등 11개 몸속 갈래, 55단계 크기 도감",
+     "미션과 별점, 퀴즈, 어린이부터 전문 수준까지 단계별 설명",
+     "지구·우주 NASA 실제 사진, 화면 가로 길이를 실시간 표시"
+    ],
+    "en": [
+     "Start from \"me\" in a park, zoom to the cosmic web or down to quarks; both ends are hypotheses",
+     "11 body paths (hand, eye, heart, brain, lungs, bones, teeth and more) and a 55-level size book",
+     "Missions, quizzes and explanations from kid level to expert",
+     "Real NASA imagery and a live screen-width readout"
+    ]
+   },
+   "spec": [
+    {
+     "k": {
+      "ko": "대상",
+      "en": "Ages"
+     },
+     "v": {
+      "ko": "6~15세, 전체이용가",
+      "en": "6 to 15, rated for everyone"
+     }
+    },
+    {
+     "k": {
+      "ko": "언어",
+      "en": "Languages"
+     },
+     "v": {
+      "ko": "한국어 · 영어 · 일본어 · 중국어",
+      "en": "Korean · English · Japanese · Chinese"
+     }
+    },
+    {
+     "k": {
+      "ko": "인터넷",
+      "en": "Internet"
+     },
+     "v": {
+      "ko": "권한 없음",
+      "en": "No permission"
+     }
+    }
+   ],
+   "video": "rwQRhpqlCWg"
+  },
+  {
+   "id": "blackhole-odyssey",
+   "cat": "kids",
+   "package": "com.sssnaplab.blackholeodyssey",
+   "icon": "img/blackhole.png",
+   "status": "open",
+   "version": "1.0.0",
+   "internet": false,
+   "name": {
+    "ko": "블랙홀 오디세이 – 별에서 블랙홀까지",
+    "en": "Black Hole Odyssey"
+   },
+   "short": {
+    "ko": "블랙홀 오디세이",
+    "en": "Black Hole Odyssey"
+   },
+   "pitch": {
+    "ko": "가스 구름에서 초신성, 블랙홀, 중력파, 호킹 증발까지 손가락으로 넘겨 보는 블랙홀의 일생",
+    "en": "Swipe through a black hole's life, from gas cloud to supernova, gravitational waves and Hawking glow"
+   },
+   "features": {
+    "ko": [
+     "태양보다 30배 무거운 별 하나의 일생을 13단계 움직이는 그림으로",
+     "\"더 깊이\"에서 E = mc², 사건의 지평선, 시간 지연, 호킹 온도를 고등학생 눈높이로",
+     "질량을 고르면 지평선 크기·밀도·증발 시간을 계산하는 블랙홀 계산기",
+     "풀이 설명이 있는 퀴즈와 별 질량별 운명 비교"
+    ],
+    "en": [
+     "The life of a star 30 times the Sun's mass, in 13 animated stages",
+     "\"Go deeper\" notes on E = mc², event horizons, time dilation and Hawking temperature",
+     "A black hole calculator for horizon size, density and evaporation time",
+     "A quiz with explanations and a comparison of stellar fates by mass"
+    ]
+   },
+   "spec": [
+    {
+     "k": {
+      "ko": "대상",
+      "en": "Ages"
+     },
+     "v": {
+      "ko": "13세 이상, 전체이용가",
+      "en": "13 and up, rated for everyone"
+     }
+    },
+    {
+     "k": {
+      "ko": "언어",
+      "en": "Languages"
+     },
+     "v": {
+      "ko": "한국어, 영어",
+      "en": "Korean, English"
+     }
+    },
+    {
+     "k": {
+      "ko": "인터넷",
+      "en": "Internet"
+     },
+     "v": {
+      "ko": "권한 없음",
+      "en": "No permission"
+     }
+    }
+   ],
+   "video": "pbKLScVrH9o"
+  },
+  {
+   "id": "number-quest",
+   "cat": "kids",
+   "package": "com.sssnaplab.numberquest",
+   "icon": "img/numberquest.png",
+   "status": "open",
+   "version": "1.0.1",
+   "internet": false,
+   "name": {
+    "ko": "숫자 탐험대 – 5~9세 수학 게임",
+    "en": "Number Quest: Kids Math Game"
+   },
+   "short": {
+    "ko": "숫자 탐험대",
+    "en": "Number Quest"
+   },
+   "pitch": {
+    "ko": "수 세기부터 곱셈까지, 보스를 이기고 별을 모아 동물 친구를 만나는 어린이 수학 모험",
+    "en": "Count, add, subtract and multiply: beat bosses and collect animal friends"
+   },
+   "features": {
+    "ko": [
+     "6개 나라 48단계: 수 세기·덧셈·뺄셈·두 자리 셈·곱셈구구",
+     "나라마다 하트 3개 보스전, 60초 번개 도전과 연속 기록",
+     "막히면 💡힌트 버튼으로 10칸 상자·수직선·십 모형 그림, 틀린 문제는 비슷하게 한 번 더",
+     "문제를 소리 내어 읽어 주고, 보호자 화면에서 기술별 정답률 확인"
+    ],
+    "en": [
+     "6 lands, 48 levels: counting, adding, subtracting, two-digit sums and times tables",
+     "A 3-heart boss in every land, a 60-second Daily Dash and streaks",
+     "A hint button shows ten frames, number lines and tens blocks; missed questions return",
+     "Questions read aloud, and a parent screen with accuracy by skill"
+    ]
+   },
+   "spec": [
+    {
+     "k": {
+      "ko": "대상",
+      "en": "Ages"
+     },
+     "v": {
+      "ko": "5~9세, 전체이용가",
+      "en": "5 to 9, rated for everyone"
+     }
+    },
+    {
+     "k": {
+      "ko": "언어",
+      "en": "Languages"
+     },
+     "v": {
+      "ko": "한국어, 영어",
+      "en": "Korean, English"
+     }
+    },
+    {
+     "k": {
+      "ko": "인터넷",
+      "en": "Internet"
+     },
+     "v": {
+      "ko": "권한 없음",
+      "en": "No permission"
+     }
+    }
+   ],
+   "video": "lQz89EBxBmQ"
+  },
+  {
+   "id": "times-jump",
+   "cat": "kids",
+   "package": "com.sssnaplab.timesjump",
+   "icon": "img/timesjump.png",
+   "status": "open",
+   "version": "1.5.0",
+   "internet": false,
+   "name": {
+    "ko": "구구단 점프 – 곱셈 대모험 게임",
+    "en": "Times Jump: Times Table Game"
+   },
+   "short": {
+    "ko": "구구단 점프",
+    "en": "Times Jump"
+   },
+   "pitch": {
+    "ko": "블록을 깨면 곱셈 문제! 달리고 뛰며 2단부터 9단까지 외우는 점프 액션 모험",
+    "en": "Bonk blocks, answer times questions! A run-and-jump adventure from the 2s to the 9s"
+   },
+   "features": {
+    "ko": [
+     "여우 피코와 9개 월드 35스테이지 + EX 스테이지 9개를 달리고 점프하는 횡스크롤 액션",
+     "× 블록을 머리로 치면 곱셈 문제, 자물쇠 문은 답을 입력해야 열림",
+     "성 끝 구구단 감옥과 보스전, 틀리면 점 묶음·뛰어 세기 그림 풀이",
+     "틀린 곱셈은 더 자주 출제, 구구 나무집, 보호자 PIN·놀이 시간 제한"
+    ],
+    "en": [
+     "Run and jump through 9 worlds, 35 stages and 9 EX stages with Pico the fox",
+     "Bonk a × block for a times question; lock gates open only with the answer",
+     "Times jail and a boss in every fort; wrong answers explained with dot groups and skip counting",
+     "Missed facts come back more often; a times-table treehouse and parental play-time limits"
+    ]
+   },
+   "spec": [
+    {
+     "k": {
+      "ko": "대상",
+      "en": "Ages"
+     },
+     "v": {
+      "ko": "6~12세, 전체이용가",
+      "en": "6 to 12, rated for everyone"
+     }
+    },
+    {
+     "k": {
+      "ko": "언어",
+      "en": "Languages"
+     },
+     "v": {
+      "ko": "한국어, 영어",
+      "en": "Korean, English"
+     }
+    },
+    {
+     "k": {
+      "ko": "인터넷",
+      "en": "Internet"
+     },
+     "v": {
+      "ko": "권한 없음",
+      "en": "No permission"
+     }
+    },
+    {
+     "k": {
+      "ko": "조작",
+      "en": "Controls"
+     },
+     "v": {
+      "ko": "화면 버튼 · 게임패드 · 키보드",
+      "en": "Touch buttons · gamepad · keyboard"
+     }
+    }
+   ],
+   "video": "CPQBm86ne50"
+  },
+  {
+   "id": "pico-antarctic",
+   "cat": "kids",
+   "package": "com.sssnaplab.picoantarctic",
+   "icon": "img/picoantarctic.png",
+   "status": "open",
+   "version": "1.1.1",
+   "internet": false,
+   "name": {
+    "ko": "피코의 남극탐험",
+    "en": "Pico's Antarctic Adventure"
+   },
+   "short": {
+    "ko": "피코의 남극탐험",
+    "en": "Pico's Antarctic"
+   },
+   "pitch": {
+    "ko": "여우 피코와 남극을 달리며 덧셈·뺄셈·곱셈! 정답 숫자 문을 통과하는 산수 러너",
+    "en": "Run across Antarctica with Pico the fox and dash through the gate with the right answer!"
+   },
+   "features": {
+    "ko": [
+     "달리다 나오는 \"3 + 4 = ?\" 문제, 정답이 적힌 숫자 문으로 달려가면 점수·시간 보너스",
+     "스테이지마다 덧셈 → 뺄셈 → 덧셈·뺄셈 → 곱셈(2~5단) → 섞어서(2~9단), 한 바퀴 돌면 더 큰 수",
+     "세종기지부터 남극점까지 5개 스테이지, 크레바스·물개·물고기·깃발이 있는 원근감 레트로 러너",
+     "틀리면 정답을 바로 보여 주고, 도착하면 맞힌 개수를 알려 줌. 광고·결제 없음"
+    ],
+    "en": [
+     "Math questions pop up on the run; steer through the number gate with the right answer for points and time",
+     "Addition, subtraction, both, times tables (2–5) and mixed (2–9) by stage, bigger numbers on the next lap",
+     "5 stages from King Sejong Station to the South Pole with crevasses, seals, fish and flags",
+     "Shows the right answer after a miss and your score at each station. No ads or purchases"
+    ]
+   },
+   "spec": [
+    {
+     "k": {
+      "ko": "대상",
+      "en": "Ages"
+     },
+     "v": {
+      "ko": "6~12세, 전체이용가",
+      "en": "6 to 12, rated for everyone"
+     }
+    },
+    {
+     "k": {
+      "ko": "언어",
+      "en": "Languages"
+     },
+     "v": {
+      "ko": "한국어",
+      "en": "Korean"
+     }
+    },
+    {
+     "k": {
+      "ko": "인터넷",
+      "en": "Internet"
+     },
+     "v": {
+      "ko": "권한 없음",
+      "en": "No permission"
+     }
+    },
+    {
+     "k": {
+      "ko": "조작",
+      "en": "Controls"
+     },
+     "v": {
+      "ko": "화면 버튼 · 게임패드 · 키보드",
+      "en": "Touch buttons · gamepad · keyboard"
+     }
+    }
+   ],
+   "video": "1S5o-NRRP1s"
+  },
+  {
+   "id": "pico-beans",
+   "cat": "kids",
+   "package": "com.sssnaplab.picobeans",
+   "icon": "img/picobeans.png",
+   "status": "open",
+   "version": "1.1.1",
+   "internet": false,
+   "name": {
+    "ko": "피코의 콩콩 대작전",
+    "en": "Pico's Bean Brigade"
+   },
+   "short": {
+    "ko": "콩콩 대작전",
+    "en": "Bean Brigade"
+   },
+   "pitch": {
+    "ko": "콩콩이를 쏘고 × 방울을 터뜨려 구구단을 맞혀요! 군단을 불려 먹구름 성을 맑게",
+    "en": "Shoot beans, pop × bubbles and answer times tables to grow your bean army!"
+   },
+   "features": {
+    "ko": [
+     "대포 뒤에서 성까지 뻗은 입체 3D 길, 파란 ×·+ 문으로 콩콩이 군단이 우르르, 빨간 ÷ 함정은 피하기",
+     "× 문의 방울을 터뜨리면 구구단 문제, 틀리면 묶음 그림·뛰어 세기로 풀이",
+     "9개 월드 27판, 보스 먹구름 대왕, 보너스 구구단 ×2·보물상자·매일 선물·옷 6종",
+     "보호자 PIN 으로 하루 놀이 시간(기본 30분), 단별 익힘·자주 틀리는 곱셈"
+    ],
+    "en": [
+     "3D track view: send beans through blue × and + gates, dodge red ÷ traps",
+     "Pop a × bubble for a times-table question; mistakes are explained with dot groups",
+     "27 levels with Cloud King bosses, bonus questions, treasure chests, daily gifts, 6 costumes",
+     "PIN-locked daily play time for parents (30 min default) and progress per table"
+    ]
+   },
+   "spec": [
+    {
+     "k": {
+      "ko": "언어",
+      "en": "Languages"
+     },
+     "v": {
+      "ko": "한국어 · English",
+      "en": "Korean · English"
+     }
+    },
+    {
+     "k": {
+      "ko": "인터넷",
+      "en": "Internet"
+     },
+     "v": {
+      "ko": "권한 없음",
+      "en": "No permission"
+     }
+    },
+    {
+     "k": {
+      "ko": "대상",
+      "en": "Ages"
+     },
+     "v": {
+      "ko": "6~12세",
+      "en": "6–12"
+     }
+    }
+   ],
+   "video": "n05jMKi9vmw"
+  },
+  {
+   "id": "pico-survivor",
+   "cat": "kids",
+   "package": "com.sssnaplab.picosurvivor",
+   "icon": "img/picosurvivor.png",
+   "status": "open",
+   "version": "2.1.0",
+   "internet": false,
+   "name": {
+    "ko": "피코 서바이버",
+    "en": "Pico Survivor"
+   },
+   "short": {
+    "ko": "피코 서바이버",
+    "en": "Pico Survivor"
+   },
+   "pitch": {
+    "ko": "좀비 떼를 물리치며 구구단 척척! 장비를 모아 키우는 서바이버 슈팅",
+    "en": "Fight zombie hordes and master times tables! A survivor shooter with gear to collect and upgrade"
+   },
+   "features": {
+    "ko": [
+     "손가락 하나로 이동, 공격은 자동. 무기 10종·보조 장비 10종·진화 10종",
+     "아이템을 먹으면 구구단 문제! 맞히면 효과 최대, 틀리면 묶음 그림 풀이, 구구단으로 부활",
+     "장비 6부위·5등급 합성·강화, 재능 60개, 10개 챕터와 보스 10마리",
+     "보호자 설정: 하루 놀이 시간(기본 30분)·PIN·연습할 단, 광고·결제 없음",
+     "구글 계정(Play 게임즈)에 진행 상황 저장·불러오기"
+    ],
+    "en": [
+     "Move with one finger, attacks fire on their own: 10 weapons, 10 passives, 10 evolutions",
+     "Pick up an item and a times-table question appears; answer right for the full effect, revive with times tables",
+     "6 gear slots x 5 rarities to merge and upgrade, 60 talents, 10 chapters and 10 bosses",
+     "Parental controls: daily play time (30 min default), PIN, choose tables; no ads or purchases",
+     "Save and restore progress with your Google account (Play Games)"
+    ]
+   },
+   "spec": [
+    {
+     "k": {
+      "ko": "언어",
+      "en": "Languages"
+     },
+     "v": {
+      "ko": "한국어",
+      "en": "Korean"
+     }
+    },
+    {
+     "k": {
+      "ko": "인터넷",
+      "en": "Internet"
+     },
+     "v": {
+      "ko": "권한 없음",
+      "en": "No permission"
+     }
+    },
+    {
+     "k": {
+      "ko": "조작",
+      "en": "Controls"
+     },
+     "v": {
+      "ko": "끌어서 이동 · 게임패드 · 키보드",
+      "en": "Drag to move · gamepad · keyboard"
+     }
+    }
+   ],
+   "video": "HrknB5BI1ew"
+  },
+  {
+   "id": "snaploupe",
+   "cat": "tools",
+   "package": "com.sssnaplab.snaploupe",
+   "icon": "img/snaploupe.png",
+   "status": "review",
+   "version": "1.0.0",
+   "internet": false,
+   "new": true,
+   "name": {
+    "ko": "스냅 돋보기 - 광고 없는 돋보기 손전등",
+    "en": "SnapLoupe Magnifier+Flashlight"
+   },
+   "short": {
+    "ko": "스냅 돋보기",
+    "en": "SnapLoupe"
+   },
+   "pitch": {
+    "ko": "작은 글씨는 크게, 어두운 곳은 환하게. 광고 없이 부모님 폰에 깔아 드려도 안심",
+    "en": "Big text and a bright light with no ads, safe on your parents' phone"
+   },
+   "features": {
+    "ko": [
+     "켜자마자 2배, 핀치·음량 버튼으로 더 크게",
+     "멈춤으로 화면 고정 후 최대 8배",
+     "흑백·흰 글씨·노란 글씨로 또렷하게",
+     "큰 버튼 손전등·밝기 조절·화면 불빛"
+    ],
+    "en": [
+     "Starts at 2×, pinch or volume keys for more",
+     "Freeze the view and zoom up to 8×",
+     "B/W, white or yellow text for sharper reading",
+     "Big-button flashlight with brightness and screen light"
+    ]
+   },
+   "spec": [
+    {
+     "k": {
+      "ko": "권한",
+      "en": "Permission"
+     },
+     "v": {
+      "ko": "카메라",
+      "en": "Camera"
+     }
+    }
+   ]
+  },
+  {
+   "id": "snapreceipt",
+   "cat": "tools",
+   "package": "com.sssnaplab.snapreceipt",
+   "icon": "img/snapreceipt.png",
+   "status": "dev",
+   "version": "1.0.2",
+   "internet": true,
+   "new": true,
+   "name": {
+    "ko": "영수증 싹 – 온디바이스 영수증 정리",
+    "en": "SnapReceipt: On-device Receipt Organizer"
+   },
+   "short": {
+    "ko": "영수증 싹",
+    "en": "SnapReceipt"
+   },
+   "pitch": {
+    "ko": "찍으면 끝. 영수증을 기기 안에서 읽어 금액·날짜·공제 태그를 정리",
+    "en": "Snap a receipt; it reads amount and date on your phone and tags it for tax time"
+   },
+   "features": {
+    "ko": [
+     "상호명·금액·날짜·사업자번호·결제수단을 기기 안에서 인식",
+     "식비·의료비·교육비·사업경비 자동 분류, 연말정산 태그",
+     "CSV 내보내기",
+     "광고·로그인 없음"
+    ],
+    "en": [
+     "Reads merchant, amount, date, business number and payment method on-device",
+     "Auto-categorises food, medical, education and business expenses with tax tags",
+     "CSV export",
+     "No ads or sign-in"
+    ]
+   },
+   "spec": [
+    {
+     "k": {
+      "ko": "언어",
+      "en": "Languages"
+     },
+     "v": {
+      "ko": "한국어 영수증",
+      "en": "Korean receipts"
+     }
+    },
+    {
+     "k": {
+      "ko": "권한",
+      "en": "Permission"
+     },
+     "v": {
+      "ko": "카메라",
+      "en": "Camera"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nova-legion",
+   "cat": "games",
+   "package": "com.sssnaplab.novalegion",
+   "icon": "img/novalegion.png",
+   "status": "full",
+   "version": "1.4.1",
+   "internet": true,
+   "new": true,
+   "name": {
+    "ko": "노바 레기온: 은하 방어전",
+    "en": "Nova Legion: Galactic Defense"
+   },
+   "short": {
+    "ko": "노바 레기온",
+    "en": "Nova Legion"
+   },
+   "pitch": {
+    "ko": "게이트로 부대를 불려 몰려오는 외계 군단을 막는 우주 디펜스 러너",
+    "en": "Multiply your squad through gates and hold back the alien swarm"
+   },
+   "features": {
+    "ko": [
+     "지구에서 안드로메다까지 10개 전선·100 스테이지",
+     "7명의 지휘관과 필살기, 일반/PRO 모드",
+     "NASA 실제 우주 사진 배경",
+     "13개 언어"
+    ],
+    "en": [
+     "10 fronts from Earth to Andromeda, 100 stages",
+     "7 commanders with ultimates, Normal/PRO modes",
+     "Real NASA space photos as backdrops",
+     "13 languages"
+    ]
+   },
+   "spec": [
+    {
+     "k": {
+      "ko": "등급",
+      "en": "Rating"
+     },
+     "v": {
+      "ko": "12세 이상(판타지 폭력)",
+      "en": "12+ (fantasy violence)"
+     }
+    },
+    {
+     "k": {
+      "ko": "광고",
+      "en": "Ads"
+     },
+     "v": {
+      "ko": "보상형 광고(선택)",
+      "en": "Optional rewarded ads"
+     }
+    }
+   ],
+   "age": "12+",
+   "video": "yEKC0NgBaCU",
+   "page": {
+    "shots": [
+     "img/nova-legion/1.jpg",
+     "img/nova-legion/2.jpg",
+     "img/nova-legion/3.jpg",
+     "img/nova-legion/4.jpg",
+     "img/nova-legion/5.jpg"
+    ],
+    "orient": "portrait"
+   }
+  },
+  {
+   "id": "polygon-punch",
+   "cat": "games",
+   "package": "com.sssnaplab.polygonpunch",
+   "icon": "img/polygonpunch.png",
+   "status": "full",
+   "version": "1.4.0",
+   "internet": true,
+   "new": true,
+   "name": {
+    "ko": "폴리곤 펀치: 3D 복싱",
+    "en": "Polygon Punch: 3D Boxing"
+   },
+   "short": {
+    "ko": "폴리곤 펀치",
+    "en": "Polygon Punch"
+   },
+   "pitch": {
+    "ko": "폴리곤 3D 복서로 랭킹 밖 신인에서 세계 챔피언까지 올라가는 복싱 게임",
+    "en": "Box your way from unranked rookie to world champion in polygon 3D"
+   },
+   "features": {
+    "ko": [
+     "필살기·콤보·퍼펙트 회피, 5가지 카메라",
+     "커리어·서바이벌·라이벌 재대결",
+     "체육관 미니게임·꾸미기 상점·업적 30개",
+     "다운 카운트와 KO 슬로 리플레이"
+    ],
+    "en": [
+     "Special moves, combos and perfect slips with 5 camera angles",
+     "Career, Survival and rival rematches",
+     "Gym minigames, cosmetic shop and 30 achievements",
+     "Knockdown counts and slow-motion KO replays"
+    ]
+   },
+   "spec": [
+    {
+     "k": {
+      "ko": "등급",
+      "en": "Rating"
+     },
+     "v": {
+      "ko": "12세 이상(폭력, 피 없음)",
+      "en": "12+ (violence, no blood)"
+     }
+    },
+    {
+     "k": {
+      "ko": "광고",
+      "en": "Ads"
+     },
+     "v": {
+      "ko": "보상형 광고(선택)",
+      "en": "Optional rewarded ads"
+     }
+    }
+   ],
+   "age": "12+",
+   "video": "YZS2cdpiNE0",
+   "page": {
+    "shots": [
+     "img/polygon-punch/1.jpg",
+     "img/polygon-punch/2.jpg",
+     "img/polygon-punch/3.jpg",
+     "img/polygon-punch/4.jpg",
+     "img/polygon-punch/5.jpg",
+     "img/polygon-punch/6.jpg",
+     "img/polygon-punch/7.jpg",
+     "img/polygon-punch/8.jpg"
+    ],
+    "orient": "landscape"
+   }
+  }
+ ]
 }
