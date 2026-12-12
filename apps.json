@@ -51,6 +51,54 @@
       "new": true
     },
     {
+      "id": "snapstitch",
+      "cat": "tools",
+      "package": "com.sssnaplab.snapstitch",
+      "icon": "img/snapstitch.png",
+      "internet": false,
+      "new": true,
+      "status": "review",
+      "version": "1.0.0",
+      "name": {
+        "ko": "캡처 이어붙이기 - 긴 캡처 한 장으로",
+        "en": "SnapStitch: Screenshot Joiner"
+      },
+      "short": {
+        "ko": "캡처 이어붙이기",
+        "en": "SnapStitch"
+      },
+      "pitch": {
+        "ko": "대화·웹 캡처 여러 장을 긴 사진 한 장으로",
+        "en": "Join chat and web screenshots into one long image"
+      },
+      "features": {
+        "ko": [
+          "겹치는 대화 줄 자동으로 찾아 이어 붙이기",
+          "상단바·하단바·고정 배너 자동 제거",
+          "찍은 시간순 정렬, 순서 바꾸기·빼기",
+          "이음매 슬라이더로 직접 맞추기"
+        ],
+        "en": [
+          "Finds overlapping lines and stitches seamlessly",
+          "Drops status bars, nav bars and pinned banners",
+          "Sorted by capture time; reorder or remove",
+          "Fine-tune any seam with a slider"
+        ]
+      },
+      "spec": [
+        {
+          "k": {
+            "ko": "인터넷",
+            "en": "Internet"
+          },
+          "v": {
+            "ko": "권한 없음",
+            "en": "No permission"
+          }
+        }
+      ]
+    },
+    {
       "id": "snap-keyboard",
       "cat": "tools",
       "package": "com.minq.snapkeyboard",
