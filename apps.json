@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-18",
   "group": "https://groups.google.com/g/snaplab-testers",
   "apps": [
     {
@@ -57,7 +57,7 @@
       "icon": "img/snapstitch.png",
       "internet": false,
       "new": true,
-      "status": "review",
+      "status": "open",
       "version": "1.0.0",
       "name": {
         "ko": "캡처 이어붙이기 - 긴 캡처 한 장으로",
@@ -372,7 +372,7 @@
       "package": "com.sssnaplab.cosmiczoom",
       "icon": "img/cosmiczoom.png",
       "status": "live",
-      "version": "1.11.0",
+      "version": "1.12.0",
       "internet": false,
       "name": {
         "ko": "코스믹 줌 – 우주에서 쿼크까지",
@@ -869,7 +869,7 @@
       "cat": "tools",
       "package": "com.sssnaplab.snaploupe",
       "icon": "img/snaploupe.png",
-      "status": "review",
+      "status": "open",
       "version": "1.0.0",
       "internet": false,
       "new": true,
