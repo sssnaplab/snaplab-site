@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-23",
   "group": "https://groups.google.com/g/snaplab-testers",
   "apps": [
     {
@@ -8,7 +8,7 @@
       "package": "com.sssnaplab.snapblur",
       "icon": "img/snapblur.png",
       "status": "open",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "internet": false,
       "name": {
         "ko": "스냅블러 - 모자이크 & 위치정보 삭제",
@@ -104,7 +104,7 @@
       "package": "com.minq.snapkeyboard",
       "icon": "img/keyboard.png",
       "status": "live",
-      "version": "1.0.7",
+      "version": "1.0.8",
       "internet": false,
       "name": {
         "ko": "Snap Keyboard",
@@ -164,7 +164,7 @@
       "package": "com.minq.voiceclock",
       "icon": "img/voiceclock.png",
       "status": "live",
-      "version": "1.4.2",
+      "version": "1.5.0",
       "internet": false,
       "name": {
         "ko": "음성 시계 – 말하는 타이머",
@@ -372,7 +372,7 @@
       "package": "com.sssnaplab.cosmiczoom",
       "icon": "img/cosmiczoom.png",
       "status": "live",
-      "version": "1.12.0",
+      "version": "1.13.0",
       "internet": false,
       "name": {
         "ko": "코스믹 줌 – 우주에서 쿼크까지",
@@ -508,7 +508,7 @@
       "package": "com.sssnaplab.numberquest",
       "icon": "img/numberquest.png",
       "status": "open",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "internet": false,
       "name": {
         "ko": "숫자 탐험대 – 5~9세 수학 게임",
@@ -576,7 +576,7 @@
       "package": "com.sssnaplab.timesjump",
       "icon": "img/timesjump.png",
       "status": "open",
-      "version": "1.5.0",
+      "version": "1.6.0",
       "internet": false,
       "name": {
         "ko": "구구단 점프 – 곱셈 대모험 게임",
@@ -732,7 +732,7 @@
       "package": "com.sssnaplab.picobeans",
       "icon": "img/picobeans.png",
       "status": "open",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "internet": false,
       "name": {
         "ko": "피코의 콩콩 대작전",
@@ -976,7 +976,7 @@
       "package": "com.sssnaplab.novalegion",
       "icon": "img/novalegion.png",
       "status": "full",
-      "version": "1.4.1",
+      "version": "1.5.0",
       "internet": true,
       "new": true,
       "name": {
@@ -1046,7 +1046,7 @@
       "package": "com.sssnaplab.polygonpunch",
       "icon": "img/polygonpunch.png",
       "status": "full",
-      "version": "1.4.0",
+      "version": "1.6.0",
       "internet": true,
       "new": true,
       "name": {
