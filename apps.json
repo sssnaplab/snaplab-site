@@ -1046,7 +1046,7 @@
       "package": "com.sssnaplab.polygonpunch",
       "icon": "img/polygonpunch.png",
       "status": "full",
-      "version": "1.6.0",
+      "version": "2.0.0",
       "internet": true,
       "new": true,
       "name": {
@@ -1063,16 +1063,16 @@
       },
       "features": {
         "ko": [
-          "필살기·콤보·퍼펙트 회피, 5가지 카메라",
-          "커리어·서바이벌·라이벌 재대결",
-          "체육관 미니게임·꾸미기 상점·업적 30개",
-          "다운 카운트와 KO 슬로 리플레이"
+          "버튼 두 개를 누르고 튕겨 모든 펀치를, 직전 가드로 패링",
+          "커리어·챔피언 로드·주간 토너먼트·2인 대전",
+          "체육관 미니게임·꾸미기 상점·업적 40개",
+          "상대마다 다른 경기장, KO 슬로 리플레이"
         ],
         "en": [
-          "Special moves, combos and perfect slips with 5 camera angles",
-          "Career, Survival and rival rematches",
-          "Gym minigames, cosmetic shop and 30 achievements",
-          "Knockdown counts and slow-motion KO replays"
+          "Tap or flick two buttons for every punch, parry with a last-moment guard",
+          "Career, Champion Road, weekly cup and 2-player bouts",
+          "Gym minigames, cosmetic shop and 40 achievements",
+          "A different venue per opponent and slow-motion KO replays"
         ]
       },
       "spec": [
