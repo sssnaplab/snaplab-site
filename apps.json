@@ -234,7 +234,7 @@
       "package": "com.sssnaplab.snapqr",
       "icon": "img/snapqr.png",
       "status": "live",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "internet": true,
       "name": {
         "ko": "SnapQR – 안전한 QR 스캐너",
@@ -252,16 +252,16 @@
         "ko": [
           "작거나 먼 코드도 줌 없이 바로 인식, 첫 실행부터 모델 내장",
           "제목·이미지 미리보기, 단축 URL은 최종 주소까지 추적",
-          "가짜 QR(큐싱) 경고: 유사 도메인, 동형 문자, APK, IP 주소",
-          "공유받은 글 속 링크도 검사, 홈 화면 위젯, 바코드 모드",
-          "Wi-Fi 연결, 전화·문자·지도·일정 코드를 맞는 앱으로"
+          "가짜 QR(큐싱) 경고: 유사 도메인, 동형 문자, APK, IP 주소, 덧붙인 스티커 의심",
+          "비밀번호 없는 Wi-Fi, 060 유료번호·해외 번호 QR도 미리 알림",
+          "큰 글씨로 결과만 보여 주는 쉬운 모드, 공유받은 글 속 링크 검사, 위젯·바코드 모드"
         ],
         "en": [
           "Catches small or distant codes with no zooming; model built in",
           "Link preview, and short links followed to the final address",
-          "Quishing warnings: look-alike domains, homoglyphs, APKs, raw IPs",
-          "Checks links inside shared text; home screen widget and barcode mode",
-          "Joins Wi-Fi, opens phone, SMS, map and calendar codes in the right app"
+          "Quishing warnings: look-alike domains, homoglyphs, APKs, raw IPs and possible stuck-on stickers",
+          "Flags open Wi-Fi networks and premium-rate or international numbers",
+          "Easy mode with big text and a clear answer; checks links in shared text; widget and barcode mode"
         ]
       },
       "spec": [
@@ -576,7 +576,7 @@
       "package": "com.sssnaplab.timesjump",
       "icon": "img/timesjump.png",
       "status": "open",
-      "version": "1.6.0",
+      "version": "1.8.0",
       "internet": false,
       "name": {
         "ko": "구구단 점프 – 곱셈 대모험 게임",
@@ -592,16 +592,16 @@
       },
       "features": {
         "ko": [
-          "여우 피코와 9개 월드 35스테이지 + EX 스테이지 9개를 달리고 점프하는 횡스크롤 액션",
-          "× 블록을 머리로 치면 곱셈 문제, 자물쇠 문은 답을 입력해야 열림",
-          "성 끝 구구단 감옥과 보스전, 틀리면 점 묶음·뛰어 세기 그림 풀이",
-          "틀린 곱셈은 더 자주 출제, 구구 나무집, 보호자 PIN·놀이 시간 제한"
+          "여우 피코와 9개 월드를 달리고 점프하는 횡스크롤 액션, 새 길·하늘 탑·고수 길 27스테이지 추가",
+          "× 블록을 치면 답 방울이 둥실, 뛰어올라 맞는 답을 터뜨리기",
+          "숫자 보스 9마리의 방패를 구구단으로 깨고, 곱하기 별로 25초 동안 거인 피코",
+          "틀리면 점 묶음·뛰어 세기 그림 풀이, 틀린 곱셈은 더 자주 출제, 보호자 PIN·놀이 시간 제한"
         ],
         "en": [
-          "Run and jump through 9 worlds, 35 stages and 9 EX stages with Pico the fox",
-          "Bonk a × block for a times question; lock gates open only with the answer",
-          "Times jail and a boss in every fort; wrong answers explained with dot groups and skip counting",
-          "Missed facts come back more often; a times-table treehouse and parental play-time limits"
+          "Run and jump through 9 worlds with Pico the fox, now with 27 more stages: new roads, sky towers and expert roads",
+          "Bonk a × block and answer bubbles float up; jump and pop the right one",
+          "Break the shields of 9 number bosses with times tables; grab a Times Star for 25 seconds as giant Pico",
+          "Misses explained with dot groups and skip counting, missed facts return more often; parental PIN and play-time limits"
         ]
       },
       "spec": [
@@ -654,7 +654,7 @@
       "package": "com.sssnaplab.picoantarctic",
       "icon": "img/picoantarctic.png",
       "status": "open",
-      "version": "1.1.1",
+      "version": "1.3.0",
       "internet": false,
       "name": {
         "ko": "피코의 남극탐험",
@@ -665,21 +665,21 @@
         "en": "Pico's Antarctic"
       },
       "pitch": {
-        "ko": "여우 피코와 남극을 달리며 덧셈·뺄셈·곱셈! 정답 숫자 문을 통과하는 산수 러너",
-        "en": "Run across Antarctica with Pico the fox and dash through the gate with the right answer!"
+        "ko": "여우 피코와 남극을 달리며 덧셈·뺄셈·곱셈! 답으로 얼음 다리를 놓는 산수 러너",
+        "en": "Run across Antarctica with Pico the fox and build ice bridges with the right answer!"
       },
       "features": {
         "ko": [
-          "달리다 나오는 \"3 + 4 = ?\" 문제, 정답이 적힌 숫자 문으로 달려가면 점수·시간 보너스",
-          "스테이지마다 덧셈 → 뺄셈 → 덧셈·뺄셈 → 곱셈(2~5단) → 섞어서(2~9단), 한 바퀴 돌면 더 큰 수",
-          "세종기지부터 남극점까지 5개 스테이지, 크레바스·물개·물고기·깃발이 있는 원근감 레트로 러너",
-          "틀리면 정답을 바로 보여 주고, 도착하면 맞힌 개수를 알려 줌. 광고·결제 없음"
+          "9개 지역 54판 탐험 지도, 지역마다 다른 풍경과 장애물, 쉼터에서 이어 달리기",
+          "고른 수만큼 얼음판이 놓이는 얼음 다리, 뛰어 세기 징검다리, 값을 비교하는 갈림길",
+          "배 미끄럼으로 얼음 아치 통과, 별 조각 5개를 모으면 오로라 비행",
+          "실력에 맞춰 바뀌는 난이도, 보호자 PIN·하루 놀이 시간(기본 30분). 광고·결제 없음"
         ],
         "en": [
-          "Math questions pop up on the run; steer through the number gate with the right answer for points and time",
-          "Addition, subtraction, both, times tables (2–5) and mixed (2–9) by stage, bigger numbers on the next lap",
-          "5 stages from King Sejong Station to the South Pole with crevasses, seals, fish and flags",
-          "Shows the right answer after a miss and your score at each station. No ads or purchases"
+          "A 54-stage map across 9 regions, each with its own scenery and obstacles; continue from rest stops",
+          "Ice bridges built from the number you pick, skip-counting stones and compare-the-value forks",
+          "Belly-slide under ice arches; collect 5 star pieces for an aurora flight",
+          "Difficulty follows the child's skill; parental PIN and daily play time (30 min default). No ads or purchases"
         ]
       },
       "spec": [
@@ -732,7 +732,7 @@
       "package": "com.sssnaplab.picobeans",
       "icon": "img/picobeans.png",
       "status": "open",
-      "version": "1.1.2",
+      "version": "1.2.0",
       "internet": false,
       "name": {
         "ko": "피코의 콩콩 대작전",
@@ -743,19 +743,19 @@
         "en": "Bean Brigade"
       },
       "pitch": {
-        "ko": "콩콩이를 쏘고 × 방울을 터뜨려 구구단을 맞혀요! 군단을 불려 먹구름 성을 맑게",
-        "en": "Shoot beans, pop × bubbles and answer times tables to grow your bean army!"
+        "ko": "콩깍지를 묶음으로 쏘아 구구단을 맞혀요! 군단을 불려 먹구름 성을 맑게",
+        "en": "Fire bean pods in groups, aim with times tables and grow your bean army!"
       },
       "features": {
         "ko": [
           "대포 뒤에서 성까지 뻗은 입체 3D 길, 파란 ×·+ 문으로 콩콩이 군단이 우르르, 빨간 ÷ 함정은 피하기",
-          "× 문의 방울을 터뜨리면 구구단 문제, 틀리면 묶음 그림·뛰어 세기로 풀이",
+          "묶음 발사: 콩깍지를 끌어 × 문을 고르면 구구단이 곧 조준, 모자라면 남은 수로 한 번 더",
           "9개 월드 27판, 보스 먹구름 대왕, 보너스 구구단 ×2·보물상자·매일 선물·옷 6종",
           "보호자 PIN 으로 하루 놀이 시간(기본 30분), 단별 익힘·자주 틀리는 곱셈"
         ],
         "en": [
           "3D track view: send beans through blue × and + gates, dodge red ÷ traps",
-          "Pop a × bubble for a times-table question; mistakes are explained with dot groups",
+          "Pod shots: drag the pod to a × gate, so times tables are how you aim; finish the rest with another shot",
           "27 levels with Cloud King bosses, bonus questions, treasure chests, daily gifts, 6 costumes",
           "PIN-locked daily play time for parents (30 min default) and progress per table"
         ]
@@ -800,7 +800,7 @@
       "package": "com.sssnaplab.picosurvivor",
       "icon": "img/picosurvivor.png",
       "status": "open",
-      "version": "2.1.0",
+      "version": "2.2.0",
       "internet": false,
       "name": {
         "ko": "피코 서바이버",
@@ -817,17 +817,17 @@
       "features": {
         "ko": [
           "손가락 하나로 이동, 공격은 자동. 무기 10종·보조 장비 10종·진화 10종",
-          "아이템을 먹으면 구구단 문제! 맞히면 효과 최대, 틀리면 묶음 그림 풀이, 구구단으로 부활",
+          "달리면서 맞는 답을 밟는 숫자 발판, 7×8이면 도토리 56개가 떨어지는 곱 폭격, 배수 콤보",
           "장비 6부위·5등급 합성·강화, 재능 60개, 10개 챕터와 보스 10마리",
-          "보호자 설정: 하루 놀이 시간(기본 30분)·PIN·연습할 단, 광고·결제 없음",
-          "구글 계정(Play 게임즈)에 진행 상황 저장·불러오기"
+          "하던 판 이어하기, 보스 공격 예고, 구글 계정(Play 게임즈)에 진행 상황 저장·불러오기",
+          "보호자 설정: 하루 놀이 시간(기본 30분)·PIN·연습할 단, 광고·결제 없음"
         ],
         "en": [
           "Move with one finger, attacks fire on their own: 10 weapons, 10 passives, 10 evolutions",
-          "Pick up an item and a times-table question appears; answer right for the full effect, revive with times tables",
+          "Step on the number tile with the right answer; a 7×8 strike drops exactly 56 acorns; multiples build combos",
           "6 gear slots x 5 rarities to merge and upgrade, 60 talents, 10 chapters and 10 bosses",
-          "Parental controls: daily play time (30 min default), PIN, choose tables; no ads or purchases",
-          "Save and restore progress with your Google account (Play Games)"
+          "Resume an unfinished run, see boss attacks coming, and save progress with your Google account (Play Games)",
+          "Parental controls: daily play time (30 min default), PIN, choose tables; no ads or purchases"
         ]
       },
       "spec": [
@@ -976,7 +976,7 @@
       "package": "com.sssnaplab.novalegion",
       "icon": "img/novalegion.png",
       "status": "full",
-      "version": "1.5.0",
+      "version": "1.7.0",
       "internet": true,
       "new": true,
       "name": {
@@ -993,16 +993,16 @@
       },
       "features": {
         "ko": [
-          "지구에서 안드로메다까지 10개 전선·100 스테이지",
-          "7명의 지휘관과 필살기, 일반/PRO 모드",
-          "NASA 실제 우주 사진 배경",
-          "13개 언어"
+          "지구에서 안드로메다까지 10개 전선·100 스테이지, 정예 사냥·방어전",
+          "대장이 부대 전체의 무기를 정하는 사령관 7명, 부관은 필살기를 더함",
+          "예고 구역을 피하고 코어를 부숴 피해 2배, 새로 그린 보스 10종·외계 종족 10종",
+          "일반/PRO 모드, NASA 실제 우주 사진 배경, 13개 언어"
         ],
         "en": [
-          "10 fronts from Earth to Andromeda, 100 stages",
-          "7 commanders with ultimates, Normal/PRO modes",
-          "Real NASA space photos as backdrops",
-          "13 languages"
+          "10 fronts from Earth to Andromeda, 100 stages, plus Elite Hunt and Last Stand",
+          "7 commanders: your leader sets the whole squad's weapon, your second adds an ultimate",
+          "Dodge the warning zones and break the core for 2× damage; 10 redrawn bosses and 10 alien breeds",
+          "Normal/PRO modes, real NASA space photos, 13 languages"
         ]
       },
       "spec": [
@@ -1035,7 +1035,9 @@
           "img/nova-legion/2.jpg",
           "img/nova-legion/3.jpg",
           "img/nova-legion/4.jpg",
-          "img/nova-legion/5.jpg"
+          "img/nova-legion/5.jpg",
+          "img/nova-legion/6.jpg",
+          "img/nova-legion/7.jpg"
         ],
         "orient": "portrait"
       }
