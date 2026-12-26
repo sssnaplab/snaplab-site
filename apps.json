@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-27",
   "group": "https://groups.google.com/g/snaplab-testers",
   "apps": [
     {
@@ -1112,6 +1112,74 @@
         ],
         "orient": "landscape"
       }
+    },
+    {
+      "id": "arrow-volley",
+      "cat": "games",
+      "package": "com.sssnaplab.arrowvolley",
+      "icon": "img/arrowvolley.png",
+      "status": "review",
+      "version": "1.0.0",
+      "internet": true,
+      "new": true,
+      "name": {
+        "ko": "애로우 볼리: 화살 연쇄 퍼즐",
+        "en": "Arrow Volley: Chain Puzzle"
+      },
+      "short": {
+        "ko": "애로우 볼리",
+        "en": "Arrow Volley"
+      },
+      "pitch": {
+        "ko": "막힌 화살을 장전해 두고 한 발에 줄줄이 내보내는 화살 퍼즐",
+        "en": "Load the blocked arrows, then clear the board in one chained shot"
+      },
+      "features": {
+        "ko": [
+          "막힌 화살을 누르면 장전, 뚫린 화살을 쏘면 연쇄 발사",
+          "정해진 발사 횟수 안에 비우면 별 3개",
+          "21판부터 연쇄 속에서만 움직이는 숫자 화살",
+          "끝없는 판, 매일 새 도전, 테마 여섯 가지"
+        ],
+        "en": [
+          "Tap blocked arrows to load them, fire an open one to chain them out",
+          "Clear the board within par for 3 stars",
+          "From level 21, numbered arrows that move only inside a chain",
+          "Endless levels, a new daily board and six themes"
+        ]
+      },
+      "spec": [
+        {
+          "k": {
+            "ko": "등급",
+            "en": "Rating"
+          },
+          "v": {
+            "ko": "13세 이상 대상, 전체이용가",
+            "en": "For ages 13 and up, rated for everyone"
+          }
+        },
+        {
+          "k": {
+            "ko": "언어",
+            "en": "Languages"
+          },
+          "v": {
+            "ko": "한국어, 영어",
+            "en": "Korean, English"
+          }
+        },
+        {
+          "k": {
+            "ko": "광고",
+            "en": "Ads"
+          },
+          "v": {
+            "ko": "전면 광고, 보상형 광고(선택)",
+            "en": "Interstitials and optional rewarded ads"
+          }
+        }
+      ]
     }
   ]
 }
