@@ -85,6 +85,87 @@
       }
     },
     {
+      "id": "hanjaroot",
+      "cat": "tools",
+      "package": "com.sssnaplab.hanjaroot",
+      "icon": "img/hanjaroot.png",
+      "status": "review",
+      "version": "1.0.0",
+      "internet": true,
+      "new": true,
+      "name": {
+        "ko": "한자뿌리: 어원으로 익히는 한자어",
+        "en": "HanjaRoot: Korean Words by Hanja Roots"
+      },
+      "short": {
+        "ko": "한자뿌리",
+        "en": "HanjaRoot"
+      },
+      "pitch": {
+        "ko": "한자를 쪼개 이해하면 어휘가 줄줄이",
+        "en": "Split a character, and a family of Korean words opens up"
+      },
+      "features": {
+        "ko": [
+          "뜻과 소리를 색으로 구분해 한자를 구성 요소로 쪼개 보기",
+          "자형 해설(정설·다수설·연상위주 표시)과 기억 팁을 따로",
+          "한자 250자, 어휘 1,011개: 일상 100자는 무료, 뉴스·직장·시험 팩은 광고를 보고 열기",
+          "부수 30개로 묶어 보기, 빈칸 퀴즈, 간격 반복(SM-2)",
+          "하루 1~3번 '오늘의 한자 뿌리' 알림"
+        ],
+        "en": [
+          "See each character split into colour-coded meaning and sound parts",
+          "Etymology notes with a confidence label, kept apart from memory tips",
+          "250 characters and 1,011 words: 100 everyday characters free, news, work and exam packs open by watching ads",
+          "Browse by 30 radicals, fill-in quizzes and spaced repetition (SM-2)",
+          "A daily root reminder, one to three times a day"
+        ]
+      },
+      "spec": [
+        {
+          "k": {
+            "ko": "언어",
+            "en": "Languages"
+          },
+          "v": {
+            "ko": "한국어",
+            "en": "Korean"
+          }
+        },
+        {
+          "k": {
+            "ko": "인터넷",
+            "en": "Internet"
+          },
+          "v": {
+            "ko": "광고에만 사용, 학습은 오프라인",
+            "en": "Only for ads; study works offline"
+          }
+        },
+        {
+          "k": {
+            "ko": "광고",
+            "en": "Ads"
+          },
+          "v": {
+            "ko": "배너, 보상형 광고(선택). 학습 화면에는 없음",
+            "en": "Banners and optional rewarded ads, none on the study screen"
+          }
+        }
+      ],
+      "page": {
+        "shots": [
+          "img/hanjaroot/1.jpg",
+          "img/hanjaroot/2.jpg",
+          "img/hanjaroot/3.jpg",
+          "img/hanjaroot/4.jpg",
+          "img/hanjaroot/5.jpg",
+          "img/hanjaroot/6.jpg"
+        ],
+        "orient": "portrait"
+      }
+    },
+    {
       "id": "snapblur",
       "cat": "tools",
       "package": "com.sssnaplab.snapblur",
