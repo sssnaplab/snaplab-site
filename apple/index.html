@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SnapLab</title>
+<meta name="description" content="SnapLab이 만드는 안드로이드 앱. 어린이 교육 앱, 생활 도구, 게임.">
+<!-- 실험 페이지: 정식 사이트와 검색 결과가 겹치지 않게 한다 -->
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://sssnaplab.github.io/snaplab-site/">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="../img/snapqr.png">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="shush" viewBox="0 0 108 108">
+    <rect width="108" height="108" fill="#6D3FD6"/>
+    <path d="M30,60 Q42,50 54,60 Q66,70 78,60" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+    <path d="M49,30a5,5 0 0,1 10,0v34h-10z" fill="#fff"/>
+    <path d="M28,42a26,26 0 0,0 0,36M80,42a26,26 0 0,1 0,36" fill="none" stroke="rgba(255,255,255,.4)" stroke-width="4" stroke-linecap="round"/>
+  </symbol>
+</svg>
+
+<p class="kakao"><span lang="ko">카카오톡 안에서는 테스터 가입이 안 돼요. <a href="#" class="open-ext">Chrome으로 열기</a></span><span lang="en">Joining doesn't work inside KakaoTalk. <a href="#" class="open-ext">Open in Chrome</a></span></p>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="mark" href="#top"><i></i>SnapLab</a>
+    <a class="link" href="#apps"><span lang="ko">앱</span><span lang="en">Apps</span></a>
+    <a class="link" href="#join"><span lang="ko">테스터 참여</span><span lang="en">Become a Tester</span></a>
+    <a class="link" href="#not-found"><span lang="ko">도움말</span><span lang="en">Help</span></a>
+    <button class="lang" type="button" id="lang"><span lang="ko" aria-label="Switch to English">English</span><span lang="en" aria-label="한국어로 보기">한국어</span></button>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="wrap">
+      <h1><span lang="ko">손에 딱 맞는<br>작은 도구.</span><span lang="en">Small tools that<br>just work.</span></h1>
+      <p class="lead"><span lang="ko">SnapLab은 매일 쓰는 안드로이드 앱을 만드는 1인&nbsp;개발실입니다. 앱 하나가 할 일 하나를 빠르고 확실하게 해냅니다.</span><span lang="en">SnapLab is a one-person studio making everyday Android apps. Each does one job, quickly and reliably.</span></p>
+      <div class="cta">
+        <a class="btn" href="#apps"><span lang="ko">앱 둘러보기</span><span lang="en">Browse Apps</span></a>
+        <a class="more" href="#join"><span lang="ko">테스터로 참여하기</span><span lang="en">Become a tester</span></a>
+      </div>
+      <div class="home" id="home"></div>
+    </div>
+  </div>
+
+  <section class="alt" id="apps" aria-labelledby="apps-h">
+    <div class="wrap">
+      <div class="bar">
+        <h2 id="apps-h"><span lang="ko">앱 라인업.</span><span lang="en">The lineup.</span></h2>
+        <div class="seg" id="seg" role="tablist"></div>
+      </div>
+      <div id="panel" role="tabpanel" aria-live="polite">
+        <p class="sub" id="note"></p>
+        <div class="features" id="features"></div>
+        <div class="list" id="list"></div>
+      </div>
+      <noscript><p class="sub">JavaScript가 필요해요. / Please enable JavaScript.</p></noscript>
+    </div>
+  </section>
+
+  <section aria-labelledby="facts-h">
+    <div class="wrap">
+      <h2 id="facts-h"><span lang="ko">필요한 것만 묻습니다.</span><span lang="en">We ask only for what an app needs.</span></h2>
+      <div class="facts">
+        <div><h3><span lang="ko">인터넷 권한이 없는 앱 <span class="nn">–</span>개</span><span lang="en"><span class="nn">–</span> apps with no internet permission</span></h3>
+          <p><span lang="ko">전체 <span class="total">–</span>개 가운데 <span class="nn">–</span>개는 인터넷에 연결할 권한 자체가 없습니다.</span><span lang="en">Out of <span class="total">–</span> apps, <span class="nn">–</span> can't connect to the internet at all.</span></p></div>
+        <div><h3><span lang="ko">어린이 앱에는 광고가 없습니다</span><span lang="en">No ads in kids' apps</span></h3>
+          <p><span lang="ko">어린이·교육 앱은 광고와 결제 없이 만듭니다. 광고가 있는 앱에는 목록에 따로 표시해 두었습니다.</span><span lang="en">Kids and learning apps have no ads or purchases. Apps that do carry ads are marked in the list.</span></p></div>
+        <div><h3><span lang="ko">기기 안에서 처리합니다</span><span lang="en">Handled on your device</span></h3>
+          <p><span lang="ko">녹음, 키보드 입력, 스캔한 내용은 폰 밖으로 나가지 않습니다.</span><span lang="en">Recordings, typing and scans stay on your phone.</span></p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="join" aria-labelledby="join-h">
+    <span id="start"></span>
+    <div class="wrap">
+      <h2 id="join-h"><span lang="ko">먼저 써 보는 사람이 되어 주세요.</span><span lang="en">Be the first to try them.</span></h2>
+      <p class="sub"><span lang="ko">정식 출시 전에는 테스터 12명이 14일 동안 앱을 설치해 두어야 합니다. 안드로이드 폰만 있으면 참여할 수 있어요.</span><span lang="en">Before a public release, 12 testers need to keep the app installed for 14 days. All you need is an Android phone.</span></p>
+      <div class="join">
+        <ol class="steps">
+          <li><span class="n">1</span><div><h3><span lang="ko">테스터 그룹에 가입</span><span lang="en">Join the tester group</span></h3>
+            <p><span lang="ko">폰의 Play 스토어와 같은 Google 계정으로, Chrome에서 가입해 주세요. 한 번이면 모든 테스트에 쓰입니다.</span><span lang="en">Use Chrome and the same Google account as your phone's Play Store. Once covers every test.</span></p>
+            <a class="btn" href="https://groups.google.com/g/snaplab-testers"><span lang="ko">그룹 가입하기</span><span lang="en">Join the Group</span></a></div></li>
+          <li><span class="n">2</span><div><h3><span lang="ko">앱마다 “테스터 되기”</span><span lang="en">Tap “Become a tester” for each app</span></h3>
+            <p><span lang="ko">앱 링크를 같은 계정으로 열고 “테스터 되기”를 누릅니다.</span><span lang="en">Open the app's link with the same account and tap “Become a tester”.</span></p></div></li>
+          <li><span class="n">3</span><div><h3><span lang="ko">1~2시간 뒤에 설치</span><span lang="en">Install 1–2 hours later</span></h3>
+            <p><span lang="ko">바로 열면 “항목을 찾을 수 없음”이 나올 수 있어요. 설치한 뒤에는 14일 동안 지우지 말아 주세요.</span><span lang="en">Too soon and Play may say “Item not found”. Once installed, please keep it for 14 days.</span></p></div></li>
+        </ol>
+        <div>
+          <p class="gtitle"><span lang="ko">앱별 테스트 링크</span><span lang="en">Test links</span></p>
+          <div class="group" id="links"></div>
+        </div>
+      </div>
+      <div class="help" id="not-found">
+        <p class="gtitle"><span lang="ko">“항목을 찾을 수 없습니다”가 나올 때</span><span lang="en">When Play says “Item not found”</span></p>
+        <div class="group">
+          <details open><summary><span lang="ko">방금 가입했다면 1~2시간 기다리기</span><span lang="en">Just joined? Wait 1–2 hours</span></summary>
+            <p><span lang="ko">가장 흔한 원인입니다. Play 스토어 앱을 완전히 닫았다가 다시 열어 보세요.</span><span lang="en">This is the most common cause. Fully close the Play Store and open it again.</span></p></details>
+          <details><summary><span lang="ko">Play 스토어 계정 확인하기</span><span lang="en">Check the Play Store account</span></summary>
+            <p><span lang="ko">Play 스토어 오른쪽 위 프로필 사진을 눌러, 그룹에 가입한 Gmail로 바꿔 주세요. 폰에 계정이 여러 개면 대부분 이 문제입니다.</span><span lang="en">Tap your profile photo in the Play Store and switch to the Gmail that joined the group.</span></p></details>
+          <details><summary><span lang="ko">Chrome에서 설치하기</span><span lang="en">Install from Chrome</span></summary>
+            <p><span lang="ko">Chrome에서 같은 계정으로 테스트 링크를 열고 “Google Play에서 다운로드”, “설치”를 차례로 누르면 폰에 설치됩니다.</span><span lang="en">Open the test link in Chrome with the same account, tap “Download it on Google Play”, then “Install”.</span></p></details>
+          <details><summary><span lang="ko">그래도 안 되면 메일 보내기</span><span lang="en">Still stuck? Email us</span></summary>
+            <p><span lang="ko"><a href="mailto:snaplabpresent@gmail.com">snaplabpresent@gmail.com</a>으로 Gmail 주소와 앱 이름을 보내 주세요.</span><span lang="en">Send your Gmail address and the app name to <a href="mailto:snaplabpresent@gmail.com">snaplabpresent@gmail.com</a>.</span></p></details>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 SnapLab</span>
+    <a href="mailto:snaplabpresent@gmail.com">snaplabpresent@gmail.com</a>
+    <a href="../"><span lang="ko">실험 중인 디자인입니다. 기존 사이트 보기</span><span lang="en">This is a design experiment. See the current site</span></a>
+  </div>
+</footer>
+
+<dialog id="sheet" aria-labelledby="sheet-h"><button class="close" type="button" aria-label="닫기 / Close"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M1 1l10 10M11 1L1 11"/></svg></button><div class="sheet" id="sheet-body" tabindex="-1" autofocus></div></dialog>
+
+<script src="app.js"></script>
+</body>
+</html>
