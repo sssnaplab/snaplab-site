@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-30",
   "group": "https://groups.google.com/g/snaplab-testers",
   "apps": [
     {
@@ -82,7 +82,8 @@
           "img/sayloop/6.jpg"
         ],
         "orient": "portrait"
-      }
+      },
+      "privacy": "sayloop/privacy.html"
     },
     {
       "id": "hanjaroot",
@@ -163,7 +164,8 @@
           "img/hanjaroot/6.jpg"
         ],
         "orient": "portrait"
-      }
+      },
+      "privacy": "hanjaroot/privacy.html"
     },
     {
       "id": "snapblur",
@@ -211,7 +213,8 @@
           }
         }
       ],
-      "new": true
+      "new": true,
+      "privacy": "https://sssnaplab.github.io/snapblur-legal/privacy.html"
     },
     {
       "id": "snapstitch",
@@ -259,7 +262,8 @@
             "en": "No permission"
           }
         }
-      ]
+      ],
+      "privacy": "https://sssnaplab.github.io/snapstitch-legal/privacy.html"
     },
     {
       "id": "snap-keyboard",
@@ -319,7 +323,8 @@
           }
         }
       ],
-      "video": "UP5Haek5fV8"
+      "video": "UP5Haek5fV8",
+      "privacy": "https://sssnaplab.github.io/snap-keyboard-legal/privacy.html"
     },
     {
       "id": "voice-clock",
@@ -389,7 +394,8 @@
           }
         }
       ],
-      "video": "NymlBKK9HX8"
+      "video": "NymlBKK9HX8",
+      "privacy": "https://sssnaplab.github.io/voice-clock-legal/privacy.html"
     },
     {
       "id": "snapqr",
@@ -459,7 +465,8 @@
           }
         }
       ],
-      "video": "7Bv_lSboQmo"
+      "video": "7Bv_lSboQmo",
+      "privacy": "https://sssnaplab.github.io/snapqr-legal/privacy.html"
     },
     {
       "id": "shush-meter",
@@ -527,7 +534,8 @@
           }
         }
       ],
-      "video": "kuttPXML8k4"
+      "video": "kuttPXML8k4",
+      "privacy": "https://sssnaplab.github.io/shush-meter-legal/privacy.html"
     },
     {
       "id": "cosmic-zoom",
@@ -595,7 +603,16 @@
           }
         }
       ],
-      "video": "rwQRhpqlCWg"
+      "video": "rwQRhpqlCWg",
+      "privacy": "https://sssnaplab.github.io/cosmic-zoom-legal/privacy.html",
+      "shots": {
+        "files": [
+          "img/cosmic-zoom/1.jpg",
+          "img/cosmic-zoom/2.jpg",
+          "img/cosmic-zoom/3.jpg"
+        ],
+        "orient": "portrait"
+      }
     },
     {
       "id": "blackhole-odyssey",
@@ -663,7 +680,8 @@
           }
         }
       ],
-      "video": "pbKLScVrH9o"
+      "video": "pbKLScVrH9o",
+      "privacy": "https://sssnaplab.github.io/blackhole-odyssey-legal/privacy.html"
     },
     {
       "id": "number-quest",
@@ -731,7 +749,8 @@
           }
         }
       ],
-      "video": "lQz89EBxBmQ"
+      "video": "lQz89EBxBmQ",
+      "privacy": "https://sssnaplab.github.io/number-quest-legal/privacy.html"
     },
     {
       "id": "times-jump",
@@ -809,7 +828,16 @@
           }
         }
       ],
-      "video": "CPQBm86ne50"
+      "video": "CPQBm86ne50",
+      "privacy": "https://sssnaplab.github.io/times-jump-legal/privacy.html",
+      "shots": {
+        "files": [
+          "img/times-jump/1.jpg",
+          "img/times-jump/2.jpg",
+          "img/times-jump/3.jpg"
+        ],
+        "orient": "landscape"
+      }
     },
     {
       "id": "pico-antarctic",
@@ -887,7 +915,8 @@
           }
         }
       ],
-      "video": "1S5o-NRRP1s"
+      "video": "1S5o-NRRP1s",
+      "privacy": "https://sssnaplab.github.io/pico-antarctic-legal/privacy.html"
     },
     {
       "id": "pico-beans",
@@ -955,7 +984,8 @@
           }
         }
       ],
-      "video": "n05jMKi9vmw"
+      "video": "n05jMKi9vmw",
+      "privacy": "https://sssnaplab.github.io/pico-beans-legal/privacy.html"
     },
     {
       "id": "pico-survivor",
@@ -1025,7 +1055,8 @@
           }
         }
       ],
-      "video": "HrknB5BI1ew"
+      "video": "HrknB5BI1ew",
+      "privacy": "https://sssnaplab.github.io/pico-survivor-legal/privacy.html"
     },
     {
       "id": "snaploupe",
@@ -1073,7 +1104,8 @@
             "en": "Camera"
           }
         }
-      ]
+      ],
+      "privacy": "https://sssnaplab.github.io/snaploupe-legal/privacy.html"
     },
     {
       "id": "snapreceipt",
@@ -1131,7 +1163,8 @@
             "en": "Camera"
           }
         }
-      ]
+      ],
+      "privacy": "https://sssnaplab.github.io/snapreceipt-legal/privacy.html"
     },
     {
       "id": "nova-legion",
@@ -1203,7 +1236,8 @@
           "img/nova-legion/7.jpg"
         ],
         "orient": "portrait"
-      }
+      },
+      "privacy": "https://sssnaplab.github.io/nova-legion-legal/privacy.html"
     },
     {
       "id": "polygon-punch",
@@ -1276,7 +1310,8 @@
           "img/polygon-punch/8.jpg"
         ],
         "orient": "landscape"
-      }
+      },
+      "privacy": "https://sssnaplab.github.io/polygon-punch-legal/privacy.html"
     },
     {
       "id": "arrow-volley",
@@ -1344,7 +1379,8 @@
             "en": "Interstitials and optional rewarded ads"
           }
         }
-      ]
+      ],
+      "privacy": "arrow-volley/privacy.html"
     }
   ]
 }

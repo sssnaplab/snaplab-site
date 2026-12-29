@@ -1,13 +1,7 @@
-/* 앱 데이터는 정식 사이트와 같은 ../apps.json 하나만 쓴다. */
+/* 홈 화면. 앱 데이터는 apps.json 하나만 쓴다. 경로는 index.html 기준. */
 (function () {
   var root = document.documentElement, $ = function (id) { return document.getElementById(id); };
   var GROUP = 'https://groups.google.com/g/snaplab-testers';
-
-  /* 언어 (정식 사이트와 같은 저장 키) */
-  function setLang(l) { root.setAttribute('data-lang', l); root.lang = l; try { localStorage.setItem('snaplab-lang', l); } catch (e) {} }
-  var saved = null; try { saved = localStorage.getItem('snaplab-lang'); } catch (e) {}
-  setLang(saved || ((navigator.language || 'ko').toLowerCase().indexOf('ko') === 0 ? 'ko' : 'en'));
-  $('lang').addEventListener('click', function () { setLang(root.lang === 'en' ? 'ko' : 'en'); });
 
   /* 카카오톡 안에서 열면 Chrome 으로 보낸다 */
   if (/KAKAOTALK/i.test(navigator.userAgent || '')) {
@@ -31,17 +25,12 @@
     { id: 'tools', ko: '생활 도구', en: 'Tools', note: { ko: '매일 꺼내 쓰는 도구. 회원가입이 없습니다.', en: 'Tools for every day. No sign-ups.' } },
     { id: 'games', ko: '게임', en: 'Games', note: { ko: '12세 이상용 게임에는 판타지 폭력이 있습니다. 광고가 포함되어 있습니다.', en: 'Games marked 12+ contain fantasy violence. These games include ads.' } }
   ];
-  /* apps.json 에 page.shots 가 없는 앱 중 이 페이지에서만 크게 보여 줄 앱 */
-  var EXTRA = {
-    'cosmic-zoom': { shots: ['apple/img/cosmic-zoom-1.jpg', 'apple/img/cosmic-zoom-2.jpg', 'apple/img/cosmic-zoom-3.jpg'], orient: 'portrait' },
-    'times-jump':  { shots: ['apple/img/times-jump-1.jpg', 'apple/img/times-jump-2.jpg', 'apple/img/times-jump-3.jpg'], orient: 'landscape' }
-  };
-
   function esc(t) { return String(t).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   function bi(o) { return o.ko === o.en ? esc(o.ko) : '<span lang="ko">' + esc(o.ko) + '</span><span lang="en">' + esc(o.en) + '</span>'; }
   function lb(ko, en) { return bi({ ko: ko, en: en }); }
-  function icon(a) { return '<div class="icon">' + (a.icon.indexOf('svg:') === 0 ? '<svg aria-hidden="true"><use href="#' + esc(a.icon.slice(4)) + '"/></svg>' : '<img src="../' + esc(a.icon) + '" alt="">') + '</div>'; }
-  function media(a) { return a.page || EXTRA[a.id]; }
+  function icon(a) { return '<div class="icon">' + (a.icon.indexOf('svg:') === 0 ? '<svg aria-hidden="true"><use href="#' + esc(a.icon.slice(4)) + '"/></svg>' : '<img src="' + esc(a.icon) + '" alt="">') + '</div>'; }
+  /* page: 소개 페이지까지 있는 앱, shots: 스크린샷만 있는 앱 */
+  function media(a) { return a.page || (a.shots && { shots: a.shots.files, orient: a.shots.orient }); }
   function hasAds(a) { return (a.spec || []).some(function (r) { return r.k.en === 'Ads'; }); }
   function st(a) { return STATUS[a.status] || STATUS.dev; }
   function testUrl(a) { return 'https://play.google.com/apps/testing/' + a.package; }
@@ -64,7 +53,7 @@
   function tile(a) {
     var m = media(a), land = m.orient === 'landscape';
     return '<article class="tile"><div class="head">' + row(a) + '</div><button class="shots' + (land ? ' land' : '') + '" type="button" tabindex="-1" aria-hidden="true" data-id="' + esc(a.id) + '">' +
-      m.shots.slice(0, land ? 1 : 3).map(function (s) { return '<img src="../' + esc(s) + '" alt="" loading="lazy">'; }).join('') + '</button></article>';
+      m.shots.slice(0, land ? 1 : 3).map(function (s) { return '<img src="' + esc(s) + '" alt="" loading="lazy">'; }).join('') + '</button></article>';
   }
 
   function sheet(a) {
@@ -75,11 +64,13 @@
     if (a.status === 'full') note = lb('테스터 모집이 끝났습니다. 정식 출시 때 만나요.', 'Tester spots are full. See you at the public release.');
     var specs = [{ k: { ko: '상태', en: 'Status' }, h: '<span class="' + s.c + '">' + bi(s) + '</span>' }, { k: { ko: '버전', en: 'Version' }, h: esc(a.version) }]
       .concat((a.spec || []).map(function (r) { return { k: r.k, h: bi(r.v) }; }));
+    if (a.privacy) specs.push({ k: { ko: '개인정보', en: 'Privacy' }, h: '<a href="' + esc(a.privacy) + '">' + lb('처리방침 보기', 'View policy') + '</a>' });
     return '<div class="top">' + icon(a) + '<div><h2 id="sheet-h">' + bi(a.name) + (a.age ? '<span class="age">' + esc(a.age) + '</span>' : '') + '</h2><p class="pitch">' + bi(a.pitch) + '</p></div></div>' +
-      (act || a.video ? '<div class="act">' : '<div>') + (act ? '<a class="btn" href="' + esc(act.href) + '">' + lb(act.l[0], act.l[1]) + '</a>' : '') +
-      (a.video ? '<a class="more" href="https://youtube.com/shorts/' + esc(a.video) + '" target="_blank" rel="noopener">' + lb('영상 보기', 'Watch the video') + '</a>' : '') + '</div>' +
+      (act || a.video || a.page ? '<div class="act">' : '<div>') + (act ? '<a class="btn" href="' + esc(act.href) + '">' + lb(act.l[0], act.l[1]) + '</a>' : '') +
+      (a.video ? '<a class="more" href="https://youtube.com/shorts/' + esc(a.video) + '" target="_blank" rel="noopener">' + lb('영상 보기', 'Watch the video') + '</a>' : '') +
+      (a.page ? '<a class="more" href="' + esc(a.id) + '/">' + lb('소개 페이지', 'App page') + '</a>' : '') + '</div>' +
       (note ? '<p class="note">' + note + '</p>' : '') +
-      (m ? '<div class="strip' + (m.orient === 'landscape' ? ' land' : '') + '" tabindex="0" role="group" aria-label="Screenshots">' + m.shots.map(function (x, i) { return '<img src="../' + esc(x) + '" alt="' + esc(a.short.en) + ' ' + (i + 1) + '" loading="lazy">'; }).join('') + '</div>' : '') +
+      (m ? '<div class="strip' + (m.orient === 'landscape' ? ' land' : '') + '" tabindex="0" role="group" aria-label="Screenshots">' + m.shots.map(function (x, i) { return '<img src="' + esc(x) + '" alt="' + esc(a.short.en) + ' ' + (i + 1) + '" loading="lazy">'; }).join('') + '</div>' : '') +
       '<h3>' + lb('특징', 'Features') + '</h3>' + ['ko', 'en'].map(function (l) { return '<ul lang="' + l + '">' + a.features[l].map(function (f) { return '<li>' + esc(f) + '</li>'; }).join('') + '</ul>'; }).join('') +
       '<h3>' + lb('정보', 'Information') + '</h3><dl>' + specs.map(function (r) { return '<div><dt>' + bi(r.k) + '</dt><dd>' + r.h + '</dd></div>'; }).join('') + '</dl>';
   }
@@ -133,7 +124,7 @@
     if (linked) { show(linked.cat); open(h); } else if (h && $(h)) $(h).scrollIntoView();
   }
 
-  fetch('../apps.json', { cache: 'no-cache' }).then(function (r) { return r.json(); }).then(render).catch(function () {
+  fetch('apps.json', { cache: 'no-cache' }).then(function (r) { return r.json(); }).then(render).catch(function () {
     $('note').textContent = '앱 목록을 불러오지 못했어요. 새로고침해 주세요. / Could not load the apps. Please refresh.';
     $('list').hidden = true;
   });

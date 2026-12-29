@@ -1,168 +1,23 @@
 <!doctype html>
 <html lang="ko">
+<head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta property="og:title" content="SnapLab">
-<meta property="og:description" content="광고·회원가입 없는 작은 안드로이드 도구들: Snap Keyboard, 음성 시계, SnapQR, 쉿! 소음 지킴이, 코스믹 줌, 블랙홀 오디세이, 숫자 탐험대, 구구단 점프">
-<meta property="og:image" content="https://sssnaplab.github.io/snaplab-site/img/snapqr.png">
-<link rel="icon" href="img/snapqr.png">
-<style>body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
 <title>SnapLab</title>
-<meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="SnapLab 앱 라인업: Snap Keyboard, 음성 시계, SnapQR, 쉿! 소음 지킴이, 코스믹 줌, 블랙홀 오디세이, 숫자 탐험대, 구구단 점프">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gothic+A1:wght@400;600;800;900&family=IBM+Plex+Mono:wght@400;500&display=swap">
-<style>
-/* Layout: a lab bench catalogue. Wide hero line, then one row per app read left (identity) to right (spec sheet), ending in the tester call. */
-:root {
-  --bg: #f2f4f8;
-  --panel: #ffffff;
-  --ink: #10141d;
-  --muted: #5a6273;
-  --line: #d9dee8;
-  --blue: #2a5bf0;
-  --snap: #f2c200;
-  --ok: #138a4f;
-  --wait: #b06a00;
-  --dev: #6d3fd6;
-  --font-display: "Gothic A1", "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif;
-  --font-body: "Gothic A1", "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif;
-  --font-mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
-}
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) {
-    --bg: #0c0f15; --panel: #141923; --ink: #e9edf5; --muted: #98a1b3; --line: #262d3b;
-    --blue: #6f93ff; --snap: #f2c200; --ok: #4cc98a; --wait: #f0a83a; --dev: #a989ff;
-    color-scheme: dark;
-  }
-}
-:root[data-theme="dark"] {
-  --bg: #0c0f15; --panel: #141923; --ink: #e9edf5; --muted: #98a1b3; --line: #262d3b;
-  --blue: #6f93ff; --snap: #f2c200; --ok: #4cc98a; --wait: #f0a83a; --dev: #a989ff;
-  color-scheme: dark;
-}
-
-body { background: var(--bg); color: var(--ink); font-family: var(--font-body); font-size: 16px; line-height: 1.65; }
-.wrap { max-width: 1080px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
-a { color: var(--blue); text-underline-offset: 3px; }
-a:focus-visible, button:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; border-radius: 4px; }
-
-/* language switch: only the chosen language shows */
-html:not([data-lang="en"]) [lang="en"] { display: none !important; }
-html[data-lang="en"] [lang="ko"] { display: none !important; }
-
-header.top { padding-block: 20px; }
-.top .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
-.mark { display: flex; align-items: center; gap: 10px; font-family: var(--font-display); font-weight: 900; font-size: 20px; letter-spacing: -0.02em; }
-.mark i { width: 14px; height: 14px; background: var(--snap); border-radius: 3px; box-shadow: 6px 6px 0 var(--blue); }
-.lang { display: flex; border: 1px solid var(--line); border-radius: 999px; padding: 3px; background: var(--panel); }
-.lang button { font: 500 13px var(--font-mono); border: 0; background: transparent; color: var(--muted); padding: 5px 12px; border-radius: 999px; cursor: pointer; }
-.lang button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
-
-.hero { padding-block: 40px 56px; }
-.hero h1 { font-family: var(--font-display); font-weight: 900; font-size: clamp(36px, 7vw, 76px); line-height: 1.08; letter-spacing: -0.035em; margin: 0; text-wrap: balance; max-width: 15ch; }
-.hero h1 em { font-style: normal; background: linear-gradient(transparent 62%, var(--snap) 62%, var(--snap) 92%, transparent 92%); color: var(--ink); }
-.hero p { color: var(--muted); font-size: 18px; max-width: 58ch; margin: 20px 0 0; }
-.shelf { display: flex; gap: 14px; margin-top: 36px; flex-wrap: wrap; }
-.shelf a { display: block; width: 64px; height: 64px; border-radius: 16px; overflow: hidden; transition: transform .2s ease; }
-.shelf a:hover { transform: translateY(-4px) rotate(-3deg); }
-.shelf img, .shelf svg { width: 100%; height: 100%; display: block; }
-
-.facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
-.facts div { padding: 22px 20px 22px 0; }
-.facts div + div { padding-left: 20px; border-left: 1px solid var(--line); }
-.facts b { display: block; font-family: var(--font-display); font-weight: 800; font-size: 28px; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; }
-.facts span { color: var(--muted); font-size: 14px; }
-
-.quick { padding-block: 24px 0; word-break: keep-all; }
-.quick-box { border: 2px solid var(--ink); border-radius: 16px; padding: 22px 24px; background: var(--panel); }
-.quick h2 { font-size: clamp(22px, 3.4vw, 28px); margin: 0 0 4px; }
-.quick .sub { margin: 0 0 18px; color: var(--muted); }
-.quick ol { margin: 0; padding: 0; list-style: none; display: grid; gap: 14px; }
-.quick li { display: grid; grid-template-columns: 34px minmax(0, 1fr); gap: 12px; align-items: start; }
-.quick li > span { width: 30px; height: 30px; border-radius: 50%; background: var(--ink); color: var(--bg); display: grid; place-items: center; font: 600 14px var(--font-mono); }
-.quick li b { display: block; font-size: 17px; }
-.quick li p { margin: 2px 0 0; color: var(--muted); font-size: 15px; }
-.quick .btn { display: inline-block; margin-top: 8px; padding: 9px 16px; border-radius: 999px; background: var(--ink); color: var(--bg); font-weight: 700; text-decoration: none; }
-.quick .kakao { display: none; margin-bottom: 16px; padding: 12px 14px; border-radius: 10px; background: var(--snap); color: #111; font-weight: 600; }
-.quick .kakao a { color: #111; }
-html.in-kakao .quick .kakao { display: block; }
-section.apps { padding-block: 64px 24px; }
-.eyebrow { font: 500 12px var(--font-mono); letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); margin: 0 0 8px; }
-h2 { font-family: var(--font-display); font-weight: 800; font-size: clamp(26px, 4vw, 36px); letter-spacing: -0.02em; margin: 0 0 28px; text-wrap: balance; }
-
-.app { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 32px; padding-block: 36px; border-top: 1px solid var(--line); }
-.app:last-child { border-bottom: 1px solid var(--line); }
-.id { display: flex; gap: 20px; align-items: flex-start; min-width: 0; }
-.id .icon { flex: none; width: 88px; height: 88px; border-radius: 22px; overflow: hidden; }
-.id .icon img, .id .icon svg { width: 100%; height: 100%; display: block; }
-.id h3 { font-family: var(--font-display); font-weight: 800; font-size: 26px; letter-spacing: -0.02em; margin: 2px 0 6px; line-height: 1.25; word-break: keep-all; }
-.id .pitch { margin: 0 0 14px; font-weight: 600; }
-.id ul { margin: 0; padding-left: 18px; color: var(--muted); }
-.id li + li { margin-top: 4px; }
-
-.spec { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 18px 20px; align-self: start; min-width: 0; }
-.spec dl { margin: 0; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 9px 16px; font-size: 14px; }
-.spec dt { font: 500 12px var(--font-mono); letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); padding-top: 2px; }
-.spec dd { margin: 0; overflow-wrap: anywhere; }
-.spec code { font: 13px var(--font-mono); }
-.pill { display: inline-flex; align-items: center; gap: 7px; font-weight: 600; }
-.pill::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: currentColor; }
-.pill.ok { color: var(--ok); } .pill.wait { color: var(--wait); } .pill.dev { color: var(--dev); }
-.spec .go { display: inline-block; margin-top: 14px; font-weight: 600; font-size: 14px; }
-
-.stage { margin-top: 10px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 4px; }
-.stage i { height: 5px; border-radius: 3px; background: var(--line); }
-.stage i.on { background: currentColor; }
-
-.tabs { display: flex; gap: 6px; flex-wrap: wrap; margin: 0 0 18px; border-bottom: 1px solid var(--line); }
-.tabs button { font: 700 16px var(--font-body); border: 0; border-bottom: 3px solid transparent; background: none; color: var(--muted); padding: 10px 14px 9px; cursor: pointer; margin-bottom: -1px; }
-.tabs button b { font: 500 12px var(--font-mono); margin-left: 6px; }
-.tabs button[aria-selected="true"] { color: var(--ink); border-bottom-color: var(--ink); }
-.tab-note { margin: -8px 0 16px; font-size: 13px; color: var(--muted); }
-.age { font: 700 12px var(--font-mono); color: #fff; background: #d33; border-radius: 4px; padding: 2px 6px; margin-left: 8px; vertical-align: 4px; }
-.filters { display: flex; gap: 8px; flex-wrap: wrap; margin: -8px 0 8px; }
-.filters button { font: 600 14px var(--font-body); border: 1px solid var(--line); background: var(--panel); color: var(--ink); padding: 7px 14px; border-radius: 999px; cursor: pointer; }
-.filters button b { font: 500 12px var(--font-mono); color: var(--muted); margin-left: 6px; }
-.filters button[aria-pressed="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
-.filters button[aria-pressed="true"] b { color: var(--bg); opacity: .7; }
-.video { display: inline-flex; align-items: center; gap: 12px; margin-top: 16px; padding: 6px 14px 6px 6px; border: 1px solid var(--line); border-radius: 12px; background: var(--panel); font-weight: 700; font-size: 14px; text-decoration: none; color: var(--ink); }
-.video img { width: 96px; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 8px; display: block; background: var(--line); }
-.video.page { padding: 10px 14px; margin-left: 8px; }
-.video:hover { border-color: var(--blue); color: var(--blue); }
-.spec .note { margin: 14px 0 0; font-size: 13px; color: var(--muted); }
-.app.new .id h3::after { content: "NEW"; font: 600 11px var(--font-mono); letter-spacing: .08em; color: #111; background: var(--snap); border-radius: 4px; padding: 2px 6px; margin-left: 8px; vertical-align: 4px; }
-section.join { padding-block: 64px 40px; }
-.join-box { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 40px; align-items: start; }
-.join ol { margin: 0; padding: 0; list-style: none; counter-reset: s; display: grid; gap: 18px; }
-.join ol li { counter-increment: s; display: grid; grid-template-columns: 40px minmax(0, 1fr); gap: 12px; }
-.join ol li::before { content: counter(s); font: 500 15px var(--font-mono); width: 32px; height: 32px; border-radius: 50%; border: 1.5px solid var(--ink); display: grid; place-items: center; }
-.join ol p { margin: 4px 0 0; color: var(--muted); font-size: 15px; }
-.join .links { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 18px 20px; display: grid; gap: 10px; font-size: 15px; }
-.join .links div { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
-.fix { margin-top: 26px; border: 2px solid var(--wait); border-radius: 14px; padding: 18px 20px; background: var(--panel); word-break: keep-all; }
-.fix h3 { margin: 0 0 10px; font-size: 18px; }
-.fix ol { counter-reset: none; gap: 10px; }
-.fix ol li { display: block; }
-.fix ol li::before { display: none; }
-.fix p { margin: 4px 0 0; color: var(--muted); font-size: 15px; }
-.join .links small { color: var(--muted); font-size: 13px; }
-
-footer { padding-block: 40px 56px; color: var(--muted); font-size: 14px; border-top: 1px solid var(--line); margin-top: 32px; }
-footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
-.mail { font-family: var(--font-mono); color: var(--ink); user-select: all; }
-
-@media (max-width: 760px) {
-  .app, .join-box { grid-template-columns: minmax(0, 1fr); gap: 20px; }
-  .facts { grid-template-columns: minmax(0, 1fr); }
-  .facts div, .facts div + div { padding: 16px 0; border-left: 0; }
-  .facts div + div { border-top: 1px solid var(--line); }
-  .id .icon { width: 64px; height: 64px; border-radius: 16px; }
-}
-@media (prefers-reduced-motion: reduce) { .shelf a { transition: none; } }
-</style>
-
+<meta name="description" content="SnapLab이 만드는 안드로이드 앱. 어린이 교육 앱, 생활 도구, 게임.">
+<link rel="canonical" href="https://sssnaplab.github.io/snaplab-site/">
+<meta property="og:title" content="SnapLab">
+<meta property="og:description" content="손에 딱 맞는 작은 도구. SnapLab이 만드는 안드로이드 앱을 만나 보세요.">
+<meta property="og:image" content="https://sssnaplab.github.io/snaplab-site/img/snapqr.png">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="img/snapqr.png">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="assets/tokens.css">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <symbol id="shush" viewBox="0 0 108 108">
     <rect width="108" height="108" fill="#6D3FD6"/>
@@ -172,112 +27,91 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
   </symbol>
 </svg>
 
-<header class="top">
+<p class="kakao"><span lang="ko">카카오톡 안에서는 테스터 가입이 안 돼요. <a href="#" class="open-ext">Chrome으로 열기</a></span><span lang="en">Joining doesn't work inside KakaoTalk. <a href="#" class="open-ext">Open in Chrome</a></span></p>
+
+<header class="nav">
   <div class="wrap">
-    <div class="mark"><i></i>SnapLab</div>
-    <div class="lang" role="group" aria-label="Language">
-      <button type="button" id="lang-ko" data-l="ko" aria-pressed="true">한국어</button>
-      <button type="button" id="lang-en" data-l="en" aria-pressed="false">EN</button>
-    </div>
+    <a class="mark" href="#top"><i></i>SnapLab</a>
+    <a class="link" href="#apps"><span lang="ko">앱</span><span lang="en">Apps</span></a>
+    <a class="link" href="#join"><span lang="ko">테스터 참여</span><span lang="en">Become a Tester</span></a>
+    <a class="link" href="#not-found"><span lang="ko">도움말</span><span lang="en">Help</span></a>
+    <button class="lang" type="button" id="lang"><span lang="ko" aria-label="Switch to English">English</span><span lang="en" aria-label="한국어로 보기">한국어</span></button>
   </div>
 </header>
 
-<main>
-  <section class="quick" id="start" aria-labelledby="quick-h">
+<main id="top">
+  <div class="hero">
     <div class="wrap">
-      <div class="quick-box">
-        <p class="kakao" lang="ko">카톡에선 가입이 안 돼요. <a href="#" class="open-ext">Chrome으로 열기 →</a></p>
-        <p class="kakao" lang="en">Doesn't work inside KakaoTalk. <a href="#" class="open-ext">Open in Chrome →</a></p>
-        <h2 id="quick-h"><span lang="ko">테스트 참여 2단계</span><span lang="en">Join the test in 2 steps</span></h2>
-        <p class="sub" lang="ko">안드로이드 폰의 Play 스토어 계정으로.</p>
-        <p class="sub" lang="en">With your Android phone's Play Store account.</p>
-        <ol>
-          <li><span>1</span><div>
-            <b lang="ko">그룹 가입 (먼저!)</b><b lang="en">Join the group first</b>
-            <a class="btn" href="https://groups.google.com/g/snaplab-testers"><span lang="ko">그룹 가입 →</span><span lang="en">Join group →</span></a></div></li>
-          <li><span>2</span><div>
-            <b lang="ko">앱마다 "테스터 되기" → 설치</b><b lang="en">"Become a tester" per app → install</b>
-            <p><a href="#join"><span lang="ko">앱별 링크 ↓</span><span lang="en">App links ↓</span></a></p></div></li>
-          <li><span>!</span><div>
-            <b lang="ko">⏰ 가입 후 1~2시간 뒤에 설치</b><b lang="en">⏰ Install 1–2 hours after joining</b>
-            <p lang="ko">바로 가면 "항목을 찾을 수 없음"이 떠요. 시간이 지나도 안 되면 <a href="#not-found">해결법 ↓</a></p>
-            <p lang="en">Going right away shows "Item not found". Still failing later? <a href="#not-found">Fixes ↓</a></p></div></li>
-        </ol>
+      <h1><span lang="ko">손에 딱 맞는<br>작은 도구.</span><span lang="en">Small tools that<br>just work.</span></h1>
+      <p class="lead"><span lang="ko">SnapLab은 매일 쓰는 안드로이드 앱을 만드는 1인&nbsp;개발실입니다. 앱 하나가 할 일 하나를 빠르고 확실하게 해냅니다.</span><span lang="en">SnapLab is a one-person studio making everyday Android apps. Each does one job, quickly and reliably.</span></p>
+      <div class="cta">
+        <a class="btn" href="#apps"><span lang="ko">앱 둘러보기</span><span lang="en">Browse Apps</span></a>
+        <a class="more" href="#join"><span lang="ko">테스터로 참여하기</span><span lang="en">Become a tester</span></a>
+      </div>
+      <div class="home" id="home"></div>
+    </div>
+  </div>
+
+  <section class="alt" id="apps" aria-labelledby="apps-h">
+    <div class="wrap">
+      <div class="bar">
+        <h2 id="apps-h"><span lang="ko">앱 라인업.</span><span lang="en">The lineup.</span></h2>
+        <div class="seg" id="seg" role="tablist"></div>
+      </div>
+      <div id="panel" role="tabpanel" aria-live="polite">
+        <p class="sub" id="note"></p>
+        <div class="features" id="features"></div>
+        <div class="list" id="list"></div>
+      </div>
+      <noscript><p class="sub">JavaScript가 필요해요. / Please enable JavaScript.</p></noscript>
+    </div>
+  </section>
+
+  <section aria-labelledby="facts-h">
+    <div class="wrap">
+      <h2 id="facts-h"><span lang="ko">필요한 것만 묻습니다.</span><span lang="en">We ask only for what an app needs.</span></h2>
+      <div class="facts">
+        <div><h3><span lang="ko">인터넷 권한이 없는 앱 <span class="nn">–</span>개</span><span lang="en"><span class="nn">–</span> apps with no internet permission</span></h3>
+          <p><span lang="ko">전체 <span class="total">–</span>개 가운데 <span class="nn">–</span>개는 인터넷에 연결할 권한 자체가 없습니다.</span><span lang="en">Out of <span class="total">–</span> apps, <span class="nn">–</span> can't connect to the internet at all.</span></p></div>
+        <div><h3><span lang="ko">어린이 앱에는 광고가 없습니다</span><span lang="en">No ads in kids' apps</span></h3>
+          <p><span lang="ko">어린이·교육 앱은 광고와 결제 없이 만듭니다. 광고가 있는 앱에는 목록에 따로 표시해 두었습니다.</span><span lang="en">Kids and learning apps have no ads or purchases. Apps that do carry ads are marked in the list.</span></p></div>
+        <div><h3><span lang="ko">기기 안에서 처리합니다</span><span lang="en">Handled on your device</span></h3>
+          <p><span lang="ko">녹음, 키보드 입력, 스캔한 내용은 폰 밖으로 나가지 않습니다.</span><span lang="en">Recordings, typing and scans stay on your phone.</span></p></div>
       </div>
     </div>
   </section>
 
-  <section class="hero">
+  <section class="alt" id="join" aria-labelledby="join-h">
+    <span id="start"></span>
     <div class="wrap">
-      <h1 lang="ko">손에 딱 맞는 <em>작은 도구</em>를 만듭니다</h1>
-      <h1 lang="en">Small tools that <em>just work</em></h1>
-      <p lang="ko">SnapLab은 매일 쓰는 안드로이드 앱을 만드는 1인 개발실입니다. 어린이 교육 앱과 생활 도구는 광고도, 회원가입도 없이 할 일 하나를 빠르고 확실하게 해냅니다.</p>
-      <p lang="en">SnapLab is a one-person studio making everyday Android apps. Our kids’ learning apps and tools have no ads and no sign-ups. Each does one job, quickly and reliably.</p>
-      <nav class="shelf" id="shelf" aria-label="Apps"></nav>
-    </div>
-  </section>
-
-  <div class="wrap">
-    <div class="facts">
-      <div><b>0</b><span lang="ko">어린이·도구 앱의 광고·회원가입·추적</span><span lang="en">ads, accounts or trackers in kids’ apps and tools</span></div>
-      <div><b id="no-net">–</b><span lang="ko">인터넷 권한 자체가 없는 앱</span><span lang="en">apps with no internet permission at all</span></div>
-      <div><b lang="ko">기기 안</b><b lang="en">On-device</b><span lang="ko">녹음·입력·스캔은 폰 밖으로 나가지 않음</span><span lang="en">recordings, typing and scans stay on your phone</span></div>
-    </div>
-  </div>
-
-  <section class="apps" aria-labelledby="apps-h">
-    <div class="wrap">
-      <p class="eyebrow">Lineup · <span id="updated">2026.11</span></p>
-      <h2 id="apps-h"><span lang="ko">앱 라인업</span><span lang="en">The lineup</span></h2>
-      <div class="tabs" id="tabs" role="tablist" aria-label="Category"></div>
-      <p class="tab-note" id="tab-note"></p>
-      <div class="filters" id="filters" role="group" aria-label="Filter"></div>
-      <div id="app-list"><noscript><p>JavaScript가 필요해요. / Please enable JavaScript.</p></noscript></div>
-      <p style="color: var(--muted); font-size: 13px; margin-top: 14px;">
-        <span lang="ko">진행 막대: 개발 → 테스트 검토 → 비공개 테스트 → 정식 출시</span>
-        <span lang="en">Progress bar: development → test review → closed testing → public release</span>
-      </p>
-    </div>
-  </section>
-
-  <section class="join" id="join" aria-labelledby="join-h">
-    <div class="wrap">
-      <p class="eyebrow">Testers wanted</p>
-      <h2 id="join-h"><span lang="ko">테스터가 되어 주세요</span><span lang="en">Become a tester</span></h2>
-      <div class="join-box">
-        <div>
-        <ol>
-          <li><div><b lang="ko">테스터 그룹 가입</b><b lang="en">Join the tester group</b>
-            <p lang="ko">Chrome에서, 폰의 Google 계정으로 <a href="https://groups.google.com/g/snaplab-testers">snaplab-testers</a> 그룹에 먼저 가입합니다. 한 번 가입하면 "참여 가능" 앱 모두에 쓰여요.</p>
-            <p lang="en">With the Google account on your phone, join <a href="https://groups.google.com/g/snaplab-testers">snaplab-testers</a> first. One group covers every app marked open.</p></div></li>
-          <li><div><b lang="ko">"테스터 되기" 누르기</b><b lang="en">Tap "Become a tester"</b>
-            <p lang="ko">앱별 링크를 같은 계정으로 열고 "테스터 되기"를 누릅니다. 앱마다 따로 눌러야 해요. 설치는 그룹 가입 1~2시간 뒤에 Google Play에서 하세요.</p>
-            <p lang="en">Open an app's link with the same account and install it from Google Play.</p></div></li>
-          <li><div><b lang="ko">14일 동안 지우지 않기</b><b lang="en">Keep it for 14 days</b>
-            <p lang="ko">Google Play 정책상 정식 출시 전에 테스터 12명이 14일 동안 설치해 둬야 합니다. 가끔 열어서 써 주시면 큰 도움이 돼요.</p>
-            <p lang="en">Google Play needs 12 testers to keep the app installed for 14 days before public release. Opening it now and then helps a lot.</p></div></li>
+      <h2 id="join-h"><span lang="ko">먼저 써 보는 사람이 되어 주세요.</span><span lang="en">Be the first to try them.</span></h2>
+      <p class="sub"><span lang="ko">정식 출시 전에는 테스터 12명이 14일 동안 앱을 설치해 두어야 합니다. 안드로이드 폰만 있으면 참여할 수 있어요.</span><span lang="en">Before a public release, 12 testers need to keep the app installed for 14 days. All you need is an Android phone.</span></p>
+      <div class="join">
+        <ol class="steps">
+          <li><span class="n">1</span><div><h3><span lang="ko">테스터 그룹에 가입</span><span lang="en">Join the tester group</span></h3>
+            <p><span lang="ko">폰의 Play 스토어와 같은 Google 계정으로, Chrome에서 가입해 주세요. 한 번이면 모든 테스트에 쓰입니다.</span><span lang="en">Use Chrome and the same Google account as your phone's Play Store. Once covers every test.</span></p>
+            <a class="btn" href="https://groups.google.com/g/snaplab-testers"><span lang="ko">그룹 가입하기</span><span lang="en">Join the Group</span></a></div></li>
+          <li><span class="n">2</span><div><h3><span lang="ko">앱마다 “테스터 되기”</span><span lang="en">Tap “Become a tester” for each app</span></h3>
+            <p><span lang="ko">앱 링크를 같은 계정으로 열고 “테스터 되기”를 누릅니다.</span><span lang="en">Open the app's link with the same account and tap “Become a tester”.</span></p></div></li>
+          <li><span class="n">3</span><div><h3><span lang="ko">1~2시간 뒤에 설치</span><span lang="en">Install 1–2 hours later</span></h3>
+            <p><span lang="ko">바로 열면 “항목을 찾을 수 없음”이 나올 수 있어요. 설치한 뒤에는 14일 동안 지우지 말아 주세요.</span><span lang="en">Too soon and Play may say “Item not found”. Once installed, please keep it for 14 days.</span></p></div></li>
         </ol>
-        <div class="fix" id="not-found">
-          <h3 lang="ko">⚠️ Play 스토어에서 "항목을 찾을 수 없습니다"가 나오면</h3>
-          <h3 lang="en">⚠️ Play Store says "Item not found"?</h3>
-          <ol>
-            <li><b lang="ko">① 가입 직후라면 1~2시간 기다리기</b><b lang="en">① Just joined? Wait 1–2 hours</b>
-              <p lang="ko">그룹 가입·"테스터 되기" 직후엔 Play 스토어 반영이 늦어요. 가장 흔한 원인이에요. Play 스토어 앱을 완전히 닫았다가 다시 열어 보세요.</p>
-              <p lang="en">Right after becoming a tester it can take from minutes to a few hours. Fully close and reopen the Play Store.</p></li>
-            <li><b lang="ko">② Play 스토어 계정 확인</b><b lang="en">② Check the Play Store account</b>
-              <p lang="ko">Play 스토어 앱 오른쪽 위 프로필 사진을 눌러, 그룹에 가입하고 "테스터 되기"를 누른 그 Gmail 로 바꿔 주세요. 폰에 계정이 여러 개면 대부분 이 문제예요.</p>
-              <p lang="en">Tap your profile photo in the Play Store and switch to the Gmail you used to join the group and become a tester.</p></li>
-            <li><b lang="ko">③ 그래도 안 되면 Chrome 에서 설치</b><b lang="en">③ Install from Chrome instead</b>
-              <p lang="ko">Chrome 에서 같은 계정으로 앱별 참여 링크를 열고, 아래 "Google Play에서 다운로드" → "설치"를 누르면 폰으로 바로 설치돼요.</p>
-              <p lang="en">Open the app's test link in Chrome with the same account, tap "Download it on Google Play", then "Install".</p></li>
-          </ol>
-          <p lang="ko">그래도 안 되면 snaplabpresent@gmail.com 으로 Gmail 주소와 앱 이름을 보내 주세요.</p>
-          <p lang="en">Still stuck? Email snaplabpresent@gmail.com with your Gmail address and the app name.</p>
+        <div>
+          <p class="gtitle"><span lang="ko">앱별 테스트 링크</span><span lang="en">Test links</span></p>
+          <div class="group" id="links"></div>
         </div>
-        </div>
-        <div class="links" id="join-links">
-          <small lang="ko">안드로이드 폰만 참여할 수 있어요.</small>
-          <small lang="en">Android phones only.</small>
+      </div>
+      <div class="help" id="not-found">
+        <p class="gtitle"><span lang="ko">“항목을 찾을 수 없습니다”가 나올 때</span><span lang="en">When Play says “Item not found”</span></p>
+        <div class="group">
+          <details open><summary><span lang="ko">방금 가입했다면 1~2시간 기다리기</span><span lang="en">Just joined? Wait 1–2 hours</span></summary>
+            <p><span lang="ko">가장 흔한 원인입니다. Play 스토어 앱을 완전히 닫았다가 다시 열어 보세요.</span><span lang="en">This is the most common cause. Fully close the Play Store and open it again.</span></p></details>
+          <details><summary><span lang="ko">Play 스토어 계정 확인하기</span><span lang="en">Check the Play Store account</span></summary>
+            <p><span lang="ko">Play 스토어 오른쪽 위 프로필 사진을 눌러, 그룹에 가입한 Gmail로 바꿔 주세요. 폰에 계정이 여러 개면 대부분 이 문제입니다.</span><span lang="en">Tap your profile photo in the Play Store and switch to the Gmail that joined the group.</span></p></details>
+          <details><summary><span lang="ko">Chrome에서 설치하기</span><span lang="en">Install from Chrome</span></summary>
+            <p><span lang="ko">Chrome에서 같은 계정으로 테스트 링크를 열고 “Google Play에서 다운로드”, “설치”를 차례로 누르면 폰에 설치됩니다.</span><span lang="en">Open the test link in Chrome with the same account, tap “Download it on Google Play”, then “Install”.</span></p></details>
+          <details><summary><span lang="ko">그래도 안 되면 메일 보내기</span><span lang="en">Still stuck? Email us</span></summary>
+            <p><span lang="ko"><a href="mailto:snaplabpresent@gmail.com">snaplabpresent@gmail.com</a>으로 Gmail 주소와 앱 이름을 보내 주세요.</span><span lang="en">Send your Gmail address and the app name to <a href="mailto:snaplabpresent@gmail.com">snaplabpresent@gmail.com</a>.</span></p></details>
         </div>
       </div>
     </div>
@@ -286,133 +120,15 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
 
 <footer>
   <div class="wrap">
-    <div>© 2026 SnapLab</div>
-    <div><span lang="ko">문의·의견</span><span lang="en">Contact</span> <span class="mail">snaplabpresent@gmail.com</span></div>
+    <span>© 2026 SnapLab</span>
+    <a href="mailto:snaplabpresent@gmail.com">snaplabpresent@gmail.com</a>
+    <a href="privacy.html"><span lang="ko">개인정보처리방침</span><span lang="en">Privacy Policy</span></a>
   </div>
 </footer>
 
-<script>
-(function () {
-  var root = document.documentElement;
-  function set(l) {
-    root.setAttribute('data-lang', l);
-    root.lang = l;
-    document.querySelectorAll('.lang button').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.l === l)); });
-    try { localStorage.setItem('snaplab-lang', l); } catch (e) {}
-  }
-  var saved = null;
-  try { saved = localStorage.getItem('snaplab-lang'); } catch (e) {}
-  set(saved || ((navigator.language || 'ko').toLowerCase().indexOf('ko') === 0 ? 'ko' : 'en'));
-  document.querySelectorAll('.lang button').forEach(function (b) { b.addEventListener('click', function () { set(b.dataset.l); }); });
-})();
-</script>
-<script>
-(function () {
-  var S = {
-    open:   {c: 'ok',   n: 3, ko: '비공개 테스트 · 참여 가능', en: 'Closed test · open to join'},
-    request:{c: 'ok',   n: 3, ko: '비공개 테스트 · 신청 후 참여', en: 'Closed test · join on request'},
-    full:   {c: 'ok',   n: 3, ko: '비공개 테스트 · 모집 완료', en: 'Closed test · testers full'},
-    releasing:{c: 'wait', n: 3, ko: '정식 출시 검토 중', en: 'Public release in review'},
-    review: {c: 'wait', n: 2, ko: '비공개 테스트 검토 중', en: 'Closed test in review'},
-    live:   {c: 'ok',   n: 4, ko: '정식 출시', en: 'Released'},
-    dev:    {c: 'dev',  n: 1, ko: '개발 중', en: 'In development'}
-  };
-  var LINK = {
-    open:   {ko: '참여 가능', en: 'Open'},
-    request:{ko: '신청 후 참여', en: 'On request'},
-    releasing:{ko: '참여 가능 (출시 검토 중)', en: 'Open (release in review)'},
-    review: {ko: 'Google 검토 후 열림', en: 'Opens after Google review'}
-  };
-  var CATS = [['kids', '어린이·교육', 'Kids & learning', '아이와 함께 쓰는 교육 게임·과학 탐험. 광고·결제 없음.', 'Learning games and science explorers for kids. No ads or purchases.'],
-    ['tools', '생활 도구', 'Everyday tools', '광고·회원가입 없는 생활 앱.', 'Everyday apps with no ads or sign-ups.'],
-    ['games', '게임 12+', 'Games 12+', '12세 이상용 게임입니다. 판타지 폭력이 있고, 선택형 보상 광고가 있을 수 있어요.', 'Games for ages 12 and up. Fantasy violence; may include optional rewarded ads.']];
-  var FILTERS = [['all', '전체', 'All'], ['open', '참여 가능', 'Open'], ['request', '신청 후 참여', 'On request'], ['review', '검토 중', 'In review'], ['full', '모집 완료', 'Full'], ['releasing', '출시 검토 중', 'Releasing'], ['live', '출시', 'Released'], ['dev', '개발 중', 'In development']];
-  function esc(t) { return String(t).replace(/[&<>"]/g, function (c) { return {'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]; }); }
-  function bi(o, tag, cls) { tag = tag || 'span'; cls = cls ? ' class="' + cls + '"' : '';
-    if (o.ko === o.en) return '<' + tag + cls + '>' + esc(o.ko) + '</' + tag + '>';
-    return '<' + tag + cls + ' lang="ko">' + esc(o.ko) + '</' + tag + '><' + tag + cls + ' lang="en">' + esc(o.en) + '</' + tag + '>'; }
-  function icon(a, alt) { return a.icon.indexOf('svg:') === 0
-    ? '<svg role="img" aria-label="' + esc(alt) + '"><use href="#' + a.icon.slice(4) + '"/></svg>'
-    : '<img src="' + esc(a.icon) + '" alt="' + esc(alt) + '">'; }
-  function reqMail(a) { return 'mailto:snaplabpresent@gmail.com?subject=' + encodeURIComponent('[테스터 신청] ' + a.short.ko) + '&body=' + encodeURIComponent('참여할 Gmail 주소: \n'); }
-  function video(a) { if (!a.video) return '';
-    return '<a class="video" href="https://youtube.com/shorts/' + a.video + '" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/' + a.video + '/mqdefault.jpg" alt="" loading="lazy"><span lang="ko">▶ 홍보 영상 보기</span><span lang="en">▶ Watch the short</span></a>'; }
-  function testUrl(a) { return 'https://play.google.com/apps/testing/' + a.package; }
-  function card(a, fresh) {
-    var st = S[a.status] || S.dev, bars = '';
-    for (var i = 0; i < 4; i++) bars += '<i' + (i < st.n ? ' class="on"' : '') + '></i>';
-    var spec = a.spec.map(function (r) { return bi(r.k, 'dt') + bi(r.v, 'dd'); }).join('');
-    var go = '';
-    if (a.status === 'open' || a.status === 'releasing') go = '<a class="go" href="' + testUrl(a) + '"><span lang="ko">테스트 참여하기 →</span><span lang="en">Join the test →</span></a>';
-    else if (a.status === 'review') go = '<a class="go" href="' + testUrl(a) + '"><span lang="ko">테스트 참여하기 (검토 후 열림) →</span><span lang="en">Join the test (opens after review) →</span></a>';
-    else if (a.status === 'live') go = '<a class="go" href="https://play.google.com/store/apps/details?id=' + a.package + '"><span lang="ko">Google Play에서 받기 →</span><span lang="en">Get it on Google Play →</span></a>';
-    else if (a.status === 'request') go = '<a class="go" href="' + reqMail(a) + '"><span lang="ko">참여 신청하기 (메일) →</span><span lang="en">Request to join (email) →</span></a>' +
-      '<p class="note"><span lang="ko">이 앱은 등록된 계정만 참여할 수 있어요. 폰의 Gmail 주소를 보내 주시면 하루 안에 등록해 드리고, 그다음 <a href="' + testUrl(a) + '">참여 링크</a>에서 "테스터 되기"를 누르면 돼요.</span><span lang="en">This app is limited to registered accounts. Send the Gmail address on your phone and we add it within a day; then tap "Become a tester" on the <a href="' + testUrl(a) + '">test link</a>.</span></p>';
-    else if (a.status === 'full') go = '<p class="note"><span lang="ko">테스터 모집이 끝났어요. 정식 출시 때 다시 알려 드릴게요.</span><span lang="en">Tester spots are full. Watch for the public release.</span></p>';
-    return '<article class="app' + (fresh ? ' new' : '') + '" id="' + a.id + '" data-status="' + a.status + '" data-cat="' + (a.cat || 'tools') + '">' +
-      '<div class="id"><div class="icon">' + icon(a, '') + '</div><div>' + (a.age ? bi(a.name, 'h3').replace(/<\/h3>/g, '<span class="age">' + esc(a.age) + '</span></h3>') : bi(a.name, 'h3')) + bi(a.pitch, 'p', 'pitch') +
-      '<ul lang="ko">' + a.features.ko.map(function (f) { return '<li>' + esc(f) + '</li>'; }).join('') + '</ul>' +
-      '<ul lang="en">' + a.features.en.map(function (f) { return '<li>' + esc(f) + '</li>'; }).join('') + '</ul>' + video(a) + (a.page ? '<a class="video page" href="' + a.id + '/"><span lang="ko">📖 소개 페이지</span><span lang="en">📖 App page</span></a>' : '') + '</div></div>' +
-      '<aside class="spec"><dl><dt lang="ko">상태</dt><dt lang="en">Status</dt><dd>' +
-      '<span class="pill ' + st.c + '" lang="ko">' + st.ko + '</span><span class="pill ' + st.c + '" lang="en">' + st.en + '</span>' +
-      '<div class="stage" style="color: var(--' + st.c + ')" aria-hidden="true">' + bars + '</div></dd>' +
-      '<dt lang="ko">버전</dt><dt lang="en">Version</dt><dd>' + esc(a.version) + '</dd>' + spec + '</dl>' + go + '</aside></article>';
-  }
-  function render(d) {
-    var apps = d.apps;
-    document.getElementById('updated').textContent = d.updated.replace(/-/g, '.');
-    var kidsTools = apps.filter(function (a) { return a.cat !== 'games'; });
-    document.getElementById('shelf').innerHTML = kidsTools.map(function (a) {
-      return '<a href="#' + a.id + '" title="' + esc(a.short.en) + '">' + icon(a, a.short.en) + '</a>'; }).join('');
-    var nn = kidsTools.filter(function (a) { return !a.internet; }).length;
-    document.getElementById('no-net').textContent = nn + ' / ' + kidsTools.length;
-    var list = document.getElementById('app-list');
-    list.innerHTML = apps.map(function (a, i) { return card(a, a.new); }).join('');
-    var cat = 'kids', st = 'all';
-    var tabs = document.getElementById('tabs'), fb = document.getElementById('filters'), note = document.getElementById('tab-note');
-    tabs.innerHTML = CATS.filter(function (c) { return apps.some(function (a) { return (a.cat || 'tools') === c[0]; }); }).map(function (c) {
-      var n = apps.filter(function (a) { return (a.cat || 'tools') === c[0]; }).length;
-      return '<button type="button" role="tab" data-c="' + c[0] + '"><span lang="ko">' + c[1] + '</span><span lang="en">' + c[2] + '</span><b>' + n + '</b></button>'; }).join('');
-    function apply() {
-      tabs.querySelectorAll('button').forEach(function (x) { x.setAttribute('aria-selected', String(x.dataset.c === cat)); });
-      var c = CATS.filter(function (x) { return x[0] === cat; })[0];
-      note.innerHTML = '<span lang="ko">' + c[3] + '</span><span lang="en">' + c[4] + '</span>';
-      var inCat = apps.filter(function (a) { return (a.cat || 'tools') === cat; });
-      var counts = {all: inCat.length};
-      inCat.forEach(function (a) { counts[a.status] = (counts[a.status] || 0) + 1; });
-      if (!counts[st]) st = 'all';
-      fb.innerHTML = FILTERS.filter(function (f) { return counts[f[0]]; }).map(function (f) {
-        return '<button type="button" data-f="' + f[0] + '" aria-pressed="' + (f[0] === st) + '"><span lang="ko">' + f[1] + '</span><span lang="en">' + f[2] + '</span><b>' + counts[f[0]] + '</b></button>'; }).join('');
-      list.querySelectorAll('.app').forEach(function (el) { el.hidden = el.dataset.cat !== cat || (st !== 'all' && el.dataset.status !== st); });
-    }
-    function show(id) {
-      var a = apps.filter(function (x) { return x.id === id; })[0]; if (!a) return false;
-      cat = a.cat || 'tools'; st = 'all'; apply();
-      var t = document.getElementById(id); if (t) t.scrollIntoView(); return true;
-    }
-    tabs.addEventListener('click', function (e) { var b = e.target.closest('button'); if (!b) return; cat = b.dataset.c; st = 'all'; apply(); });
-    fb.addEventListener('click', function (e) { var b = e.target.closest('button'); if (!b) return; st = b.dataset.f; apply(); });
-    document.getElementById('shelf').addEventListener('click', function (e) {
-      var l = e.target.closest('a'); if (!l) return; e.preventDefault(); history.replaceState(null, '', l.getAttribute('href')); show(l.getAttribute('href').slice(1)); });
-    apply();
-    var jl = document.getElementById('join-links');
-    jl.insertAdjacentHTML('afterbegin', apps.filter(function (a) { return LINK[a.status]; }).map(function (a) {
-      return '<div><a href="' + testUrl(a) + '">' + bi(a.short) + '</a>' + (a.age ? ' <span class="age">' + esc(a.age) + '</span>' : '') + bi(LINK[a.status], 'small') + '</div>'; }).join(''));
-    if (location.hash) show(location.hash.slice(1));
-  }
-  fetch('apps.json', {cache: 'no-cache'}).then(function (r) { return r.json(); }).then(render).catch(function () {
-    document.getElementById('app-list').innerHTML = '<p>앱 목록을 불러오지 못했어요. 새로고침해 주세요. / Could not load the app list.</p>';
-  });
-})();
-</script>
-<script>
-(function () {
-  var ua = navigator.userAgent || '';
-  if (!/KAKAOTALK/i.test(ua)) return;
-  document.documentElement.classList.add('in-kakao');
-  var target = location.href.split('#')[0] + '#start';
-  var ext = 'kakaotalk://web/openExternal?url=' + encodeURIComponent(target);
-  document.querySelectorAll('.open-ext').forEach(function (a) { a.href = ext; });
-  location.href = ext;
-})();
-</script>
+<dialog id="sheet" aria-labelledby="sheet-h"><button class="close" type="button" aria-label="닫기 / Close"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M1 1l10 10M11 1L1 11"/></svg></button><div class="sheet" id="sheet-body" tabindex="-1" autofocus></div></dialog>
+
+<script src="assets/lang.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

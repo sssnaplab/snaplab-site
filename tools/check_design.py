@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""apple/ 디자인 검사. 절차는 DESIGN.md. 준비: pip install playwright && playwright install chromium
+"""사이트 디자인 검사. 절차는 DESIGN.md. 준비: pip install playwright && playwright install chromium
 
   python3 tools/check_design.py [캡처 폴더]      문제가 있으면 종료 코드 1
 """
 import os, sys, tempfile
 from playwright.sync_api import sync_playwright
-B = 'http://127.0.0.1:8123/apple/'
+B = 'http://127.0.0.1:8123/'
 OUT = sys.argv[1] if len(sys.argv) > 1 else tempfile.mkdtemp(prefix='snaplab-design-')
 os.makedirs(OUT, exist_ok=True)
 bad = []
@@ -39,6 +39,9 @@ with sync_playwright() as pw:
             pg.screenshot(path=f'{OUT}/{name}_{i}.png')
         pg.keyboard.press('Escape'); pg.wait_for_timeout(500); 
         if pg.evaluate("document.querySelector('#sheet').open"): bad.append((name, 'Esc 로 시트가 닫히지 않음'))
+        for path in ('sayloop/', 'polygon-punch/', 'privacy.html', 'sayloop/privacy.html'):
+            pg.goto(B + path); pg.evaluate("document.querySelectorAll('img').forEach(i=>i.loading='eager')"); pg.wait_for_timeout(900)
+            report(name + ' ' + path, pg.evaluate(AUD)); pg.screenshot(path=f"{OUT}/{name}_{path.strip('/').replace('/', '-')}.png", full_page=True)
         c.close()
     b.close()
 print('캡처:', OUT)
