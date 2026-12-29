@@ -1,5 +1,6 @@
 <!doctype html>
 <html lang="ko">
+<head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Polygon Punch · SnapLab</title>
@@ -8,72 +9,32 @@
 <meta property="og:description" content="폴리곤 3D 복서로 랭킹 밖 신인에서 세계 챔피언까지 올라가는 복싱 게임">
 <meta property="og:image" content="https://sssnaplab.github.io/snaplab-site/img/polygonpunch.png">
 <link rel="icon" href="../img/polygonpunch.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gothic+A1:wght@400;600;800;900&family=IBM+Plex+Mono:wght@400;500&display=swap">
-<style>
-:root { --bg:#f2f4f8; --panel:#fff; --ink:#10141d; --muted:#5a6273; --line:#d9dee8; --blue:#2a5bf0; --snap:#f2c200;
-  --font:"Gothic A1","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif; --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace; }
-@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg:#0c0f15; --panel:#141923; --ink:#e9edf5; --muted:#98a1b3; --line:#262d3b; --blue:#6f93ff; color-scheme:dark; } }
-:root[data-theme="dark"] { --bg:#0c0f15; --panel:#141923; --ink:#e9edf5; --muted:#98a1b3; --line:#262d3b; --blue:#6f93ff; color-scheme:dark; }
-* { box-sizing:border-box }
-body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.65 var(--font); }
-html:not([data-lang="en"]) [lang="en"] { display:none!important } html[data-lang="en"] [lang="ko"] { display:none!important }
-.wrap { max-width:1080px; margin:0 auto; padding:0 max(16px,env(safe-area-inset-left,0px)) 0 max(16px,env(safe-area-inset-right,0px)); }
-a { color:var(--blue); text-underline-offset:3px }
-header { display:flex; justify-content:space-between; align-items:center; padding:20px 0; gap:12px }
-.back { font-weight:800; text-decoration:none; color:var(--ink) }
-.lang { display:flex; border:1px solid var(--line); border-radius:999px; padding:3px; background:var(--panel) }
-.lang button { font:500 13px var(--mono); border:0; background:transparent; color:var(--muted); padding:5px 12px; border-radius:999px; cursor:pointer }
-.lang button[aria-pressed="true"] { background:var(--ink); color:var(--bg) }
-.hero { display:grid; grid-template-columns:1fr auto; gap:32px; align-items:start; padding:16px 0 40px }
-.hero > *, .cols > * { min-width:0 }
-.id { display:flex; gap:20px; align-items:center } h1 { overflow-wrap:anywhere }
-.id img { width:96px; height:96px; border-radius:22px; box-shadow:0 8px 24px rgba(0,0,0,.18) }
-h1 { font-size:clamp(28px,5vw,44px); line-height:1.15; margin:0; letter-spacing:-.02em; font-weight:900 }
-.age { font:500 13px var(--mono); border:1px solid var(--line); border-radius:6px; padding:2px 6px; margin-left:10px; vertical-align:middle; color:var(--muted) }
-.pitch { font-size:19px; color:var(--muted); margin:16px 0 0; max-width:36em }
-.go { display:inline-block; margin-top:24px; background:var(--blue); color:#fff; font-weight:800; padding:12px 22px; border-radius:12px; text-decoration:none }
-.note { font-size:14px; color:var(--muted); max-width:34em }
-.short { width:300px; aspect-ratio:9/16; border-radius:18px; overflow:hidden; background:#000; box-shadow:0 12px 32px rgba(0,0,0,.25) }
-.short iframe { width:100%; height:100%; border:0; display:block }
-h2 { font-size:22px; margin:40px 0 16px; font-weight:900 }
-.shots { display:flex; gap:14px; overflow-x:auto; padding-bottom:12px; scroll-snap-type:x mandatory }
-.shots img { height:360px; max-width:none; border-radius:14px; border:1px solid var(--line); scroll-snap-align:start; flex:none }
-.cols { display:grid; grid-template-columns:1.4fr 1fr; gap:32px; padding-bottom:56px }
-ul { margin:0; padding-left:20px } li { margin:6px 0 }
-dl { display:grid; grid-template-columns:auto 1fr; gap:8px 16px; margin:0; background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:18px }
-dt { font:500 13px var(--mono); color:var(--muted) } dd { margin:0; font-weight:600 }
-footer { border-top:1px solid var(--line); padding:20px 0 40px; color:var(--muted); font-size:14px }
-@media (max-width:760px) { .hero,.cols { grid-template-columns:1fr } .short { width:100%; max-width:340px; margin:0 auto }
-  .shots img { height:220px } .id img { width:72px; height:72px } }
-</style>
-<body>
-<div class="wrap">
-<header><a class="back" href="../#polygon-punch"><span lang="ko">← SnapLab 전체 앱</span><span lang="en">← All SnapLab apps</span></a>
-<div class="lang"><button data-l="ko">한국어</button><button data-l="en">EN</button></div></header>
-<section class="hero"><div>
-<div class="id"><img src="../img/polygonpunch.png" alt=""><h1><span lang="ko">폴리곤 펀치: 3D 복싱</span><span lang="en">Polygon Punch: 3D Boxing</span><span class="age">12+</span></h1></div>
-<p class="pitch" lang="ko">폴리곤 3D 복서로 랭킹 밖 신인에서 세계 챔피언까지 올라가는 복싱 게임</p><p class="pitch" lang="en">Box your way from unranked rookie to world champion in polygon 3D</p>
-<a class="go" href="https://play.google.com/store/apps/details?id=com.sssnaplab.polygonpunch"><span lang="ko">Google Play에서 받기 →</span><span lang="en">Get it on Google Play →</span></a>
-</div><div class="short"><iframe src="https://www.youtube-nocookie.com/embed/YZS2cdpiNE0" title="Polygon Punch: 3D Boxing short" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div></section>
-<h2><span lang="ko">스크린샷</span><span lang="en">Screenshots</span></h2>
-<div class="shots"><img src="../img/polygon-punch/1.jpg" alt="" loading="lazy"><img src="../img/polygon-punch/2.jpg" alt="" loading="lazy"><img src="../img/polygon-punch/3.jpg" alt="" loading="lazy"><img src="../img/polygon-punch/4.jpg" alt="" loading="lazy"><img src="../img/polygon-punch/5.jpg" alt="" loading="lazy"><img src="../img/polygon-punch/6.jpg" alt="" loading="lazy"><img src="../img/polygon-punch/7.jpg" alt="" loading="lazy"><img src="../img/polygon-punch/8.jpg" alt="" loading="lazy"></div>
-<div class="cols"><div><h2><span lang="ko">이런 게임이에요</span><span lang="en">What's inside</span></h2><ul lang="ko"><li>버튼 두 개를 누르고 튕겨 모든 펀치를, 직전 가드로 패링</li><li>커리어·챔피언 로드·주간 토너먼트·2인 대전</li><li>체육관 미니게임·꾸미기 상점·업적 40개</li><li>상대마다 다른 경기장, KO 슬로 리플레이</li></ul><ul lang="en"><li>Tap or flick two buttons for every punch, parry with a last-moment guard</li><li>Career, Champion Road, weekly cup and 2-player bouts</li><li>Gym minigames, cosmetic shop and 40 achievements</li><li>A different venue per opponent and slow-motion KO replays</li></ul></div>
-<div><h2><span lang="ko">정보</span><span lang="en">Details</span></h2><dl>
-<dt lang="ko">버전</dt><dt lang="en">Version</dt><dd>2.0.0</dd><dt lang="ko">등급</dt><dt lang="en">Rating</dt><dd lang="ko">12세 이상(폭력, 피 없음)</dd><dd lang="en">12+ (violence, no blood)</dd><dt lang="ko">광고</dt><dt lang="en">Ads</dt><dd lang="ko">보상형 광고(선택)</dd><dd lang="en">Optional rewarded ads</dd>
-<dt lang="ko">개인정보</dt><dt lang="en">Privacy</dt><dd><a href="../privacy.html">privacy.html</a></dd></dl></div></div>
-</div>
-<footer><div class="wrap">SnapLab · <a href="mailto:snaplabpresent@gmail.com">snaplabpresent@gmail.com</a></div></footer>
-<script>
-(function () {
-  var k = 'snaplab-lang', l;
-  try { l = localStorage.getItem(k); } catch (e) {}
-  if (!l) l = (navigator.language || 'ko').toLowerCase().indexOf('ko') === 0 ? 'ko' : 'en';
-  function set(v) { document.documentElement.dataset.lang = v; document.documentElement.lang = v;
-    document.querySelectorAll('.lang button').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.l === v)); });
-    try { localStorage.setItem(k, v); } catch (e) {} }
-  set(l);
-  document.querySelectorAll('.lang button').forEach(function (b) { b.addEventListener('click', function () { set(b.dataset.l); }); });
-})();
-</script>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="../assets/tokens.css">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body class="app">
+<header class="nav"><div class="wrap">
+<a class="mark" href="../"><i></i>SnapLab</a>
+<a class="link" href="../#apps"><span lang="ko">전체 앱</span><span lang="en">All Apps</span></a>
+<button class="lang" type="button" id="lang"><span lang="ko" aria-label="Switch to English">English</span><span lang="en" aria-label="한국어로 보기">한국어</span></button>
+</div></header>
+<main>
+<div class="wrap top-area"><div>
+<div class="top"><div class="icon"><img src="../img/polygonpunch.png" alt=""></div><h1><span lang="ko">폴리곤 펀치: 3D 복싱</span><span lang="en">Polygon Punch: 3D Boxing</span><span class="age">12+</span></h1></div>
+<p class="pitch"><span lang="ko">폴리곤 3D 복서로 랭킹 밖 신인에서 세계 챔피언까지 올라가는 복싱 게임</span><span lang="en">Box your way from unranked rookie to world champion in polygon 3D</span></p>
+<div class="act"><a class="btn" href="https://play.google.com/store/apps/details?id=com.sssnaplab.polygonpunch"><span lang="ko">Google Play에서 받기</span><span lang="en">Get It on Google Play</span></a></div>
+
+</div><div class="short"><iframe src="https://www.youtube-nocookie.com/embed/YZS2cdpiNE0" title="Polygon Punch: 3D Boxing video" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div></div>
+<section class="alt" aria-labelledby="shots-h"><div class="wrap"><h2 id="shots-h"><span lang="ko">화면 미리 보기.</span><span lang="en">Take a look.</span></h2></div>
+<div class="strip land" tabindex="0" role="group" aria-label="Screenshots"><img src="../img/polygon-punch/1.jpg" alt="Polygon Punch 1" loading="lazy"><img src="../img/polygon-punch/2.jpg" alt="Polygon Punch 2" loading="lazy"><img src="../img/polygon-punch/3.jpg" alt="Polygon Punch 3" loading="lazy"><img src="../img/polygon-punch/4.jpg" alt="Polygon Punch 4" loading="lazy"><img src="../img/polygon-punch/5.jpg" alt="Polygon Punch 5" loading="lazy"><img src="../img/polygon-punch/6.jpg" alt="Polygon Punch 6" loading="lazy"><img src="../img/polygon-punch/7.jpg" alt="Polygon Punch 7" loading="lazy"><img src="../img/polygon-punch/8.jpg" alt="Polygon Punch 8" loading="lazy"></div></section>
+<section><div class="wrap cols">
+<div><h2><span lang="ko">특징</span><span lang="en">Features</span></h2><ul lang="ko"><li>버튼 두 개를 누르고 튕겨 모든 펀치를, 직전 가드로 패링</li><li>커리어·챔피언 로드·주간 토너먼트·2인 대전</li><li>체육관 미니게임·꾸미기 상점·업적 40개</li><li>상대마다 다른 경기장, KO 슬로 리플레이</li></ul><ul lang="en"><li>Tap or flick two buttons for every punch, parry with a last-moment guard</li><li>Career, Champion Road, weekly cup and 2-player bouts</li><li>Gym minigames, cosmetic shop and 40 achievements</li><li>A different venue per opponent and slow-motion KO replays</li></ul></div>
+<div><h2><span lang="ko">정보</span><span lang="en">Information</span></h2><dl><div><dt><span lang="ko">버전</span><span lang="en">Version</span></dt><dd>2.0.0</dd></div><div><dt><span lang="ko">등급</span><span lang="en">Rating</span></dt><dd><span lang="ko">12세 이상(폭력, 피 없음)</span><span lang="en">12+ (violence, no blood)</span></dd></div><div><dt><span lang="ko">광고</span><span lang="en">Ads</span></dt><dd><span lang="ko">보상형 광고(선택)</span><span lang="en">Optional rewarded ads</span></dd></div><div><dt><span lang="ko">개인정보</span><span lang="en">Privacy</span></dt><dd><a href="https://sssnaplab.github.io/polygon-punch-legal/privacy.html"><span lang="ko">처리방침 보기</span><span lang="en">View policy</span></a></dd></div></dl></div>
+</div></section>
+</main>
+<footer><div class="wrap"><span>© 2026 SnapLab</span><a href="mailto:snaplabpresent@gmail.com">snaplabpresent@gmail.com</a></div></footer>
+<script src="../assets/lang.js"></script>
+</body>
+</html>
