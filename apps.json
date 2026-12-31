@@ -90,7 +90,7 @@
       "cat": "tools",
       "package": "com.sssnaplab.hanjaroot",
       "icon": "img/hanjaroot.png",
-      "status": "review",
+      "status": "open",
       "version": "1.0.0",
       "internet": true,
       "new": true,
