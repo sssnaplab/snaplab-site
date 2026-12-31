@@ -7,7 +7,7 @@
       "cat": "tools",
       "package": "com.sssnaplab.sayloop",
       "icon": "img/sayloop.png",
-      "status": "review",
+      "status": "open",
       "version": "1.0.0",
       "internet": true,
       "new": true,
