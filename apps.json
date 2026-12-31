@@ -1318,7 +1318,7 @@
       "cat": "games",
       "package": "com.sssnaplab.arrowvolley",
       "icon": "img/arrowvolley.png",
-      "status": "review",
+      "status": "open",
       "version": "1.0.0",
       "internet": true,
       "new": true,
@@ -1380,6 +1380,17 @@
           }
         }
       ],
+      "page": {
+        "shots": [
+          "img/arrow-volley/1.jpg",
+          "img/arrow-volley/2.jpg",
+          "img/arrow-volley/3.jpg",
+          "img/arrow-volley/4.jpg",
+          "img/arrow-volley/5.jpg",
+          "img/arrow-volley/6.jpg"
+        ],
+        "orient": "portrait"
+      },
       "privacy": "arrow-volley/privacy.html"
     }
   ]
