@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2027-01-01",
   "group": "https://groups.google.com/g/snaplab-testers",
   "apps": [
     {
@@ -84,6 +84,77 @@
         "orient": "portrait"
       },
       "privacy": "sayloop/privacy.html"
+    },
+    {
+      "id": "guitarstart",
+      "cat": "tools",
+      "package": "com.sssnaplab.guitarstart",
+      "icon": "img/guitarstart.png",
+      "status": "review",
+      "version": "1.0.0",
+      "internet": false,
+      "new": true,
+      "name": {
+        "ko": "왕초보 기타 - 튜너와 첫 코드",
+        "en": "Guitar Start: Tuner & First Chords"
+      },
+      "short": {
+        "ko": "왕초보 기타",
+        "en": "Guitar Start"
+      },
+      "pitch": {
+        "ko": "줄 맞추기부터 첫 코드까지, 소리를 듣고 알려 주는 기타 첫걸음",
+        "en": "From tuning to your first chords, with an app that listens"
+      },
+      "features": {
+        "ko": [
+          "튕긴 줄을 찾아 조일지 풀지 말로 알려 주는 튜너",
+          "쉬운 순서로 배우는 초보 코드 23개와 손가락 놓는 순서",
+          "한 줄씩 튕기면 덜 눌린 줄을 짚어 주는 소리 확인",
+          "반주에 맞춰 치기, 친 횟수를 세어 주는 1분 코드 바꾸기",
+          "일곱 걸음 과정과 왼손잡이 그림"
+        ],
+        "en": [
+          "A tuner that finds the string and tells you to tighten or loosen it",
+          "23 beginner chords in order of difficulty, with finger placement steps",
+          "A sound check that points out strings you are not pressing enough",
+          "Backing tracks and a one-minute chord change drill that counts your strums",
+          "A seven-step course and left-handed charts"
+        ]
+      },
+      "spec": [
+        {
+          "k": {
+            "ko": "언어",
+            "en": "Languages"
+          },
+          "v": {
+            "ko": "한국어",
+            "en": "Korean"
+          }
+        },
+        {
+          "k": {
+            "ko": "인터넷",
+            "en": "Internet"
+          },
+          "v": {
+            "ko": "권한 없음",
+            "en": "No permission"
+          }
+        },
+        {
+          "k": {
+            "ko": "마이크",
+            "en": "Microphone"
+          },
+          "v": {
+            "ko": "기기 안에서만 분석, 저장 안 함",
+            "en": "Analysed on device, never stored"
+          }
+        }
+      ],
+      "privacy": "guitar-start/privacy.html"
     },
     {
       "id": "hanjaroot",
