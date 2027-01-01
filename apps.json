@@ -91,7 +91,7 @@
       "package": "com.sssnaplab.hanjaroot",
       "icon": "img/hanjaroot.png",
       "status": "open",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "internet": true,
       "new": true,
       "name": {
@@ -103,23 +103,25 @@
         "en": "HanjaRoot"
       },
       "pitch": {
-        "ko": "한자를 쪼개 이해하면 어휘가 줄줄이",
-        "en": "Split a character, and a family of Korean words opens up"
+        "ko": "조각을 끼워 한자를 만들고, 뜻을 더해 낱말을 풀어요",
+        "en": "Build Hanja from their pieces, then read Korean words by meaning"
       },
       "features": {
         "ko": [
-          "뜻과 소리를 색으로 구분해 한자를 구성 요소로 쪼개 보기",
-          "자형 해설(정설·다수설·연상위주 표시)과 기억 팁을 따로",
-          "한자 250자, 어휘 1,011개: 일상 100자는 무료, 뉴스·직장·시험 팩은 광고를 보고 열기",
-          "부수 30개로 묶어 보기, 빈칸 퀴즈, 간격 반복(SM-2)",
-          "하루 1~3번 '오늘의 한자 뿌리' 알림"
+          "'사람 + 나무'처럼 단서에 맞는 조각을 끼워 한자 만들기, 60초 조립 도전",
+          "뜻 조각만 보고 낱말을 맞히는 추리 문제와 문장 빈칸",
+          "낱말을 따라 다른 한자로 건너가는 낱말 그물",
+          "읽던 글을 넣거나 공유하면 앱에 든 한자어를 찾아 풀어 주는 글 해독기(글은 기기 안에서만 처리)",
+          "한자 250자, 낱말 1,011개: 일상 100자는 무료, 뉴스·직장·시험 팩은 광고를 보고 열기",
+          "간격 반복 복습, 하루 1~3번 알림, 홈 화면 위젯, 훈음 듣기"
         ],
         "en": [
-          "See each character split into colour-coded meaning and sound parts",
-          "Etymology notes with a confidence label, kept apart from memory tips",
+          "Fit pieces to clues such as 'person + tree' to build each character, or race the clock for 60 seconds",
+          "Guess a word from the meanings of its parts, then fill in a sentence",
+          "Hop from one character to another through the words they share",
+          "Paste or share any Korean text to find and explain the Hanja words the app knows, all on your device",
           "250 characters and 1,011 words: 100 everyday characters free, news, work and exam packs open by watching ads",
-          "Browse by 30 radicals, fill-in quizzes and spaced repetition (SM-2)",
-          "A daily root reminder, one to three times a day"
+          "Spaced repetition, one to three daily reminders, a home-screen widget and spoken readings"
         ]
       },
       "spec": [
