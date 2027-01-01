@@ -90,8 +90,8 @@
       "cat": "tools",
       "package": "com.sssnaplab.guitarstart",
       "icon": "img/guitarstart.png",
-      "status": "review",
-      "version": "1.0.0",
+      "status": "open",
+      "version": "1.0.1",
       "internet": false,
       "new": true,
       "name": {
