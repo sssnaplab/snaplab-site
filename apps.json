@@ -90,7 +90,7 @@
       "package": "com.sssnaplab.sayloop",
       "icon": "img/sayloop.png",
       "status": "open",
-      "version": "1.0.0",
+      "version": "1.2.0",
       "internet": true,
       "new": true,
       "name": {
@@ -173,7 +173,7 @@
       "package": "com.sssnaplab.guitarstart",
       "icon": "img/guitarstart.png",
       "status": "open",
-      "version": "1.0.1",
+      "version": "1.1.0",
       "internet": false,
       "new": true,
       "name": {
@@ -426,7 +426,7 @@
       "package": "com.minq.snapkeyboard",
       "icon": "img/keyboard.png",
       "status": "live",
-      "version": "1.0.8",
+      "version": "1.0.9",
       "internet": false,
       "name": {
         "ko": "Snap Keyboard",
@@ -698,7 +698,7 @@
       "package": "com.sssnaplab.cosmiczoom",
       "icon": "img/cosmiczoom.png",
       "status": "live",
-      "version": "1.13.0",
+      "version": "2.1.0",
       "internet": false,
       "name": {
         "ko": "코스믹 줌 – 우주에서 쿼크까지",
@@ -1148,7 +1148,7 @@
       "package": "com.sssnaplab.picosurvivor",
       "icon": "img/picosurvivor.png",
       "status": "open",
-      "version": "2.2.0",
+      "version": "2.3.0",
       "internet": false,
       "name": {
         "ko": "피코 서바이버",
@@ -1327,7 +1327,7 @@
       "package": "com.sssnaplab.novalegion",
       "icon": "img/novalegion.png",
       "status": "live",
-      "version": "1.7.0",
+      "version": "1.8.0",
       "internet": true,
       "new": true,
       "name": {
