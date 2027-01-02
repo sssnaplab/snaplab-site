@@ -23,7 +23,7 @@
   var CATS = [
     { id: 'kids',  ko: '어린이·교육', en: 'Kids', note: { ko: '아이와 함께 쓰는 교육 게임과 과학 탐험. 광고와 결제가 없습니다.', en: 'Learning games and science explorers. No ads or purchases.' } },
     { id: 'tools', ko: '생활 도구', en: 'Tools', note: { ko: '매일 꺼내 쓰는 도구. 회원가입이 없습니다.', en: 'Tools for every day. No sign-ups.' } },
-    { id: 'games', ko: '게임', en: 'Games', note: { ko: '12세 이상용 게임에는 판타지 폭력이 있습니다. 광고가 포함되어 있습니다.', en: 'Games marked 12+ contain fantasy violence. These games include ads.' } }
+    { id: 'games', ko: '게임', en: 'Games', note: { ko: '12세 이상용 게임에는 판타지 폭력이 있습니다. 광고가 있는 게임은 따로 표시합니다.', en: 'Games marked 12+ contain fantasy violence. Games with ads are labeled.' } }
   ];
   function esc(t) { return String(t).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   function bi(o) { return o.ko === o.en ? esc(o.ko) : '<span lang="ko">' + esc(o.ko) + '</span><span lang="en">' + esc(o.en) + '</span>'; }

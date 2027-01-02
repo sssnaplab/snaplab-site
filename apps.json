@@ -1,7 +1,89 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "group": "https://groups.google.com/g/snaplab-testers",
   "apps": [
+    {
+      "id": "celadon-chess",
+      "cat": "games",
+      "package": "com.sssnaplab.celadonchess",
+      "icon": "img/celadonchess.png",
+      "status": "review",
+      "version": "1.0.0",
+      "internet": false,
+      "new": true,
+      "name": {
+        "ko": "청자 체스 - 광고 없는 체스, 무제한 코치",
+        "en": "Celadon Chess: No Ads, Offline"
+      },
+      "short": {
+        "ko": "청자 체스",
+        "en": "Celadon Chess"
+      },
+      "pitch": {
+        "ko": "왜 못 두는지, 왜 졌는지 말로 알려 주는 체스",
+        "en": "Chess that explains itself in plain words"
+      },
+      "features": {
+        "ko": [
+          "실수하면 상대가 두기 전에 알려 주는, 횟수 제한 없는 코치",
+          "둘 수 없는 칸을 누르면 핀·체크처럼 이유를 설명",
+          "1단계부터 10단계까지 고르는 상대와 시계",
+          "끝난 판의 정확도와 추천 수를 보여 주는 복기",
+          "메이트 퍼즐과 오늘의 퍼즐, 3분 러시"
+        ],
+        "en": [
+          "A coach with no daily limit that warns you before your opponent replies",
+          "Tap a square you can't move to and learn why: a pin, a check, a blocked path",
+          "Ten levels of opponent, with clocks",
+          "Game review with accuracy and a better move for every mistake",
+          "Mate puzzles, a daily puzzle and a 3-minute rush"
+        ]
+      },
+      "spec": [
+        {
+          "k": {
+            "ko": "언어",
+            "en": "Languages"
+          },
+          "v": {
+            "ko": "한국어, 영어",
+            "en": "Korean, English"
+          }
+        },
+        {
+          "k": {
+            "ko": "인터넷",
+            "en": "Internet"
+          },
+          "v": {
+            "ko": "권한 없음",
+            "en": "No permission"
+          }
+        },
+        {
+          "k": {
+            "ko": "광고·결제",
+            "en": "Ads and purchases"
+          },
+          "v": {
+            "ko": "없음",
+            "en": "None"
+          }
+        }
+      ],
+      "privacy": "celadon-chess/privacy.html",
+      "page": {
+        "shots": [
+          "img/celadon-chess/1.jpg",
+          "img/celadon-chess/2.jpg",
+          "img/celadon-chess/3.jpg",
+          "img/celadon-chess/4.jpg",
+          "img/celadon-chess/5.jpg",
+          "img/celadon-chess/6.jpg"
+        ],
+        "orient": "portrait"
+      }
+    },
     {
       "id": "sayloop",
       "cat": "tools",
